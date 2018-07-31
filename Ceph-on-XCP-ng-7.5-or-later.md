@@ -7,6 +7,9 @@ This is experimental, use at your own risks!
 In order to test it:
 * Choose a version of Ceph. Our qemu-dp package has been built against the LTS version 'Luminous', but other versions should work with it.
 * Add the yum repository for that version of Ceph on Centos 7
-* Install qemu-dp from the `extras_testing` repository: `yum install qemu-dp --enablerepo="xcp-ng-extras_testing*"`
+* Install qemu-dp from the `extras_testing` repository: 
+  ```
+  yum install qemu-dp --enablerepo="xcp-ng-extras_testing*"
+  ```
 
 To go back to the base version of qemu-dp: `yum downgrade qemu-dp`
