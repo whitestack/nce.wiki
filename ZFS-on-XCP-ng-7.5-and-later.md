@@ -4,12 +4,17 @@ We introduced experimental ZFS support in XCP-ng 7.5.
 
 This is experimental, use at your own risks!
 
-To make it work, you need to install experimental patched versions of `blktap` and `vhd-tool`:
+To make it work, you need to install experimental patched versions of `blktap` and `vhd-tool` from the `xcp-ng-extras` repository:
 
 ```
-yum install blktap vhd-tool --enablerepo="xcp-ng-extras"
+yum install --enablerepo="xcp-ng-extras" blktap vhd-tool 
 ```
-(during 7.5 RC testing, use `yum install blktap vhd-tool --enablerepo="xcp-ng-extras-7.5"`)
+Also install ZFS packages built for XCP-ng:
+```
+yum install --enablerepo="xcp-ng-extras" kmod-spl-4.4.0+10 kmod-zfs-4.4.0+10 spl zfs zfs-test
+```
+
+(during 7.5 RC testing, use `--enablerepo="xcp-ng-extras-7.5"` instead)
 
 To go back to the base versions of blktap and vhd-tool: `yum downgrade blktap vhd-tool`
 
