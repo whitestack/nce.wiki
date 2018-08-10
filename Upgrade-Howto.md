@@ -26,4 +26,4 @@ yum update
 # then reboot
 ```
 
-Once installed, keep it updated with `yum update` or via Xen Orchestra (see [[Updates Howto]]).
+Once installed, keep it updated with `yum update` or via Xen Orchestra (see [[Updates Howto]]). No need to do it right after the upgrade since updates repositories are taken into account during upgrade already.
