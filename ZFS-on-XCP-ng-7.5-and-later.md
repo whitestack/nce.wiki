@@ -11,7 +11,7 @@ yum install --enablerepo="xcp-ng-extras" blktap vhd-tool
 ```
 Also install ZFS packages built for XCP-ng:
 ```
-yum install --enablerepo="xcp-ng-extras" kmod-spl-4.4.0+10 kmod-zfs-4.4.0+10 spl zfs zfs-test
+yum install --enablerepo="xcp-ng-extras" kmod-spl-4.4.0+10 kmod-zfs-4.4.0+10 spl zfs
 ```
 
 (during 7.5 RC testing, use `--enablerepo="xcp-ng-extras-7.5"` instead)
