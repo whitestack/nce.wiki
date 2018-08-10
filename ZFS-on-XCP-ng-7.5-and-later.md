@@ -14,10 +14,13 @@ Also install ZFS packages built for XCP-ng:
 yum install --enablerepo="xcp-ng-extras" kmod-spl-4.4.0+10 kmod-zfs-4.4.0+10 spl zfs
 ```
 
-(during 7.5 RC testing, use `--enablerepo="xcp-ng-extras-7.5"` instead)
+Then run:
+```depmod -a```
 
 To go back to the base versions of blktap and vhd-tool: `yum downgrade blktap vhd-tool`
 
 Once installed, note that future updates of the blktap and vhd-tool packages will still get installed from the `base` repository, not from `extras`, unless you activate the `extras` repository for updates. So you will have to run the above `yum install` command again after an update of `blktap` and/or `vhd-tool`. If you choose to activate the `extras` repository for updates, any package that has an experimental version in `extras` will get installed instead of that of `base`.
 
 ZFS kmod packages will also need to be updated when the kernel is updated to a new version (this will probably happen at version 8.0, but maybe sooner...). It's a good idea to regularly check what packages would `yum update --enablerepo='xcp-ng-extras'` update, then decide which ones you need.
+
+More info about how to test on https://xcp-ng.org/2018/08/03/xcp-ng-with-zfs/
