@@ -9,9 +9,9 @@ Warnings:
 * If HA is enabled, disable it before upgrading
 
 ### Recommended way: using the installation ISO
-* Download the installation ISO from https://xcp-ng.org/download/
+* Download the installation ISO from the [download page](https://xcp-ng.org/download/).
 * Check the integrity of the downloaded ISO, using the MD5 sum or better yet the SHA256 sum if available.
-* Follow installation procedure on https://xcp-ng.org/download/
+* Follow installation procedure on the [download page](https://xcp-ng.org/download/).
 
 Once installed, keep it updated with `yum update` or via Xen Orchestra (see [[Updates Howto]]). Do it once right after the installation because updates may already be available and fix bugs or security issues.
 
@@ -27,3 +27,6 @@ yum update
 ```
 
 Once installed, keep it updated with `yum update` or via Xen Orchestra (see [[Updates Howto]]). No need to do it right after the upgrade since updates repositories are taken into account during upgrade already.
+
+## Upgrade from XenServer
+This is exactly like upgrading to a newer XenServer version. Just insert the ISO and follow the instructions! More details are available on the [Download Page](https://xcp-ng.org/download/).
