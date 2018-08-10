@@ -23,7 +23,7 @@ Here are the steps, as root:
 wget https://updates.xcp-ng.org/7/xcp-ng-7.5.repo -O /etc/yum.repos.d/xcp-ng.repo
 yum install xcp-ng-deps
 yum update
-# then reboot
+# then reboot the host. ALWAYS REBOOT THE POOL MASTER FIRST.
 ```
 
 Once installed, keep it updated with `yum update` or via Xen Orchestra (see [[Updates Howto]]). No need to do it right after the upgrade since updates repositories are taken into account during upgrade already.
