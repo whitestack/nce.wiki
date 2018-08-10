@@ -1,4 +1,11 @@
-Welcome to the xcp wiki!
+Welcome to the XCP-ng wiki!
 
-We'll try to make this the go-to place for community-made documentation about XCP-ng. We'll organize it better once there is more contents.
+We'll try to make this the go-to place for community-made documentation about XCP-ng. Feel free to improve!
 
+Documentation:
+* [[Upgrade Howto]]
+* [[Updates HowTo]]
+
+Experimental:
+* [[Ceph on XCP ng 7.5 or later]]
+* [[ZFS on XCP ng 7.5 and later]]
