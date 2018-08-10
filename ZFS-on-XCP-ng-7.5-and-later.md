@@ -25,6 +25,9 @@ And
 
 More info about how to test on https://xcp-ng.org/2018/08/03/xcp-ng-with-zfs/
 
+## Setup
+
+**Help needed to write this part**
 
 ## Downgrading
 If you need to go back to the base versions of blktap and vhd-tool: `yum downgrade blktap vhd-tool`
