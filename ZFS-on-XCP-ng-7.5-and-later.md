@@ -17,6 +17,10 @@ yum install --enablerepo="xcp-ng-extras" kmod-spl-4.4.0+10 kmod-zfs-4.4.0+10 spl
 Then run:
 ```depmod -a```
 
+And
+
+```modprobe zfs```
+
 To go back to the base versions of blktap and vhd-tool: `yum downgrade blktap vhd-tool`
 
 Once installed, note that future updates of the blktap and vhd-tool packages will still get installed from the `base` repository, not from `extras`, unless you activate the `extras` repository for updates. So you will have to run the above `yum install` command again after an update of `blktap` and/or `vhd-tool`. If you choose to activate the `extras` repository for updates, any package that has an experimental version in `extras` will get installed instead of that of `base`.
