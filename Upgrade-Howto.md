@@ -22,4 +22,4 @@ yum update
 # then reboot
 ```
 
-Once installed, keep it updated with `yum update` or via Xen Orchestra.
+Once installed, keep it updated with `yum update` or via [Xen Orchestra](https://xen-orchestra.com/blog/xcp-ng-updates-from-xen-orchestra/#updatesviaxenorchestra).
