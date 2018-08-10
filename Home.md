@@ -7,5 +7,5 @@ Documentation:
 * [[Updates HowTo]]
 
 Experimental:
-* [[Ceph on XCP ng 7.5 or later]]
 * [[ZFS on XCP ng 7.5 and later]]
+* [[Ceph on XCP ng 7.5 or later]]
