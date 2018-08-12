@@ -5,6 +5,7 @@ We'll try to make this the go-to place for community-made documentation about XC
 Documentation:
 * [[Upgrade Howto]]
 * [[Updates Howto]]
+* [[Known Bugs]]
 
 Experimental:
 * [[ZFS on XCP ng 7.5 and later]]
