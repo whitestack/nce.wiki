@@ -1,0 +1,1 @@
+* AMD IOMMU support may not work, it will be fixed in 7.6 (https://xcp-ng.org/forum/topic/269/amd-apu-as-gpu)
