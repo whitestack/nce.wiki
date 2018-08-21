@@ -34,5 +34,19 @@ label xenserver
 kernel mboot.c32 
 append xcp-ng/xen.gz dom0_max_vcpus=1-2 dom0_mem=1024M,max:1024M com1=115200,8n1 console=com1,vga --- xcp-ng/vmlinuz xencons=hvc console=hvc0 console=tty0 answerfile=https://gist.githubusercontent.com/nraynaud/4cca5205c805394a34fc4170b3903113/raw/ install --- xcp-ng/install.img 
 ```
+
+Here is the beginning of an answer file:
+```
+<?xml version="1.0"?>
+<installation>
+    <keymap>fr</keymap>
+    <primary-disk>sda</primary-disk>
+    <guest-disk>sda</guest-disk>
+    <root-password>tototo2</root-password>
+    <source type="local"></source>
+    <admin-interface name="eth0" proto="dhcp" />
+    <timezone>America/Phoenix</timezone>
+</installation>
+```
 The answer file, sadly, can't be transmitted by TFTP (its protocol can only be ftp, http, https or file), so I used gist.
 The installation files can come form the iso disk, but don't forget to alter the boot order such that the network is first.
