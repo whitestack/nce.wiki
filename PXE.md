@@ -48,5 +48,6 @@ Here is the beginning of an answer file:
     <timezone>America/Phoenix</timezone>
 </installation>
 ```
+There is some more [documentation](https://docs.citrix.com/en-us/xenserver/current-release/downloads/installation-guide.pdf) on Citrix's website.
 The answer file, sadly, can't be transmitted by TFTP (its protocol can only be ftp, http, https or file), so I used gist.
 The installation files can come form the iso disk, but don't forget to alter the boot order such that the network is first.
