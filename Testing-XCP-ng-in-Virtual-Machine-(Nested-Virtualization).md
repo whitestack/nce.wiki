@@ -15,7 +15,7 @@ The first step, and without a doubt the most important step, will be to modify t
      ![ESXi Networking Panel](https://image.noelshack.com/fichiers/2018/36/3/1536147884-1.png)
    
    * Then select the **port group** on which your XCP-ng virtual machine will be connected. By default, this concerns the 
-     vSwitch0 and the "**VM Network**" group port.
+     vSwitch0 and the '**VM Network**' group port.
      
      Click on the "Edit Settings" button to edit the parameters of this port group. 
 
@@ -72,6 +72,9 @@ Once your host's network is set up, we'll look at configuring the XCP-ng virtual
 
    * An additional option is to be added to the virtual machine's .vmx file. You will also add the option to enable 
      promiscuous mode for the virtual machine.
+
+     **hypervisor.cpuid.v0 = "FALSE"** : Addition to the checked CPU option on Workstation
+     **ethernet0.noPromisc = "FALSE"** : Enable Promiscuous Mode
 
      ![VMX Settings](https://image.noelshack.com/fichiers/2018/36/3/1536153721-9.png)
 
