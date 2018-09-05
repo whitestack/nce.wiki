@@ -7,7 +7,7 @@ Documentation:
 * [[Updates Howto]]
 * [[Known Bugs]]
 * [[PXE]]
-Add anything new here, well re-organize the pages when needed.
+* Add anything new here, well re-organize the pages when needed.
 
 Experimental:
 * [[ZFS on XCP ng 7.5 and later]]
