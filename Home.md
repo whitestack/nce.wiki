@@ -7,6 +7,7 @@ Documentation:
 * [[Updates Howto]]
 * [[Known Bugs]]
 * [[PXE]]
+* [[Testing XCP ng under differents hypervisor (Nested XCP ng)]]
 * Add anything new here, we will re-organize the pages when needed.
 
 Experimental:
