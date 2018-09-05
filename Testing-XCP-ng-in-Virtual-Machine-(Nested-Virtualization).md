@@ -76,8 +76,6 @@ Once your host's network is set up, we'll look at configuring the XCP-ng virtual
      **hypervisor.cpuid.v0 = "FALSE"** : Addition to the checked CPU option on Workstation
      **ethernet0.noPromisc = "FALSE"** : Enable Promiscuous Mode
 
-     ![VMX Settings](https://image.noelshack.com/fichiers/2018/36/3/1536153721-9.png)
-
      _**Be careful, 'ethernet0' is the name of the bridged network interface of my virtual machine, remember to check that it's the same name in your .vmx file (search the 'ethernet' string using your favorite text editor).**_
 
 
