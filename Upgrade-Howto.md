@@ -18,7 +18,15 @@ Once installed, keep it updated with `yum update` or via Xen Orchestra (see [[Up
 ### Experimental way: from command line
 This method is still experimental, because there are more things that can go wrong when you upgrade 500 packages one by one than when you reinstall from scratch (which is what the installation ISO does, without losing your data of course). Upgrade via installation ISO is also the only upgrade method that creates a backup of the old system to a backup partition before installing the new version.
 
-Here are the steps, as root:
+Prerequisites:
+* Your dom0 system must either have access to updates.xcp-ng.org, or to a local mirror. In the latter case, make sure to update the URLs in /etc/yum.repos.d/xcp-ng.repo to make them point at the local mirror, and keep the mirror up to date, of course.
+* If you have enabled third party repositories (CentOS, EPEL...) in the past, make sure to disable them before updating. Otherwise, core packages from your dom0 system will be overwritten with versions of packages that have not been tested in the context of XCP-ng.
+* Note: installing extra packages from outside the XCP-ng repositories can lead to various issues, including update or system upgrade problems, so make sure to:
+  * install only packages that are known not to have any adverse effect on XCP-ng;
+  * check the dependencies pulled by such packages: they must not overwrite existing packages in XCP-ng;
+  * know you're doing it at your own risk and be prepared to fix any issues that would arise, especially unforeseen upgrade issues (we can't test upgrade scenarios if anything can be installed on your systems).
+
+Here are the steps to upgrade, as root:
 ```
 wget https://updates.xcp-ng.org/7/xcp-ng-7.5.repo -O /etc/yum.repos.d/xcp-ng.repo
 yum install xcp-ng-deps
