@@ -9,11 +9,13 @@ Warnings:
 * If HA is enabled, disable it before upgrading
 
 ### Recommended way: using the installation ISO
+This is the standard XenServer way.
+
 * Download the installation ISO from the [download page](https://xcp-ng.org/download/).
 * Check the integrity of the downloaded ISO, using the MD5 sum or better yet the SHA256 sum if available.
 * Follow installation procedure on the [download page](https://xcp-ng.org/download/).
 
-This will backup your system to the backup partition and reinstall from scratch to the system partition. No data from XCP-ng are lost in the process. Any additional changes made by you to the system will be lost, though, so you will have to make them again.
+This will backup your system to the backup partition and reinstall from scratch on the system partition. Your XCP-ng configuration (VMs, storage repositories and so on) is retained. Any additional changes made by you to the system will be lost, though, so you will have to make them again.
 
 Once installed, keep the system updated with `yum update` or via Xen Orchestra (see [[Updates Howto]]). Do it once right after the installation because updates may already be available and fix bugs or security issues.
 
