@@ -13,7 +13,9 @@ Warnings:
 * Check the integrity of the downloaded ISO, using the MD5 sum or better yet the SHA256 sum if available.
 * Follow installation procedure on the [download page](https://xcp-ng.org/download/).
 
-Once installed, keep it updated with `yum update` or via Xen Orchestra (see [[Updates Howto]]). Do it once right after the installation because updates may already be available and fix bugs or security issues.
+This will backup your system to the backup partition and reinstall from scratch to the system partition. No data from XCP-ng are lost in the process. Any additional changes made by you to the system will be lost, though, so you will have to make them again.
+
+Once installed, keep the system updated with `yum update` or via Xen Orchestra (see [[Updates Howto]]). Do it once right after the installation because updates may already be available and fix bugs or security issues.
 
 ### Experimental way: from command line
 This method is still experimental, because there are more things that can go wrong when you upgrade 500 packages one by one than when you reinstall from scratch (which is what the installation ISO does, without losing your data of course). Upgrade via installation ISO is also the only upgrade method that creates a backup of the old system to a backup partition before installing the new version.
