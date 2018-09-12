@@ -4,8 +4,8 @@ Note that currently we stop releasing updates to the `n-1` version when the `n` 
 
 ## Prerequisites
 
-* Your dom0 system must either have access to updates.xcp-ng.org, or to a local mirror. In the latter case, make sure to update the URLs in /etc/yum.repos.d/xcp-ng.repo to make them point at the local mirror, and keep the mirror up to date, of course.
-* If you have enabled third party repositories (CentOS, EPEL...) in the past, make sure to disable them before updating. Otherwise, core packages from your dom0 system will be overwritten with versions of packages that have not been tested in the context of XCP-ng. 
+* Your dom0 system must either have access to updates.xcp-ng.org, or to a local mirror. In the latter case, make sure to update the `baseurl` values in `/etc/yum.repos.d/xcp-ng.repo` to make them point at the local mirror, and keep the mirror up to date, of course.
+* If you have enabled third party repositories (CentOS, EPEL...) in the past, make sure to disable them before updating. Otherwise, core packages from your dom0 system can be overwritten with versions of packages that have not been tested in the context of XCP-ng, or lack specific patches. Set `enabled=0` in the relevant files in `/etc/yum.repos.d/`. Warning: when added, the EPEL repository is automatically made enabled. Make sure to disable it right away and use this syntax instead to install anything from it: `yum install packagename --enablerepo='epel'`.
 * Note: installing extra packages from outside the XCP-ng repositories can lead to various issues, including update or system upgrade problems, so make sure to:
   * install only packages that are known not to have any adverse effect on XCP-ng;
   * check the dependencies pulled by such packages: they must not overwrite existing packages in XCP-ng;
