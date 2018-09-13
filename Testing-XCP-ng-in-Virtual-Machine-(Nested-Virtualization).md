@@ -61,7 +61,7 @@ Once your host's network is set up, we'll look at configuring the XCP-ng virtual
 
    * You can then create a virtual machine and test how it works (network especially).
 
-     ![Test Debian VM](https://image.noelshack.com/fichiers/2018/36/3/1536152541-capture.png)
+     ![Test Debian VM](https://preview.ibb.co/hcWN0U/Capture.png)
 
 ### Configuration under VMware Workstation Pro 14
 
@@ -85,7 +85,7 @@ Once your host's network is set up, we'll look at configuring the XCP-ng virtual
 
    * Check if the virtual machine correctly works by trying to connect using XCP-ng Center and by creating a virtual machine on your nested XCP-ng.
 
-     ![XCP Workstation 14 Correctly Working](https://image.noelshack.com/fichiers/2018/36/3/1536156784-11.png)
+     ![XCP Workstation 14 Correctly Working](https://preview.ibb.co/dCikLU/11.png)
 
 ## Nested XCP-ng using Microsoft Hyper-V (Windows 10 / Windows Server 2016)
 
