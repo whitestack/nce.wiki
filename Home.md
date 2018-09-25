@@ -1,8 +1,8 @@
 # Welcome to the XCP-ng documentation!
 
-This is a community-contributed wiki that anyone with a github account can modify, so don't hesitate to improve it.
+XCP-ng is a high performance enterprise level hypervisor with a rich ecosystem.
 
-XCP-ng is... (TODO)
+This is a community-contributed wiki that anyone with a github account can modify, so don't hesitate to improve it.
 
 ## Community
 * [[How to contribute]]: anyone can find a way to contribute.
