@@ -1,6 +1,6 @@
-Welcome to the XCP-ng wiki!
+Welcome to the XCP-ng documentation!
 
-We'll try to make this the go-to place for community-made documentation about XCP-ng. Feel free to improve!
+This is a wiki that anyone with a github account can modify, so don't hesitate to improve it.
 
 Documentation:
 * [[Upgrade Howto]]
