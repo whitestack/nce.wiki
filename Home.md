@@ -29,6 +29,7 @@ XCP-ng is... (TODO)
 
 ## General Documentation
 * [[What's XCP-ng?]]
+* [[Features]]
 * Installation:
   * [[Installation Howto]]
   * [[PXE]]
