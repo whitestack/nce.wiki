@@ -7,7 +7,7 @@ XCP-ng is... (TODO)
 ## Community
 * [[How to contribute]]: anyone can find a way to contribute.
 * Communication
-  * Forum: https://https://xcp-ng.org/forum/
+  * Forum: https://xcp-ng.org/forum/
   * IRC: #xcp-ng and #xcp-ng-dev on irc.freenode.net
   * Newsletter: subscribe on https://xcp-ng.org
   * Blog: https://xcp-ng.org/news/
