@@ -45,16 +45,16 @@ XCP-ng is... (TODO)
 * Web management interface: [[Xen Orchestra]]
 * Windows management client: [[XCP-ng Center]]
 
-## Storage:
+## Storage
 * [[Overview of storage in XCP-ng]]
 * Experimental: [[ZFS on XCP ng 7.5 and later]]
 * Experimental: [[Ceph on XCP ng 7.5 or later]]
 * [[XOSAN]]
 
-## Networking:
+## Networking
 * [[Overview of networking in XCP-ng]]
 
-## Miscellaneous:
+## Miscellaneous
 * [[Docker in XCP-ng]]
 * [[USB passthrough]]
 * [[PCI passthrough]]
