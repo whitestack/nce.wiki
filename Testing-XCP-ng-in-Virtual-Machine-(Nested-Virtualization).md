@@ -91,7 +91,7 @@ Once your host's network is set up, we'll look at configuring the XCP-ng virtual
 
 _Work in Progress_
 
-## Nested XCP-ng using Linux QEMU/KVM
+## Nested XCP-ng using QEMU/KVM 
 
 _Work in Progress_
 
