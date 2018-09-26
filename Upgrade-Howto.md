@@ -33,6 +33,7 @@ Prerequisites:
 Here are the steps to upgrade, as root:
 ```
 wget https://updates.xcp-ng.org/7/xcp-ng-7.5.repo -O /etc/yum.repos.d/xcp-ng.repo
+yum clean metadata
 yum install xcp-ng-deps
 yum update
 # then reboot the host. ALWAYS REBOOT THE POOL MASTER FIRST.
