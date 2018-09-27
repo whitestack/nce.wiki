@@ -13,7 +13,7 @@ This is a community-contributed wiki that anyone with a github account can modif
   * Blog: https://xcp-ng.org/news/
 
 ## Support
-* Forum: https://https://xcp-ng.org/forum/
+* Forum: https://xcp-ng.org/forum/
 * Pro support: https://xcp-ng.com/
 * [[FAQ]]
 * [[Troubleshooting]]
@@ -35,7 +35,7 @@ This is a community-contributed wiki that anyone with a github account can modif
   * [[Installation Howto]]
   * [[PXE]]
   * [[Software RAID]]
-  * [[Testing XCP ng in Virtual Machine (Nested Virtualization)]]
+  * [[Testing XCP-ng in Virtual Machine (Nested Virtualization)]]
 * Upgrade from a previous release of XCP-ng or from XenServer: [[Upgrade Howto]]
 * Migrate from another hypervisor (VMware, HyperV...): [[Hypervisor Migration Howto]]
 * Update an existing system, apply patches: [[Updates Howto]]
@@ -57,7 +57,7 @@ This is a community-contributed wiki that anyone with a github account can modif
 
 ## Miscellaneous
 * [[Docker in XCP-ng]]
-* [[USB passthrough]]
-* [[PCI passthrough]]
+* [[USB Pass-Through]]
+* [[PCI Pass-Through]]
 * [[High Availability]]
 * [[Partners, sponsors and XCP-ng ecosystem]]
