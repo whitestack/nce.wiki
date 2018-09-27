@@ -89,54 +89,6 @@ Once your host's network is set up, we'll look at configuring the XCP-ng virtual
 
 ## Nested XCP-ng using QEMU/KVM 
 
-### Checking if nested virtualization is enabled
-
-* The first step is to verify that nested virtualization is enabled on your host. By default, it is disabled in the majority of cases.
-
-  To check the status of nested virtualization on Intel CPU :
-
-       cat /sys/module/kvm_intel/parameters/nested
-
-     _Simply replace "kvm_intel" with "kvm_AMD" if your host has an AMD CPU._
-
-  If the command returns you:
-   - **1** or **Y** : Nested virtualization is **enabled**.
-   - **0** or **N** : Nested virtualization is **disabled**.
-
-### Enabling nested virtualization
-
-**Please check that no virtual machine is running before handling the KVM modules !**
-
-The following commands are running with root user, but you can use privilege elevation with sudo.
-
-  **Intel CPU**
-
-* Unloading the kvm_intel module :
-
-       modprobe -r kvm_intel
-
-* Activate the nested virtualization feature :
-
-       modprobe kvm_intel nested=1
-
-* The previous step only enables nested virtualization during the active session. When restarting, it will no longer be activated. To enable it permanently, add/uncomment the following line to the /etc/modprobe.d/kvm.conf file :
-
-       options kvm_intel nested=1
-
- **AMD CPU**
-
-* Unloading the kvm_intel module :
-
-       modprobe -r kvm_amd
-
-* Activate the nested virtualization feature :
-
-       modprobe kvm_amd nested=1
-
-* Add/uncomment the following line to the /etc/modprobe.d/kvm.conf file :
-
-       options kvm_amd nested=1
-
 
 ## Nested XCP-ng using Microsoft Hyper-V (Windows 10 / Windows Server 2016)
 
