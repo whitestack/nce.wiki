@@ -15,6 +15,8 @@ This is the standard XenServer way.
 
 This will backup your system to the backup partition and reinstall from scratch on the system partition. Your XCP-ng configuration (VMs, storage repositories and so on) is retained. Any additional changes made by you to the system will be lost, though, so you will have to make them again.
 
+If you can't boot from the ISO, there's an alternate method documented at the bottom of the download page.
+
 Once installed, keep the system updated with `yum update` or via Xen Orchestra (see [[Updates Howto]]). Do it once right after the installation because updates may already be available and fix bugs or security issues.
 
 ## Experimental way: from command line
