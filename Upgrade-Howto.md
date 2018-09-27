@@ -50,4 +50,4 @@ yum reinstall xcp-featured
 ```
 
 ## Upgrade from XenServer
-This is exactly like upgrading to a newer XenServer version. Just insert the ISO and follow the instructions! More details are available on the [Download Page](https://xcp-ng.org/download/).
+See https://xcp-ng.org/2018/06/11/migrate-from-xenserver-to-xcp-ng/
