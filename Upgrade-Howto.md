@@ -2,13 +2,11 @@ This page details how to upgrade to the latest version of XCP-ng from a previous
 
 For updates that don't change the version numbers (bugfixes, security fixes), see [[Updates Howto]]
 
-## Upgrade from XCP-ng 7.4
-
 Warnings:
 * Always upgrade and reboot the pool master **FIRST**
 * If HA is enabled, disable it before upgrading
 
-### Recommended way: using the installation ISO
+## Recommended way: using the installation ISO
 This is the standard XenServer way.
 
 * Download the installation ISO from the [download page](https://xcp-ng.org/download/).
@@ -19,7 +17,7 @@ This will backup your system to the backup partition and reinstall from scratch 
 
 Once installed, keep the system updated with `yum update` or via Xen Orchestra (see [[Updates Howto]]). Do it once right after the installation because updates may already be available and fix bugs or security issues.
 
-### Experimental way: from command line
+## Experimental way: from command line
 This method is still experimental, because there are more things that can go wrong when you upgrade 500 packages one by one than when you reinstall from scratch (which is what the installation ISO does, without losing your data of course). Upgrade via installation ISO is also the only upgrade method that creates a backup of the old system to a backup partition before installing the new version.
 
 Prerequisites:
@@ -30,7 +28,10 @@ Prerequisites:
   * check the dependencies pulled by such packages: they must not overwrite existing packages in XCP-ng;
   * know you're doing it at your own risk and be prepared to fix any issues that would arise, especially unforeseen upgrade issues (we can't test upgrade scenarios if anything can be installed on your systems).
 
-Here are the steps to upgrade, as root:
+Once installed, keep your system regularly updated with `yum update` or via Xen Orchestra (see [[Updates Howto]]).
+
+### From XCP-ng 7.4.1
+As root:
 ```
 wget https://updates.xcp-ng.org/7/xcp-ng-7.5.repo -O /etc/yum.repos.d/xcp-ng.repo
 yum clean metadata
@@ -39,7 +40,12 @@ yum update
 # then reboot the host. ALWAYS REBOOT THE POOL MASTER FIRST.
 ```
 
-Once installed, keep it updated with `yum update` or via Xen Orchestra (see [[Updates Howto]]). No need to do it right after the upgrade since updates repositories are taken into account during upgrade already.
+### From XCP-ng 7.4.0
+Same procedure as for 7.4.1, with one additional step before reboot:
+```
+# workaround a bug in old xcp-featured
+yum reinstall xcp-featured
+```
 
 ## Upgrade from XenServer
 This is exactly like upgrading to a newer XenServer version. Just insert the ISO and follow the instructions! More details are available on the [Download Page](https://xcp-ng.org/download/).
