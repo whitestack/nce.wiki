@@ -87,13 +87,15 @@ Once your host's network is set up, we'll look at configuring the XCP-ng virtual
 
      ![XCP Workstation 14 Correctly Working](https://preview.ibb.co/dCikLU/11.png)
 
-## Nested XCP-ng using QEMU/KVM 
-
-_Work in Progress_
 
 ## Nested XCP-ng using Microsoft Hyper-V (Windows 10 / Windows Server 2016)
 
 _Work in Progress_
+
+## Nested XCP-ng using QEMU/KVM 
+
+_Work in Progress_
+
 
 
 
