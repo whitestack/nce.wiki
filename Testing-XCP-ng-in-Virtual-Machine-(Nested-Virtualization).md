@@ -4,9 +4,9 @@ Warning : **_This practice is not recommended for production, nested virtualizat
 
 Here is the list of hypervisors on which you can try XCP-ng : 
 
-* [VMware]()
-* [Hyper-V]()
-* [QEMU/KVM]()
+* [VMware](https://github.com/xcp-ng/xcp/wiki/Testing-XCP-ng-in-Virtual-Machine-(Nested-Virtualization)#nested-xcp-ng-using-vmware-esxi-and-workstation)
+* [Hyper-V](https://github.com/xcp-ng/xcp/wiki/Testing-XCP-ng-in-Virtual-Machine-(Nested-Virtualization)#nested-xcp-ng-using-microsoft-hyper-v-windows-10---windows-server-2016)
+* [QEMU/KVM](https://github.com/xcp-ng/xcp/wiki/Testing-XCP-ng-in-Virtual-Machine-(Nested-Virtualization)#nested-xcp-ng-using-qemukvm)
 
 
 ***
