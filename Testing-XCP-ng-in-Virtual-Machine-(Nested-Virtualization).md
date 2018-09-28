@@ -121,31 +121,14 @@ The VM settings :
    `Set-VMProcessor -VMName <Your XCP-ng VM name> -ExposeVirtualizationExtensions $true`
 
 * Then, it will be about configuring the network to allow guest virtual machines to access to the outside network. Two options are possible, it will also depend on your version of Windows : 
-  - MAC Address Spoofing : 
 
     `Get-VMNetworkAdapter -VMName <Your XCP-ng VM name> | Set-VMNetworkAdapter -MacAddressSpoofing On`
 
-  - NAT : **Since Windows 10 1709, a NAT switch is available by default ("Default Switch")**
-  
-    Create a NAT virtual switch using a PowerShell Administrator prompt :
-
-    `New-VMSwitch -Name "XCP-NAT" -SwitchType Internal`
-
-    `New-NetNat –Name "HV-NAT" –InternalIPInterfaceAddressPrefix "192.168.10.0/24"`
-
-    **Note that the subnet and IP address are just an example, you can choose another of your choice depending on your environment.**
-
-    Assign an IP address to the network interface of your Hyper-V host  :
-
-    `Get-NetAdapter "vEthernet (XCP-NAT)" | New-NetIPAddress -IPAddress 192.168.10.1 -AddressFamily IPv4 -PrefixLength 24`
-
-    **Important : An IP address and a gateway must be assigned to each nested virtual machine in this case**
+    **Important : This settings has to be applied even if you use the NAT Default Switch (since Windows 10 1709)**
 
 * After these configurations, you should be able to manage this XCP-ng host from XCP-ng Center or from a Xen Orchestra instance.
 
 ![Windows Server on XCP-ng under Hyper-V](http://image.noelshack.com/fichiers/2018/39/5/1538145459-2.png)
-
-
 
 ## Nested XCP-ng using QEMU/KVM 
 
