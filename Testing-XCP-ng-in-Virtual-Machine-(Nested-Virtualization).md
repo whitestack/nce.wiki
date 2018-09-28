@@ -120,7 +120,7 @@ The VM settings :
 
    `Set-VMProcessor -VMName <Your XCP-ng VM name> -ExposeVirtualizationExtensions $true`
 
-* Then, it will be about configuring the network to allow guest virtual machines to access to the outside network. Two options are possible, it will also depend on your version of Windows : 
+* Then, it will be about configuring the network to allow guest virtual machines to access to the outside network. 
 
     `Get-VMNetworkAdapter -VMName <Your XCP-ng VM name> | Set-VMNetworkAdapter -MacAddressSpoofing On`
 
