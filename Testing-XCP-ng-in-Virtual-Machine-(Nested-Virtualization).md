@@ -2,7 +2,17 @@ This page details how to install XCP-ng under the differents market hypervisor, 
 
 Warning : **_This practice is not recommended for production, nested virtualization has only tests/labs purpose._**
 
-## Nested XCP-ng using VMware (ESXi & Workstation Pro)
+Here is the list of hypervisors on which you can try XCP-ng : 
+
+* [VMware]()
+* [Hyper-V]()
+* [QEMU/KVM]()
+
+
+***
+
+
+## Nested XCP-ng using VMware (ESXi and Workstation)
 
 _The following steps can be performed under VMware Workstation Pro, the settings will remain the same but the configuration will be slightly different. We will discuss this point at the end of this section about VMware._
 
@@ -61,8 +71,6 @@ Once your host's network is set up, we'll look at configuring the XCP-ng virtual
 
    * You can then create a virtual machine and test how it works (network especially).
 
-     ![Test Debian VM](https://preview.ibb.co/hcWN0U/Capture.png)
-
 ### Configuration under VMware Workstation Pro 14
 
    * Create a XCP-ng virtual machine like in ESXi.
@@ -85,17 +93,60 @@ Once your host's network is set up, we'll look at configuring the XCP-ng virtual
 
    * Check if the virtual machine correctly works by trying to connect using XCP-ng Center and by creating a virtual machine on your nested XCP-ng.
 
-     ![XCP Workstation 14 Correctly Working](https://preview.ibb.co/dCikLU/11.png)
+
+## Nested XCP-ng using Microsoft Hyper-V (Windows 10 - Windows Server 2016)
 
 
-## Nested XCP-ng using Microsoft Hyper-V (Windows 10 / Windows Server 2016)
+_The following steps can be performed with Hyper-V on Windows 10 (version 1607 minimum) and Windows Server 2016 (Hyper-V Server also). The settings will remain the same for both OS._
 
-_Work in Progress_
+**This feature is not available with Windows 8 and Windows Server 2012/2012 R2 AND an Intel CPU is required (AMD not supported yet).**
+
+Unlike VMware, you must first create the virtual machine to configure nested virtualization. Indeed, under Hyper-V, the configuration of the nested virtualization is a parameter to be applied to the virtual machine, it is not a global configuration of the hypervisor.
+
+### XCP-ng virtual machine settings
+
+The configuration of the virtual machine uses legacy components. Indeed XenServer / XCP-ng does not have the necessary drivers to work on a "modern" Hyper-V virtual hardware . **The consequences are that the performance of this XCP-ng virtual machine will be poor.**
+
+The VM settings : 
+* **VM Generation** : 1 (even if the latest versions of CentOS work in Gen 2)
+* **Memory** : 4GB minimum 
+* **Disk Controller** : IDE 
+* **Dynamic Memory** : Disabled (even if activated, the hypervisor will disable it in case of nested virtualization)
+* **Network Controller** : Legacy Network Card
+
+### CPU and Network settings
+ 
+* Once the virtual machine is created, it is possible to enable nested virtualization for this virtual machine. Open a PowerShell Administrator prompt : 
+
+   `Set-VMProcessor -VMName <Your XCP-ng VM name> -ExposeVirtualizationExtensions $true`
+
+* Then, it will be about configuring the network to allow guest virtual machines to access to the outside network. Two options are possible, it will also depend on your version of Windows : 
+  - MAC Address Spoofing : 
+
+    `Get-VMNetworkAdapter -VMName <Your XCP-ng VM name> | Set-VMNetworkAdapter -MacAddressSpoofing On`
+
+  - NAT : **Since Windows 10 1709, a NAT switch is available by default ("Default Switch")**
+  
+    Create a NAT virtual switch using a PowerShell Administrator prompt :
+
+    `New-VMSwitch -Name "XCP-NAT" -SwitchType Internal`
+
+    `New-NetNat –Name "HV-NAT" –InternalIPInterfaceAddressPrefix "192.168.10.0/24"`
+
+    **Note that the subnet and IP address are just an example, you can choose another of your choice depending on your environment.**
+
+    Assign an IP address to the network interface of your Hyper-V host  :
+
+    `Get-NetAdapter "vEthernet (XCP-NAT)" | New-NetIPAddress -IPAddress 192.168.10.1 -AddressFamily IPv4 -PrefixLength 24`
+
+    **Important : An IP address and a gateway must be assigned to each nested virtual machine in this case**
+
+* After these configurations, you should be able to manage this XCP-ng host from XCP-ng Center or from a Xen Orchestra instance.
+
+![Windows Server on XCP-ng under Hyper-V](http://image.noelshack.com/fichiers/2018/39/5/1538145459-2.png)
+
+
 
 ## Nested XCP-ng using QEMU/KVM 
 
 _Work in Progress_
-
-
-
-
