@@ -33,6 +33,7 @@ This is a community-contributed wiki that anyone with a github account can modif
 * [[Licenses]]
 * Installation:
   * [[Installation Howto]]
+  * [[Hardware Compatibility List (HCL)]]
   * [[PXE]]
   * [[Software RAID]]
   * [[Testing XCP-ng in Virtual Machine (Nested Virtualization)]]
