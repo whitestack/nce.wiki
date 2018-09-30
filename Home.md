@@ -44,7 +44,7 @@ This is a community-contributed wiki that anyone with a github account can modif
 
 ## Managing your XCP-ng
 * Web management interface: [Xen Orchestra](https://xen-orchestra.com/docs/)
-* Windows management client: [[XCP-ng Center]]
+* Windows management client: [XCP-ng Center](https://github.com/xcp-ng/xenadmin/wiki)
 
 ## Storage
 * [[Overview of storage in XCP-ng]]
