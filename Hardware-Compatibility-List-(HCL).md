@@ -14,6 +14,10 @@ The same as Citrix (R) XenServer (R) at http://hcl.xenserver.org/
 - PCI-Device-ID: 0720
 
 Make sure firmware and driver version are on the same main version number, e.g. Firmware 11.2 <-> Driver 11.2
+* Know to work with latest Firmware 11.2.1153.23
+    * Bootable Upgrade ISO: https://docs.broadcom.com/docs/12378839
+    * Firmware Release Notes: https://docs.broadcom.com/docs/12378898
+    * Linux Driver Release Notes: https://docs.broadcom.com/docs/1211170215974
 
 Known Issues (if the version numbers dont match)
 
