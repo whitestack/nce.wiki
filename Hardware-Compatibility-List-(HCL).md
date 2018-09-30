@@ -24,7 +24,7 @@ you must reboot the system after each firmware update." (from Release Notes)
 * Firmware Release Notes: https://docs.broadcom.com/docs/12378898
 * Linux Driver Release Notes: https://docs.broadcom.com/docs/1211170215974
 
-Known Issues (if the version numbers dont match)
+Known Issues (with old firmware; also on XenServer 7.2 with current firmware)
 
 * Card Lockup
     * pulling the network cable puts the card in a locked state, LED's keeps flashing; puting the cable back does nothing; network connection keeps lost
