@@ -15,6 +15,9 @@ The same as Citrix (R) XenServer (R) at http://hcl.xenserver.org/
 
 Know to work with latest Firmware 11.2.1153.23 on XCP-ng 7.5
 * Bootable Upgrade ISO: https://docs.broadcom.com/docs/12378839
+    * If you comming from firmware below 10.0.803.37 -> "You must perform the firmware
+update procedure twice to ensure that the flash regions are properly configured, and
+you must reboot the system after each firmware update." (from Release Notes)
 * Firmware Release Notes: https://docs.broadcom.com/docs/12378898
 * Linux Driver Release Notes: https://docs.broadcom.com/docs/1211170215974
 
