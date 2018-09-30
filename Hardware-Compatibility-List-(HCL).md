@@ -8,9 +8,12 @@ The same as Citrix (R) XenServer (R) at http://hcl.xenserver.org/
 
 ### Network Cards
 
+
+***
+
 #### Emulex Corporation OneConnect NIC (Skyhawk) (rev 10) - 10Gbps NIC "OCe14102-NT"
 
-- PCI-Vendor-ID: 10df
+- PCI-Vendor-ID: 10df (Emulex Corporation)
 - PCI-Device-ID: 0720
 
 Know to work with latest Firmware 11.2.1153.23 on XCP-ng 7.5
@@ -29,3 +32,15 @@ Known Issues (if the version numbers dont match)
         * Short Term: power off the host and pull power cords (the card needs to be complete powerless!, just switching the host OFF is not enough)
         * Long Term: Upgrade Firmware to match XCP-ng Driver version (for XCP-ng 7.5 -> 11.2.XXXXX)
 
+***
+
+
+#### Emulex Corporation OneConnect 10Gb NIC (be3) (rev 01)
+also know as "HPE FlexFabric 10Gb 2-port 554FLB Adapter"
+
+- PCI-Vendor-ID: 19a2 (Emulex Corporation)
+- PCI-Device-ID: 0710
+
+Known Issues
+
+* Bond failing after upgrade to XCP-ng 7.5 (https://xcp-ng.org/forum/post/4001)
