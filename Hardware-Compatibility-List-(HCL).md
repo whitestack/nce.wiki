@@ -44,3 +44,13 @@ also know as "HPE FlexFabric 10Gb 2-port 554FLB Adapter"
 Known Issues
 
 * Bond failing after upgrade to XCP-ng 7.5 (https://xcp-ng.org/forum/post/4001)
+
+
+***
+
+
+#### Broadcom Netxtreme II VCM57711E
+
+Using default `bnx2x` driver, triggering kernel Oops on XCP-ng 7.5 (no ping and freezing the host)
+
+Working on finding workarounds
