@@ -4,6 +4,10 @@
 
 The same as Citrix (R) XenServer (R) at http://hcl.xenserver.org/
 
+**Exceptions**: XenServer includes the following proprietary packages from vendors, that XCP-ng does not provide for legal reasons:
+* QLogic: `QConvergeConsoleCLI-Citrix` and `QCS-CLI` (the `QCScli` binary). They can be downloaded from http://driverdownloads.qlogic.com. The packages for Citrix XenServer work in XCP-ng.
+* Emulex: `elxocmcore`, `elxocmcorelibs` and `elxocmlibhbaapi`. "elxocm" stands for "Emulex One Command Manager". Can be downloaded from https://www.broadcom.com/products/storage/fibre-channel-host-bus-adapters/onecommand-manager-centralized (choose the packages for XenServer).
+
 ## Non Citrix HCL hardware
 
 Hardware outside the HCL may or may not work, depending on how well the drivers are supported by the linux kernel included in XCP-ng. This section is a community-enriched list of pieces of hardware that do not belong to the HCL, along with information about how well they work (or not), workarounds, etc.
