@@ -2,11 +2,7 @@
 
 ## General
 
-The same as Citrix (R) XenServer (R) at http://hcl.xenserver.org/
-
-**Exceptions**: XenServer includes the following proprietary packages from vendors, that XCP-ng does not provide for legal reasons:
-* QLogic: `QConvergeConsoleCLI-Citrix` and `QCS-CLI` (the `QCScli` binary). They can be downloaded from http://driverdownloads.qlogic.com. The packages for Citrix XenServer work in XCP-ng.
-* Emulex: `elxocmcore`, `elxocmcorelibs` and `elxocmlibhbaapi`. "elxocm" stands for "Emulex One Command Manager". Can be downloaded from https://www.broadcom.com/products/storage/fibre-channel-host-bus-adapters/onecommand-manager-centralized (choose the packages for XenServer).
+The same as Citrix (R) XenServer (R) at http://hcl.xenserver.org/, with exceptions listed at the end of this page.
 
 ## Non Citrix HCL hardware
 
@@ -63,3 +59,11 @@ Using default `bnx2x` driver, triggering kernel Oops on XCP-ng 7.5 (no ping and 
 
 
 Working on finding workarounds
+
+## Exceptions to Citrix HCL
+
+### Proprietary management tools
+The following vendor tools are shipped by default with XenServer and are absent from XCP-ng for legal reasons.
+
+* QLogic: `QConvergeConsoleCLI-Citrix` and `QCS-CLI` (the `QCScli` binary). They can be downloaded from http://driverdownloads.qlogic.com. The packages for Citrix XenServer work in XCP-ng.
+* Emulex: `elxocmcore`, `elxocmcorelibs` and `elxocmlibhbaapi`. "elxocm" stands for "Emulex One Command Manager". Can be downloaded from https://www.broadcom.com/products/storage/fibre-channel-host-bus-adapters/onecommand-manager-centralized (choose the packages for XenServer).
