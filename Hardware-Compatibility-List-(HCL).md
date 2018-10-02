@@ -6,6 +6,8 @@ The same as Citrix (R) XenServer (R) at http://hcl.xenserver.org/
 
 ## Non Citrix HCL hardware
 
+Hardware outside the HCL may or may not work, depending on how well the drivers are supported by the linux kernel included in XCP-ng. This section is a community-enriched list of pieces of hardware that do not belong to the HCL, along with information about how well they work (or not), workarounds, etc.
+
 ### Network Cards
 
 
