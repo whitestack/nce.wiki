@@ -4,7 +4,7 @@
 
 The same as Citrix (R) XenServer (R) at http://hcl.xenserver.org/
 
-## Exceptions
+## Non Citrix HCL hardware
 
 ### Network Cards
 
