@@ -51,7 +51,7 @@ Known Issues
 ***
 
 
-#### Broadcom Netxtreme II VCM57711E
+#### Broadcom Netxtreme II BCM57711E
 
 Using default `bnx2x` driver, triggering kernel Oops on XCP-ng 7.5 (no ping and freezing the host):
 
