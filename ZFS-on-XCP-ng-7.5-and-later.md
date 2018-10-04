@@ -4,7 +4,7 @@ We introduced experimental ZFS support in XCP-ng 7.5.
 
 This is experimental, use at your own risks!
 
-## Knowledge
+## ZFS Knowledge
 
 * Wikipedia: https://en.wikipedia.org/wiki/ZFS
 * OpenZFS Basisc: https://www.youtube.com/watch?v=MsY-BafQgj4
