@@ -27,7 +27,29 @@ More info about how to test on https://xcp-ng.org/2018/08/03/xcp-ng-with-zfs/
 
 ## Setup
 
-**Help needed to write this part**
+For documentation purposes we assume you want the four drives `/sdv/sdb`, `/dev/sdc`, `/dev/sdd` and `/dev/sde` put into a RAID10 like ZFS pool called `tank`. But of course you can create the ZFS volume as you want (mirror, RAID-Z/Z2/Z3, single disk for testing, with SSD-caches ... it's entirely up to you.)
+
+### 1.) Create the pool
+
+`zpool create tank mirror /dev/sdb /dev/sdc mirror /dev/sdd /dev/sde`
+
+If you use 4K drives (aka Advanced Format)
+
+`zpool create -o ashift=12 tank mirror /dev/sdb /dev/sdc mirror /dev/sdd /dev/sde`
+
+### 2.) Create a dataset
+
+`zfs create tank/zfssr`
+
+### 3.) Set some options
+
+* disable sync to disk for better performance: `zfs set sync=disabled tank/zfssr`
+* turn on (cheap but effective) compression: `zfs set compress=lz4 tank/zfssr`
+* don't log accesstime for better performance: `zfs set atime=off tank/zfssr`
+
+### 4.) Create Storage Repository
+
+`xe sr-create host-uuid=YOUR_HOST_UUID name-label=zfssr type=file other-config:o_direct=false device-config:location=/tank/zfssr`
 
 ## Downgrading
 If you need to go back to the base versions of blktap and vhd-tool: `yum downgrade blktap vhd-tool`
