@@ -26,6 +26,7 @@ This is a community-contributed wiki that anyone with a github account can modif
 * [[git repositories]]
 * [[How to (re)build a RPM package]]
 * [[Custom kernel driver Howto]]
+* [Windows PV-Drivers Development](https://github.com/xcp-ng/win-pv-drivers/wiki)
 
 ## General Documentation
 * [[What's XCP-ng?]]
