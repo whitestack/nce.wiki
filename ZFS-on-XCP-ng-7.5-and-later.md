@@ -4,6 +4,10 @@ We introduced experimental ZFS support in XCP-ng 7.5.
 
 This is experimental, use at your own risks!
 
+## Planning
+
+Consider to assign more RAM to Dom0 because ZFS (in standard configuration) uses half the RAM as cache!
+
 ## Installation
 To make it work, you need to install experimental patched versions of `blktap` and `vhd-tool` from the `xcp-ng-extras` repository:
 
@@ -58,6 +62,10 @@ zfs create tank/zfssr
 ```
 xe sr-create host-uuid=YOUR_HOST_UUID name-label=zfssr type=file other-config:o_direct=false device-config:location=/tank/zfssr
 ```
+
+## Monitor your pool
+
+
 
 ## Downgrading
 If you need to go back to the base versions of blktap and vhd-tool: `yum downgrade blktap vhd-tool`
