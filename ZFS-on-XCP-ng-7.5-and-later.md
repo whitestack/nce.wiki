@@ -4,6 +4,12 @@ We introduced experimental ZFS support in XCP-ng 7.5.
 
 This is experimental, use at your own risks!
 
+## Knowledge
+
+* Wikipedia: https://en.wikipedia.org/wiki/ZFS
+* OpenZFS Basisc: https://www.youtube.com/watch?v=MsY-BafQgj4
+* Blog full of usefull information: http://www.zfsbuild.com
+
 ## Planning
 
 Consider to assign more RAM to Dom0 because ZFS (in standard configuration) uses half the RAM as cache!
@@ -65,7 +71,16 @@ xe sr-create host-uuid=YOUR_HOST_UUID name-label=zfssr type=file other-config:o_
 
 ## Monitor your pool
 
+Status of your pool
 
+```
+zpool status
+```
+
+Performance of your pool
+```
+zpool iostat -v 1
+```
 
 ## Downgrading
 If you need to go back to the base versions of blktap and vhd-tool: `yum downgrade blktap vhd-tool`
