@@ -31,17 +31,23 @@ For documentation purposes we assume you want the four drives `/sdv/sdb`, `/dev/
 
 ### 1.) Create the pool
 
-`zpool create tank mirror /dev/sdb /dev/sdc mirror /dev/sdd /dev/sde`
+```
+zpool create tank mirror /dev/sdb /dev/sdc mirror /dev/sdd /dev/sde
+```
 
 If you use 4K drives (aka Advanced Format)
 
-`zpool create -o ashift=12 tank mirror /dev/sdb /dev/sdc mirror /dev/sdd /dev/sde`
+```
+zpool create -o ashift=12 tank mirror /dev/sdb /dev/sdc mirror /dev/sdd /dev/sde
+```
 
 ### 2.) Create a dataset
 
-`zfs create tank/zfssr`
+```
+zfs create tank/zfssr
+```
 
-### 3.) Set some options
+### 3.) Set some options (optional)
 
 * disable sync to disk for better performance: `zfs set sync=disabled tank/zfssr`
 * turn on (cheap but effective) compression: `zfs set compress=lz4 tank/zfssr`
@@ -49,7 +55,9 @@ If you use 4K drives (aka Advanced Format)
 
 ### 4.) Create Storage Repository
 
-`xe sr-create host-uuid=YOUR_HOST_UUID name-label=zfssr type=file other-config:o_direct=false device-config:location=/tank/zfssr`
+```
+xe sr-create host-uuid=YOUR_HOST_UUID name-label=zfssr type=file other-config:o_direct=false device-config:location=/tank/zfssr
+```
 
 ## Downgrading
 If you need to go back to the base versions of blktap and vhd-tool: `yum downgrade blktap vhd-tool`
