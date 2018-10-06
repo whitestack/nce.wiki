@@ -2,7 +2,7 @@ Draft!
 
 # Requirements
 
-* SR-IOV compatible mainboard
+* SR-IOV / ASPM compatible mainboard
 * SR-IOV compatible CPU
 * SR-IOV compatible network card
 * SR-IOV compatible drivers for XCP-ng
@@ -14,6 +14,7 @@ TBD
 # Setup
 
 1. enable SR-IOV in your BIOS
+2. enable ASPM (seem to be needed acording to https://www.juniper.net/documentation/en_US/contrail3.1/topics/concept/sriov-with-vrouter-vnc.html and https://www.supermicro.com/support/faqs/faq.cfm?faq=26448)
 2. enable SR-IOV in your network card firmware
 3. TBD
 
