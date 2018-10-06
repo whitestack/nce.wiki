@@ -2,10 +2,21 @@ Draft!
 
 # Requirements
 
-* SR-IOv compatible mainboard
-* SR-IOv compatible CPU
-* SR-IOv compatible network card
-* SR-IOv compatible drivers for XCP-ng
+* SR-IOV compatible mainboard
+* SR-IOV compatible CPU
+* SR-IOV compatible network card
+* SR-IOV compatible drivers for XCP-ng
+
+# Planning
+
+TBD
+
+# Setup
+
+1. enable SR-IOV in your BIOS
+2. enable SR-IOV in your network card firmware
+3. TBD
+
 
 # Knowledge
 
