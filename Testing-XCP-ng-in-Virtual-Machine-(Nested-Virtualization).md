@@ -4,6 +4,7 @@ Warning : **_This practice is not recommended for production, nested virtualizat
 
 Here is the list of hypervisors on which you can try XCP-ng : 
 
+* [XCP-ng](https://github.com/xcp-ng/xcp/wiki/Testing-XCP-ng-in-Virtual-Machine-%28Nested-Virtualization%29/_edit#nested-xcp-ng-using-xcp-ng)
 * [VMware ESXi & Workstation](https://github.com/xcp-ng/xcp/wiki/Testing-XCP-ng-in-Virtual-Machine-(Nested-Virtualization)#nested-xcp-ng-using-vmware-esxi-and-workstation)
 * [Hyper-V 2016](https://github.com/xcp-ng/xcp/wiki/Testing-XCP-ng-in-Virtual-Machine-(Nested-Virtualization)#nested-xcp-ng-using-microsoft-hyper-v-windows-10---windows-server-2016)
 * [QEMU/KVM](https://github.com/xcp-ng/xcp/wiki/Testing-XCP-ng-in-Virtual-Machine-(Nested-Virtualization)#nested-xcp-ng-using-qemukvm)
@@ -11,6 +12,11 @@ Here is the list of hypervisors on which you can try XCP-ng :
 
 ***
 
+## Nested XCP-ng using XCP-ng
+* create a new VM from CentOS 7 template with minimum 2 vCPU and 4GB RAM
+* change disk size to 100GB
+* enable nested virtualisation with the special command on CLI: `xe vm-param-set uuid=<UUID> platform:exp-nested-hvm=true`
+* use it like normal :-)
 
 ## Nested XCP-ng using VMware (ESXi and Workstation)
 
