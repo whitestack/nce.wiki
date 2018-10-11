@@ -6,7 +6,7 @@ So for important files, a good habit is to check the file against a [cryptograph
 
 **But what if someone also modified the hash file?**
 
-This is a valid concern: maybe you are downloading from a mirror whose owner you don't trust fully, or maybe the server you are downloading from has been hacked. Enter [cryptographic signatures](https://en.wikipedia.org/wiki/Digital_signature). Files can be signed with a private key, and you can use the corresponding public key to check the validity of the signature.
+This is a valid concern: maybe you are downloading from a mirror whose owner you don't trust fully, or maybe the server you are downloading from has been hacked. If someone managed to modify the file you want to download, they probably also modified the hash file too. That's where we need [cryptographic signatures](https://en.wikipedia.org/wiki/Digital_signature). Files can be signed with a private key, and you can use the corresponding public key to check the validity of the signature.
 
 ## In XCP-ng
 
