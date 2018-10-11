@@ -41,6 +41,7 @@ This is a community-contributed wiki that anyone with a github account can modif
 * **Upgrade** to a newer release of XCP-ng or from XenServer: [[Upgrade Howto]]
 * **Update** an existing system, apply patches: [[Updates Howto]]
 * Migrate from another hypervisor (VMware, HyperV...): [[Hypervisor Migration Howto]]
+* [[How to check the authenticity of files downloaded from XCP mirrors]]
 * [[Useful additional packages for XCP-ng]]
 * [[Guest tools]]
 
