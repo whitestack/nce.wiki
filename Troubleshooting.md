@@ -7,3 +7,12 @@ It's mostly releated to an inserted iso that is no longer accessible.
 
 #### Solution
 Eject the iso on those VM's.
+
+## I had some scripts/tools installed and after the upgrade all is gone! Help!
+
+#### Cause
+XCP-ng iso upgrade is a reinstall that saves your XAPI database (Settings/VM Metadata).
+But it also creates a backup on a second partition (mostly on /dev/sda2)
+
+#### Solution
+To access the backup (with all your tools and modifications) just mount /dev/sda2.
