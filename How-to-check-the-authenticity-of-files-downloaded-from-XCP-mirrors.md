@@ -100,7 +100,7 @@ Verify the authenticity of the `SHA256SUMS` file.
 gpg --verify SHA256SUMS.asc SHA256SUMS
 ```
 
-Now that we trust the SHA256SUMS file's authenticity, let's check the integrity of the `.repo` file.
+Now that we trust the authenticity of the `SHA256SUMS` file authenticity, let's check the integrity of the `.repo` file.
 ```
 sha256sum -c SHA256SUMS 2>&1 | grep OK
 ```
