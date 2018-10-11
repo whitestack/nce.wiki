@@ -38,9 +38,9 @@ This is a community-contributed wiki that anyone with a github account can modif
   * [[PXE]]
   * [[Software RAID]]
   * [[Testing XCP-ng in Virtual Machine (Nested Virtualization)]]
-* Upgrade from a previous release of XCP-ng or from XenServer: [[Upgrade Howto]]
+* **Upgrade** to a newer release of XCP-ng or from XenServer: [[Upgrade Howto]]
+* **Update** an existing system, apply patches: [[Updates Howto]]
 * Migrate from another hypervisor (VMware, HyperV...): [[Hypervisor Migration Howto]]
-* Update an existing system, apply patches: [[Updates Howto]]
 * [[Useful additional packages for XCP-ng]]
 * [[Guest tools]]
 
