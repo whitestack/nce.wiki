@@ -1,0 +1,1 @@
+See https://xcp-ng.org/blog/2018/09/21/xcp-ng-new-install-features/
