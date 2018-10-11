@@ -4,9 +4,9 @@ For updates that don't change the version numbers (bugfixes, security fixes), se
 
 Warnings:
 * Always upgrade and reboot the pool master **FIRST**
-* If HA is enabled, disable it before upgrading
+* If HA (High Availability) is enabled, disable it before upgrading
 
-## Recommended way: using the installation ISO
+## Using the installation ISO (recommended)
 This is the standard XenServer way.
 
 * Download the installation ISO from the [download page](https://xcp-ng.org/download/).
@@ -19,7 +19,7 @@ If you can't boot from the ISO, there's an alternate method documented at the bo
 
 Once installed, keep the system updated with `yum update` or via Xen Orchestra (see [[Updates Howto]]). Do it once right after the installation because updates may already be available and fix bugs or security issues.
 
-## Experimental way: from command line
+## From command line (experimental)
 This method is still experimental, because there are more things that can go wrong when you upgrade 500 packages one by one than when you reinstall from scratch (which is what the installation ISO does, without losing your data of course). Upgrade via installation ISO is also the only upgrade method that creates a backup of the old system to a backup partition before installing the new version.
 
 Prerequisites:
