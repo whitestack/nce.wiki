@@ -110,7 +110,7 @@ It should display:
 xcp-ng-7.6.repo: OK
 ```
 
-### Check repository metadata and RPMs
+## About repository metadata and RPMs
 Those are signed with the same key, but you don't need to verify them manually: since XCP-ng 7.6, the key is installed directly on the system and used by `yum` and `rpm` each time you update or install packages from the repositories of XCP-ng.
 
 This is defined for each subrepository (`xcp-ng-base`, `xcp-ng-updates`, `xcp-ng-extras`, etc.) by the following variables in `/etc/yum.repos.d/xcp-ng.repo`:
