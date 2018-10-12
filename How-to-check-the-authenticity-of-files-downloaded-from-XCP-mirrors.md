@@ -74,7 +74,7 @@ gpg --verify SHA256SUMS.asc SHA256SUMS
 
 Now that we trust the authenticity of the `SHA256SUMS` file, let's check the integrity of the `.iso` file.
 ```
-sha256sum -c SHA256SUMS 2>&1 | grep OK
+LC_ALL=C sha256sum -c SHA256SUMS 2>&1 | grep OK
 ```
 
 It should display:
@@ -102,7 +102,7 @@ gpg --verify SHA256SUMS.asc SHA256SUMS
 
 Now that we trust the authenticity of the `SHA256SUMS` file authenticity, let's check the integrity of the `.repo` file.
 ```
-sha256sum -c SHA256SUMS 2>&1 | grep OK
+LC_ALL=C sha256sum -c SHA256SUMS 2>&1 | grep OK
 ```
 
 It should display:
