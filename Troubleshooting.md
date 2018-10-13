@@ -8,8 +8,29 @@ There is our handy **3-Step-Guide**:
 
 # Topics
 
+* [Common Problems](#common-problems)
 * [Windows Management Agent / Windows PV-Tools](#windows-management-agent--windows-pv-tools)
 * [After Upgrade](#after-upgrade)
+
+# Common Problems
+
+### Blank screen (on an linux VM)
+
+#### Cause
+Your VM bootet just fine. You see a blank console because of driver related issues.
+
+#### Quick Solution
+please try to
+* press `ALT` + `->` to switch to next console
+* press `TAB` to escape boot splash
+* press `ESC`
+
+#### Solution (draft! has to be tested/validated)
+
+* Blacklisting (Source: https://xcp-ng.org/forum/post/1707)
+> Usually, when you install a recent distro in PVHVM (using other media) and you get a blank screen, try blacklisting > by adding the following in your grub command at the end
+>
+> modprobe.blacklist=bochs_drm  
 
 
 # Windows Management Agent / Windows PV-Tools
