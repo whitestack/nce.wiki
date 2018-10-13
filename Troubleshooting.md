@@ -14,6 +14,7 @@ There is our handy **3-Step-Guide**:
 
 # Common Problems
 
+
 ### Blank screen (on an linux VM)
 
 #### Cause
@@ -32,8 +33,19 @@ please try to
 >
 > modprobe.blacklist=bochs_drm  
 
+***
+
+### VM not in expected power state
+
+#### Cause
+The XAPI database think's that the VM is On / Off. But this are fake news ;-)
+
+#### Solution
+Restart toolstack on CLI `xe-toolstack-restart`
+
 
 # Windows Management Agent / Windows PV-Tools
+
 
 ### I got the error message "Windows Management Agent failed to install" direct after installing it
 
