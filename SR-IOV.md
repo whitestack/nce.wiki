@@ -9,7 +9,7 @@ Draft!
 
 # Limitations
 
-* Live Migration of a VM using SR-IOV is not possible
+* Live Migration of a VM that uses SR-IOV is not possible
 
 # Planning
 
