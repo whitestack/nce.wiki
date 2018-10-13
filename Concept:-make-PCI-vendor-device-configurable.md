@@ -5,6 +5,12 @@ Start a VM in various "modes" to support different PV-Tools
 * plain PV-Tools from Xen-Project
 * XCP-ng PV-Tools
 
+# Why
+
+To be able to submit our PV-Drivers to Windows Update we need to use another PCI-Device than Citrix.
+
+# How
+
 Special PCI-devices are passed to every VM.
 
 Example: Windows 10 64Bit (XCP-ng 7.5)
