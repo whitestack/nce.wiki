@@ -21,7 +21,7 @@ Your VM bootet just fine. You see a blank console because of driver related issu
 
 #### Quick Solution
 please try to
-* press `ALT` + `->` to switch to next console
+* press `ALT` + `right Arrow` to switch to next console
 * press `TAB` to escape boot splash
 * press `ESC`
 
