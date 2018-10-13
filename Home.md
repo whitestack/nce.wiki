@@ -45,6 +45,7 @@ This is a community-contributed wiki that anyone with a github account can modif
 * [[How to check the authenticity of files downloaded from XCP mirrors]]
 * [[Useful additional packages for XCP-ng]]
 * [[Guest tools]]
+* [[Glossary]]
 
 ## Managing your XCP-ng
 * Web management interface: [Xen Orchestra](https://xen-orchestra.com/docs/)
