@@ -1,3 +1,11 @@
+# General
+
+There is our handy 3-Step-Guide:
+
+1. Check the [logfiles](https://github.com/xcp-ng/xcp/wiki/Logfiles). Check your settings.
+2. Get help at our [forum](https://xcp-ng.org/forum), get help at IRC #xcp-ng on Freenode.
+3. Share your solution ([forum](https://xcp-ng.org/forum), [wiki](https://github.com/xcp-ng/xcp/wiki)) - others can benefit from your experience. And we are therefore officially proud of you! :heart: 
+
 # Topics
 
 * [Windows Management Agent / Windows PV-Tools](#windows-management-agent--windows-pv-tools)
@@ -6,25 +14,46 @@
 
 # Windows Management Agent / Windows PV-Tools
 
-## I got the error message "Windows Management Agent failed to install" direct after installing it
-### Cause
-The PV-Drivers you installed are not loaded yet. This is normal. You have to restart your Windows to do so. 
-Bit we don't know yet why this error message apears.
+### I got the error message "Windows Management Agent failed to install" direct after installing it
+
+#### Cause
+The PV-Drivers you installed are not loaded yet. This is normal. You have to restart your Windows to do so. But we don't know yet why this error message apears.
+
 #### Solution
 Restart your Windows and login in as administrative user. Follow the next message boxes, sometimes you have to reboot up to 3 times.
 
 
 # After Upgrade
 
-## Some of my VMs do not start. Error: "This operation cannot be performed because the specified virtual disk could not be found."
+### The Server stays in Maintenance Mode
+
+#### Causes and Solutions
+* You enabled the maintanance mode and forgot about it.
+    * No big deal, just exit maintenance mode :-)
+* The server is still booting.
+    * Take your time and let him boot up :-) this takes sometimes some time, but typically not longer than some minutes.
+* A Storage Repository (SR) could not be attached.
+    * Check the coressponding disk(s), network(s) and setting(s). Follow the [3-Step-Guide](#general).
+* There is a serious problem.
+    * Follow the [3-Step-Guide](#general). 
+
+***
+
+### Some of my VMs do not start. Error: "This operation cannot be performed because the specified virtual disk could not be found."
+
 #### Cause
 It's mostly releated to an inserted iso that is no longer accessible.
+
 #### Solution
 Eject the iso on those VM's.
 
-## I had some scripts/tools installed and after the upgrade all is gone! Help!
+***
+
+### I had some scripts/tools installed and after the upgrade all is gone! Help!
+
 #### Cause
 XCP-ng iso upgrade is a reinstall that saves only your XAPI database (Settings/VM Metadata).
 But it also creates a full backup of your previous XCP-ng/XenServer installation on a second partition, in most cases it's /dev/sda2.
+
 #### Solution
 To access the backup (with all your tools and modifications) just mount the backup partition (mostly /dev/sda2) and copy your data back.
