@@ -9,6 +9,9 @@ Here is the list of hypervisors on which you can try XCP-ng :
 * [Hyper-V 2016](https://github.com/xcp-ng/xcp/wiki/Testing-XCP-ng-in-Virtual-Machine-(Nested-Virtualization)#nested-xcp-ng-using-microsoft-hyper-v-windows-10---windows-server-2016)
 * [QEMU/KVM](https://github.com/xcp-ng/xcp/wiki/Testing-XCP-ng-in-Virtual-Machine-(Nested-Virtualization)#nested-xcp-ng-using-qemukvm)
 
+Here is the list of hypervisors on which you can try XCP-ng with limited possibilities:
+
+* Virtualbox (Nested Virtualisation not implemented - https://www.virtualbox.org/ticket/4032)
 
 ***
 
