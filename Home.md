@@ -17,6 +17,7 @@ This is a community-contributed wiki that anyone with a github account can modif
 * Pro support: https://xcp-ng.com/
 * [[FAQ]]
 * [[Troubleshooting]]
+    * [[Logfiles (and where to find them)|Logfiles]]
 * [[How to report bugs]]
 * [[Known Bugs]]
 
