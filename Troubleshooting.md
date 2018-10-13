@@ -1,6 +1,6 @@
 # General
 
-There is our handy **3-Step-Guide**:
+Here is our handy **3-Step-Guide**:
 
 1. Check the [logfiles](https://github.com/xcp-ng/xcp/wiki/Logfiles). Check your settings.
 2. Get help at our [forum](https://xcp-ng.org/forum), get help at IRC #xcp-ng on Freenode.
