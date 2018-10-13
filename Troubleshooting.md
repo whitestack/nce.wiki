@@ -1,6 +1,6 @@
 # General
 
-There is our handy 3-Step-Guide:
+There is our handy **3-Step-Guide**:
 
 1. Check the [logfiles](https://github.com/xcp-ng/xcp/wiki/Logfiles). Check your settings.
 2. Get help at our [forum](https://xcp-ng.org/forum), get help at IRC #xcp-ng on Freenode.
@@ -57,3 +57,19 @@ But it also creates a full backup of your previous XCP-ng/XenServer installation
 
 #### Solution
 To access the backup (with all your tools and modifications) just mount the backup partition (mostly /dev/sda2) and copy your data back.
+
+***
+
+### After upgrading my XCP-ng host is unstable, network card freezes, kernel errors, etc.
+
+#### Causes and Solutions
+
+* Maybe your hardware got an issue
+    * Check caps on your mainboard
+    * Check power supply
+    * Check cables
+    * Check drives SMART values with something like `smartctl -A /dev/sda` ([Smartmontools](https://www.smartmontools.org))
+    * Check memory with something like [Memtest86+](https://www.memtest.org)
+* Maybe we (or upstream Citrix XenServer) removed/updated something.
+    * Please check our [[HCL|Hardware-Compatibility-List-(HCL)]].
+    * Follow the [3-Step-Guide](#general).
