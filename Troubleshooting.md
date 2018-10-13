@@ -35,13 +35,13 @@ please try to
 
 ***
 
-### VM not in expected power state
+### Error: "VM not in expected power state"
 
 #### Cause
 The XAPI database think's that the VM is On / Off. But this are fake news ;-)
 
 #### Solution
-Restart toolstack on CLI `xe-toolstack-restart`
+Restart toolstack on CLI with the command `xe-toolstack-restart`. This just restarts the management services, all running VMs are untouched.
 
 
 # Windows Management Agent / Windows PV-Tools
