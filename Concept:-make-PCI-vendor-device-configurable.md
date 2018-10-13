@@ -60,12 +60,12 @@ qemu-dm-1
  -runas 65536.994
 ```
 
-
+Standard XEN device (to tell the OS that there is a XEN Hypervisor)
 ```
  -device xen-platform,addr=3,device-id=0x0002,revision=0x2,class-id=0x0100,subvendor_id=0x5853,subsystem_id=0x0002
 ```
 
-Standard XEN device (to tell the OS that there is a Hypervisor)
+Special Citrix device
 ```
  -device xen-pvdevice,device-id=0xc000,addr=5
 ```
