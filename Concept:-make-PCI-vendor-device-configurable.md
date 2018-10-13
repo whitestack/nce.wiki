@@ -9,7 +9,7 @@ Start a VM in various "modes" to support different PV-Tools
 
 To be able to submit our PV-Drivers to Windows Update we need to use another PCI-Device than Citrix.
 
-# Knwoledge
+# Knowledge
 
 * Maybe its already possible: https://support.citrix.com/article/CTX217510
 
