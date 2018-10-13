@@ -7,6 +7,10 @@ Draft!
 * SR-IOV compatible network card
 * SR-IOV compatible drivers for XCP-ng
 
+# Limitations
+
+* Live Migration of a VM using SR-IOV is not longer possible
+
 # Planning
 
 TBD
