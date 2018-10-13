@@ -70,6 +70,11 @@ To access the backup (with all your tools and modifications) just mount the back
     * Check cables
     * Check drives SMART values with something like `smartctl -A /dev/sda` ([Smartmontools](https://www.smartmontools.org))
     * Check memory with something like [Memtest86+](https://www.memtest.org)
+* Maybe your firmware got an issue
+    * update BIOS
+    * update network card firmware
+    * update raid controller / HBA firmware
+    * update system firmware
 * Maybe we (or upstream Citrix XenServer) removed/updated something.
     * Please check our [[HCL|Hardware-Compatibility-List-(HCL)]].
     * Follow the [3-Step-Guide](#general).
