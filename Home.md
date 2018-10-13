@@ -67,3 +67,6 @@ This is a community-contributed wiki that anyone with a github account can modif
 * [[PCI Pass-Through]]
 * [[High Availability]]
 * [[Partners, sponsors and XCP-ng ecosystem]]
+
+## Drafts
+* [[PCI-Vendor Device Stuff]]
