@@ -3,8 +3,10 @@
 Here is our handy **3-Step-Guide**:
 
 1. Check the [logfiles](https://github.com/xcp-ng/xcp/wiki/Logfiles). Check your settings.
-2. Get help at our [forum](https://xcp-ng.org/forum), get help at IRC #xcp-ng on Freenode.
-3. Share your solution ([forum](https://xcp-ng.org/forum), [wiki](https://github.com/xcp-ng/xcp/wiki)) - others can benefit from your experience. And we are therefore officially proud of you! :heart: 
+2. Get help at our [forum](https://xcp-ng.org/forum) or get help at IRC #xcp-ng on Freenode.
+    * Please provide as much information as you can (:rocket: XCP-ng Version, :desktop_computer: Hardware, :factory: Infrastruktur, :newspaper_roll: logfiles, :tv: Screenshots, :stop_sign: Errormessages)
+3. Share your solution ([forum](https://xcp-ng.org/forum), [wiki](https://github.com/xcp-ng/xcp/wiki)) - others can benefit from your experience.
+    * And we are therefore officially proud of you! :heart: 
 
 # Topics
 
