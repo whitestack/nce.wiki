@@ -60,7 +60,7 @@ zfs create tank/zfssr
 ### 3.) Set some options (optional)
 
 * disable sync to disk for better performance: `zfs set sync=disabled tank/zfssr`
-    * `zfs_txg_timeout` defaults to `5 seconds` (``), data is always synced every 5 seconds
+    * `zfs_txg_timeout` defaults to `5 seconds`, so data is **always** synced every 5 seconds
     * see also [ZFS module parameter](#zfs-module-parameter)
 * turn on (cheap but effective) compression: `zfs set compress=lz4 tank/zfssr`
 * don't log accesstime for better performance: `zfs set atime=off tank/zfssr`
@@ -100,7 +100,7 @@ Documentation of all parameters: `man zfs-module-parameters`
 
 You can read the current value of a paramter via `cat /sys/module/zfs/parameters/<parameter_name>`
 
-Example: `cat /sys/module/zfs/parameters/zfs_txg_timeout` -> outputs `5`
+Example: `cat /sys/module/zfs/parameters/zfs_txg_timeout` -> should output `5` (with default settings)
 
 #### Modify a parameter
 
