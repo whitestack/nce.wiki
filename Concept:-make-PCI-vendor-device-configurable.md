@@ -8,10 +8,11 @@ Start a VM in various "modes" to support different PV-Tools
 # Why
 
 To be able to submit our PV-Drivers to Windows Update we need to use another PCI-Device than Citrix.
-Background (and why XEN/Citrix went incompatible): https://lists.xenproject.org/archives/html/win-pv-devel/2015-09/msg00058.html
+
 
 # Knowledge
 
+* Why XEN/Citrix went incompatible: https://lists.xenproject.org/archives/html/win-pv-devel/2015-09/msg00058.html
 * Maybe its already possible: https://support.citrix.com/article/CTX217510
     * Code: https://github.com/xapi-project/xenopsd/blob/11419cc849f4fe04b11a0c95bb3d7e0d03185a7c/xc/device.ml#L2452
 
