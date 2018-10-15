@@ -6,6 +6,10 @@
     * Important: make sure other languages than english can get these drivers from WU
 * Support also Citrix XenServer PV-Tools
 
+# Progress
+
+https://github.com/xcp-ng/win-pv-drivers/milestone/1
+
 # How
 
 To be able to submit our PV-Drivers to Windows Update we need to use another PCI-Device than Citrix.
