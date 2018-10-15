@@ -1,1 +1,1 @@
-* [[Concept:-Publish-own-XCP-ng-PV-Drivers-to-Window-Update]]
+* [[Concept: Publish own XCP-ng PV-Drivers to Window Update]]
