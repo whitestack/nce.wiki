@@ -6,7 +6,7 @@ Here is our handy **3-Step-Guide**:
 2. Get help at our [Forum](https://xcp-ng.org/forum) or get help at IRC _#xcp-ng_ on [Freenode](https://webchat.freenode.net) and provide as much information as you can:
     * :rocket: XCP-ng Version
     * :desktop_computer: Hardware
-    * :factory: Infrastruktur
+    * :factory: Infrastructure
     * :newspaper_roll: Logfiles
     * :tv: Screenshots
     * :stop_sign: Errormessages
@@ -22,10 +22,10 @@ Here is our handy **3-Step-Guide**:
 # Common Problems
 
 
-### Blank screen (on an linux VM)
+### Blank screen (on a linux VM)
 
 #### Cause
-Your VM bootet just fine. You see a blank console because of driver related issues.
+Your VM booted just fine. You see a blank console because of driver related issues.
 
 #### Quick Solution
 please try to
