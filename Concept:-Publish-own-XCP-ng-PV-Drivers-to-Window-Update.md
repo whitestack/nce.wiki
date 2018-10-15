@@ -21,7 +21,7 @@ https://github.com/xcp-ng/win-pv-drivers/milestone/1
 # Knowledge/Ideas
 
 * Why XEN/Citrix went incompatible: https://lists.xenproject.org/archives/html/win-pv-devel/2015-09/msg00058.html
-* Maybe its already possible: https://support.citrix.com/article/CTX217510
+* ~~Maybe its already possible: https://support.citrix.com/article/CTX217510~~
     * Code: https://github.com/xapi-project/xenopsd/blob/11419cc849f4fe04b11a0c95bb3d7e0d03185a7c/xc/device.ml#L2452
 
 
