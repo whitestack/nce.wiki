@@ -1,14 +1,17 @@
 # Goal
 
 Start a VM in various "modes" to support different PV-Tools
-* classic XenServer-PV-Tools
 * plain [PV-Tools from Xen-Project](https://www.xenproject.org/developers/teams/windows-pv-drivers.html)
+    * PCI-Device 0x0001
+    * PCI-Device 0x0002
+* classic XenServer-PV-Tools
+    * PCI-Device 0xc000 for Windows Update recognition
 * XCP-ng PV-Tools
+    * PCI-Device 0xc200 for Windows Update recognition
 
 # Why
 
 To be able to submit our PV-Drivers to Windows Update we need to use another PCI-Device than Citrix.
-
 
 # Knowledge
 
@@ -63,29 +66,13 @@ qemu-dm-1
  -runas 65536.994
 ```
 
-Standard XEN device (to tell the OS that there is a XEN Hypervisor)
+Standard XEN device (to tell the OS that there is a XEN Hypervisor) - should not be changed
 ```
  -device xen-platform,addr=3,device-id=0x0002,revision=0x2,class-id=0x0100,subvendor_id=0x5853,subsystem_id=0x0002
 ```
 
-Special Citrix device
+Special Vendor Device - should be adjustable per VM
 ```
  -device xen-pvdevice,device-id=0xc000,addr=5
 ```
 
-```
-[root@xen ~]# pstree -c
-systemd─┬─agetty
-        ├─atd
-        ├─cpumond
-        ├─crond
-        ├─dbus-daemon
-        ├─forkexecd
-        ├─forkexecd───ip
-        ├─forkexecd───qemu-system-i38─┬─{qemu-system-i38}
-        │                             ├─{qemu-system-i38}
-        │                             └─{qemu-system-i38}
-        ├─gssproxy─┬─{gssproxy}
-        │          ├─{gssproxy}
-        │          ├─{gssproxy}
-```
