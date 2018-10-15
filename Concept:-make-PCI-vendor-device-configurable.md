@@ -2,11 +2,13 @@
 
 Start a VM in various "modes" to support different PV-Tools
 * plain [PV-Tools from Xen-Project](https://www.xenproject.org/developers/teams/windows-pv-drivers.html)
-    * PCI-Device 0x0001
+    * PCI-Device 0x0001 or
     * PCI-Device 0x0002
 * classic XenServer-PV-Tools
+    * PCI-Device 0x0002
     * PCI-Device 0xc000 for Windows Update recognition
 * XCP-ng PV-Tools
+    * PCI-Device 0x0002
     * PCI-Device 0xc200 for Windows Update recognition
 
 # Why
