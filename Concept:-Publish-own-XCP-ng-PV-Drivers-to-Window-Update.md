@@ -12,12 +12,12 @@ https://github.com/xcp-ng/win-pv-drivers/milestone/1
 
 # How
 
-1.) Get an EV-Certificate
-2.) Sign our own Drivers
-3.) Use another PCI-Device number than Citrix
+1. Get an EV-Certificate
+2. Sign our own Drivers
+3. Use another PCI-Device number than Citrix
     * register a PCI-Device number: https://github.com/xcp-ng/win-pv-drivers/issues/11
     * pass this PCI-Device to Windows VMs: https://github.com/xcp-ng/win-pv-drivers/issues/12
-4.) Upload our PV-Driver to MS
+4. Upload our PV-Driver to MS
 
 
 # Knowledge/Ideas
