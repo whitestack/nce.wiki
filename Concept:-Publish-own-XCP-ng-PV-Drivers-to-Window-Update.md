@@ -1,5 +1,15 @@
 # Goal
 
+* Publish own XCP-ng PV Drivers to Window Update
+    * Important: make sure other languages than english can get these drivers from WU
+* Support also Citrix XenServer PV-Tools
+
+# Why
+
+To be able to submit our PV-Drivers to Windows Update we need to use another PCI-Device than Citrix.
+
+# How
+
 Start a VM in various "modes" to support different PV-Tools
 * plain [PV-Tools from Xen-Project](https://www.xenproject.org/developers/teams/windows-pv-drivers.html)
     * PCI-Device 0x0001 or
@@ -11,17 +21,12 @@ Start a VM in various "modes" to support different PV-Tools
     * PCI-Device 0x0002
     * PCI-Device 0xc200 for Windows Update recognition
 
-# Why
-
-To be able to submit our PV-Drivers to Windows Update we need to use another PCI-Device than Citrix.
-
 # Knowledge
 
 * Why XEN/Citrix went incompatible: https://lists.xenproject.org/archives/html/win-pv-devel/2015-09/msg00058.html
 * Maybe its already possible: https://support.citrix.com/article/CTX217510
     * Code: https://github.com/xapi-project/xenopsd/blob/11419cc849f4fe04b11a0c95bb3d7e0d03185a7c/xc/device.ml#L2452
 
-# How
 
 Special PCI-devices are passed to every VM.
 
