@@ -63,7 +63,7 @@ Working on finding workarounds
 ## Exceptions to Citrix HCL
 
 ### Proprietary management tools
-The following vendor tools are shipped by default with XenServer and are absent from XCP-ng for legal reasons.
+The following vendor tools are shipped by default with XenServer and are absent from XCP-ng for legal reasons. The drivers **are** included in XCP-ng, only the management tools are not.
 
 * QLogic: `QConvergeConsoleCLI-Citrix` and `QCS-CLI` (the `QCScli` binary). They can be downloaded from http://driverdownloads.qlogic.com. The packages for Citrix XenServer work in XCP-ng.
 * Emulex: `elxocmcore`, `elxocmcorelibs` and `elxocmlibhbaapi`. "elxocm" stands for "Emulex One Command Manager". Can be downloaded from https://www.broadcom.com/products/storage/fibre-channel-host-bus-adapters/onecommand-manager-centralized (choose the packages for XenServer).
