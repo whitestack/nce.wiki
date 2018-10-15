@@ -18,9 +18,9 @@ Hardware outside the HCL may or may not work, depending on how well the drivers 
 - PCI-Vendor-ID: 10df (Emulex Corporation)
 - PCI-Device-ID: 0720
 
-Know to work with latest Firmware 11.2.1153.23 on XCP-ng 7.5
+Known to work with latest Firmware 11.2.1153.23 on XCP-ng 7.5
 * Bootable Upgrade ISO: https://docs.broadcom.com/docs/12378839
-    * If you comming from firmware below 10.0.803.37 -> "You must perform the firmware
+    * If you are coming from firmware below 10.0.803.37 -> "You must perform the firmware
 update procedure twice to ensure that the flash regions are properly configured, and
 you must reboot the system after each firmware update." (from Release Notes)
 * Firmware Release Notes: https://docs.broadcom.com/docs/12378898
@@ -29,16 +29,16 @@ you must reboot the system after each firmware update." (from Release Notes)
 Known Issues (with old firmware; also on XenServer 7.2 with current firmware)
 
 * Card Lockup
-    * pulling the network cable puts the card in a locked state, LED's keeps flashing; puting the cable back does nothing; network connection keeps lost
+    * pulling the network cable puts the card in a locked state, LED's keeps flashing; putting the cable back does nothing; network connection stays lost
     * Solutions
-        * Short Term: power off the host and pull power cords (the card needs to be complete powerless!, just switching the host OFF is not enough)
+        * Short Term: power off the host and pull power cords (the card needs to be completely powerless!, just switching the host OFF is not enough)
         * Long Term: Upgrade Firmware to match XCP-ng Driver version (for XCP-ng 7.5 -> 11.2.XXXXX)
 
 ***
 
 
 #### Emulex Corporation OneConnect 10Gb NIC (be3) (rev 01)
-also know as "HPE FlexFabric 10Gb 2-port 554FLB Adapter"
+also known as "HPE FlexFabric 10Gb 2-port 554FLB Adapter"
 
 - PCI-Vendor-ID: 19a2 (Emulex Corporation)
 - PCI-Device-ID: 0710
