@@ -4,7 +4,7 @@
 
 * Publish own XCP-ng PV Drivers to Window Update
     * Important: make sure other languages than english can get these drivers from WU
-* Support also Citrix XenServer PV-Tools
+* Support also Citrix XenServer PV-Tools (maybe as "legacy mode"?)
 
 # Progress
 
@@ -12,7 +12,20 @@ https://github.com/xcp-ng/win-pv-drivers/milestone/1
 
 # How
 
-To be able to submit our PV-Drivers to Windows Update we need to use another PCI-Device than Citrix.
+1.) Get an EV-Certificate
+2.) Sign our own Drivers
+3.) Use another PCI-Device number than Citrix
+    * register a PCI-Device number: https://github.com/xcp-ng/win-pv-drivers/issues/11
+    * pass this PCI-Device to Windows VMs: https://github.com/xcp-ng/win-pv-drivers/issues/12
+4.) Upload our PV-Driver to MS
+
+
+# Knowledge/Ideas
+
+* Why XEN/Citrix went incompatible: https://lists.xenproject.org/archives/html/win-pv-devel/2015-09/msg00058.html
+* Maybe its already possible: https://support.citrix.com/article/CTX217510
+    * Code: https://github.com/xapi-project/xenopsd/blob/11419cc849f4fe04b11a0c95bb3d7e0d03185a7c/xc/device.ml#L2452
+
 
 Start a VM in various "modes" to support different PV-Tools
 * plain [PV-Tools from Xen-Project](https://www.xenproject.org/developers/teams/windows-pv-drivers.html)
@@ -24,12 +37,6 @@ Start a VM in various "modes" to support different PV-Tools
 * XCP-ng PV-Tools
     * PCI-Device 0x0002
     * PCI-Device 0xc200 for Windows Update recognition
-
-# Knowledge
-
-* Why XEN/Citrix went incompatible: https://lists.xenproject.org/archives/html/win-pv-devel/2015-09/msg00058.html
-* Maybe its already possible: https://support.citrix.com/article/CTX217510
-    * Code: https://github.com/xapi-project/xenopsd/blob/11419cc849f4fe04b11a0c95bb3d7e0d03185a7c/xc/device.ml#L2452
 
 
 Special PCI-devices are passed to every VM.
