@@ -64,7 +64,10 @@ Open a terminal to your XCP-ng server, as root.
 Since XCP-ng 7.6, your system needs to know our public key to be able to verify the authenticity of repository metadata and RPMs. If your system's version is currently lower than 7.6, you need to import the key first:
 
 * Follow the steps at [[How-to-check-the-authenticity-of-files-downloaded-from-XCP-mirrors#import-the-public-key]]
-* Also copy the downloaded key to /etc/pki/rpm-gpg/RPM-GPG-KEY-xcpng
+* Also copy the downloaded key to /etc/pki/rpm-gpg/RPM-GPG-KEY-xcpng, that's where yum will expect to find it
+  ```
+  cp RPM-GPG-KEY-xcpng /etc/pki/rpm-gpg/RPM-GPG-KEY-xcpng
+  ```
 
 Done? Good. You won't have to do it again.
 
