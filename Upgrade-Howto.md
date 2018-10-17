@@ -7,7 +7,7 @@ Warnings:
 * If HA (High Availability) is enabled, disable it before upgrading
 
 ## Using the installation ISO (recommended)
-This is the standard XenServer way.
+This is the standard XCP-NG way.
 
 * Download the installation ISO from the [download page](https://xcp-ng.org/download/).
 * [[Check the authenticity and the integrity of the downloaded ISO|How-to-check-the-authenticity-of-files-downloaded-from-XCP-mirrors#check-an-iso-image]].
