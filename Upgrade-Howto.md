@@ -14,7 +14,8 @@ This is the standard XCP-NG way.
 * Follow the installation procedure on the [download page](https://xcp-ng.org/download/).
 * When offered the choice, choose to upgrade your existing XCP-ng installation.
 
-This will backup your system to the backup partition and reinstall the system from scratch on the system partition. Your XCP-ng configuration (VMs, storage repositories and so on) is retained. 
+This will backup your system to the backup partition and reinstall the system from scratch on the system partition. Your XCP-ng configuration (VMs, storage repositories and so on) is retained.
+
 **Any additional changes made by you to the system will be lost, so you will have to make them again.**
 
 If you can't boot from the ISO, there's an alternate method documented at the bottom of https://xcp-ng.org/blog/2018/06/11/migrate-from-xenserver-to-xcp-ng/.
