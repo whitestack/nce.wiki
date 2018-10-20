@@ -9,7 +9,7 @@ We are happy about every helping hand!
 
 # Documentation
 
-Our [Wiki](https://github.com/xcp-ng/xcp/wiki]) needs love ❤️  and care ✍️ . Many pages are no existent or not fully filled
+Our [Wiki](https://github.com/xcp-ng/xcp/wiki]) needs love ❤️  and care ✍️ . Many pages are non existent or not fully filled.
 
 Just start writing things down or add things to existing pages!
 
