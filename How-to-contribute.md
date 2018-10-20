@@ -24,10 +24,10 @@ You are a developer and want to code with us? Cool!
 
 # Testing
 
-It's important to test XCP-ng on many different platforms and devices. You have gear laying around or access to some special devices -> be a tester and test all the features of XCP-ng 🚀 
+It's important to test XCP-ng on many different platforms and devices. You have gear laying around or access to some special devices? -> be a tester and test all the features of XCP-ng 🚀 
 
 Your results are very welcome in our [[Hardware Compatibility List (HCL)]]!
 
-It's also important to test Operatins Systems on XCP-ng. You have fun to install different Operating Systems? -> great! Test them all on XCP-ng!
+It's also important to test Operating Systems on XCP-ng. You have fun to install different Operating Systems? -> great! Test them all on XCP-ng!
 
 Your results are very welcome in our List of supported [[Guest Systems]]!
