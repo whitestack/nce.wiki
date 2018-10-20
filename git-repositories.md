@@ -1,6 +1,6 @@
 
 ## Windows Client Tools
-* https://github.com/xcp-ng/win-pv-drivers - Little Helpers for PV-Driver Development
+* https://github.com/xcp-ng/win-pv-drivers - Windows Client Tools Releases and little helpers for Windows PV-driver development
 * https://github.com/xcp-ng/win-xenbus - Windows PV Bus Driver
 * https://github.com/xcp-ng/win-xeniface - Windows PV Interface Driver
 * https://github.com/xcp-ng/win-xenvbd - Windows PV Storage Host Adapter Driver
