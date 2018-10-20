@@ -40,5 +40,5 @@ Download: https://github.com/xcp-ng/win-pv-drivers/releases
     * `XCP-ng PV Network Class`
     * `XCP-ng Interface`
     * `XCP-ng PV Bus (c000)`
-    * `XCP-ng PV Bus (0002)` or `XenServer PV Bus (0001)`
+    * `XCP-ng PV Bus (0002)` or `XCP-ng PV Bus (0001)`
 13. Yehaaa! (optional)
