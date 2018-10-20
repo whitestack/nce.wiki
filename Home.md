@@ -33,6 +33,7 @@ This is a community-contributed wiki that anyone with a github account can modif
 ## General Documentation
 * [[What's XCP-ng?]]
 * [[Features]]
+* [[Guest Systems]]
 * [[Licenses]]
 * Installation:
   * [[Installation Howto]]
