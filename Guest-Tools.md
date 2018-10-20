@@ -26,6 +26,7 @@ Download: https://github.com/xcp-ng/win-pv-drivers/releases
 4. Reboot
 5. Check that you see these two unknown device in Device Manager:
     * `SCSI-Controller` - PCI-Device ID `5853:0002`
+    * `????` - PCI-Device ID `5853:c000`
 6. Change to directory `C:\Program Files\XCP-ng\XenTools\Drivers`
 7. Install all drivers (choose the right bitness) by left click on the .inf-file -> Install
 8. Reboot and/or follow the instructions in the messageboxes
@@ -36,5 +37,3 @@ Download: https://github.com/xcp-ng/win-pv-drivers/releases
     * `XCP-ng PV Bus (c000)`
     * `XCP-ng PV Bus (0002)` or `XenServer PV Bus (0001)`
 10. Yehaaa!
-
-
