@@ -1,4 +1,3 @@
-## General
 
 1. Check/Ask on/in the [Forum](https://xcp-ng.org/forum) if someone else has the same issue
 2. Provide as much information as you can:
