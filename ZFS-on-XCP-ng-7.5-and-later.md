@@ -37,7 +37,7 @@ More info about how to test on https://xcp-ng.org/2018/08/03/xcp-ng-with-zfs/
 
 ## Setup
 
-For documentation purposes we assume you want the four drives `/sdv/sdb`, `/dev/sdc`, `/dev/sdd` and `/dev/sde` put into a RAID10 like ZFS pool called `tank`. But of course you can create the ZFS pool as you want (mirror, RAID-Z/Z2/Z3, single disk for testing, with SSD-caches ... it's entirely up to you.)
+For documentation purposes we assume you want the four drives `/dev/sdb`, `/dev/sdc`, `/dev/sdd` and `/dev/sde` put into a RAID10 like ZFS pool called `tank`. But of course you can create the ZFS pool as you want (mirror, RAID-Z/Z2/Z3, single disk for testing, with SSD-caches ... it's entirely up to you.)
 
 ### 1.) Create the pool
 
