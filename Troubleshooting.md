@@ -63,6 +63,18 @@ The PV-Drivers you installed are not loaded yet. This is normal. You have to res
 #### Solution
 Restart your Windows and login in as administrative user. Follow the next message boxes, sometimes you have to reboot up to 3 times.
 
+### The Management Agent Installer was executed, but the PV-Drivers are not installed in the Device Manager
+
+#### Cause
+?
+
+#### Solution
+* start `CMD` in administrative mode
+* cd to `C:\Program Files\XCP-ng\XenTools`
+* execute `InstallAgent.exe DEFAULT`
+
+After that the drivers should install and a messagebox should requesting a reboot.
+
 
 # After Upgrade
 
