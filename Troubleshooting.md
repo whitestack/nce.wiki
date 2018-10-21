@@ -54,8 +54,6 @@ Restart toolstack on CLI with the command `xe-toolstack-restart`. This just rest
 
 # Windows Management Agent / Windows PV-Tools
 
-***
-
 ### I got the error message "Windows Management Agent failed to install" direct after installing it
 
 #### Cause
@@ -63,6 +61,8 @@ The PV-Drivers you installed are not loaded yet. This is normal. You have to res
 
 #### Solution
 Restart your Windows and login in as administrative user. Follow the next message boxes, sometimes you have to reboot up to 3 times.
+
+***
 
 ### The Management Agent Installer was executed, but the PV-Drivers are not installed in the Device Manager
 
