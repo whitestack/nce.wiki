@@ -54,6 +54,7 @@ Restart toolstack on CLI with the command `xe-toolstack-restart`. This just rest
 
 # Windows Management Agent / Windows PV-Tools
 
+***
 
 ### I got the error message "Windows Management Agent failed to install" direct after installing it
 
