@@ -27,7 +27,7 @@ Download: https://github.com/xcp-ng/win-pv-drivers/releases
 4. Reboot
 5. Check that you see these two unknown device in Device Manager:
     * `SCSI-Controller` - PCI-Device ID `5853:0002`
-    * `????` - PCI-Device ID `5853:c000`
+    * `Basissystemgerät` (don't know it's english name) - PCI-Device ID `5853:c000`
 6. Unpack ZIP file
 7. Start setup.exe
 8. Follow the install wizard
