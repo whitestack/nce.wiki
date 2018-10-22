@@ -1,6 +1,6 @@
 See https://xcp-ng.org/blog/2018/09/21/xcp-ng-new-install-features/
 
-For an automated install using an answer file (PXE or similar required), sofwtare raid can be enabled as follows:
+For an automated install using an answer file (PXE or similar required), software raid can be enabled as follows:
 
 ```
 <?xml version="1.0"?>
@@ -25,6 +25,7 @@ As an improvement and to delay the md resync (increasing install speed by about 
 ```
 
 The no_resync script would do something like this
+
 ```
 #!/bin/sh
 echo 0 > /proc/sys/dev/raid/speed_limit_max
