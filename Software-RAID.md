@@ -1,5 +1,7 @@
 See https://xcp-ng.org/blog/2018/09/21/xcp-ng-new-install-features/
 
+### Automated installation
+
 For an automated install using an answer file (PXE or similar required), software raid can be enabled as follows:
 
 ```
