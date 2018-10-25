@@ -77,6 +77,17 @@ Restart your Windows and login in as administrative user. Follow the next messag
 After that the drivers should install and a messagebox should requesting a reboot.
 
 
+***
+
+### I installed the Client Tools. XCP-ng Center says that I/O is optimized but my network card is not (correct) installed and the Management Agent is (also) not working.
+
+##### Cause
+???
+
+#### Possible Solution
+* Clean your system from all Citrix and XCP-ng Client Tools and install the Client Tools from scratch -> follow [this Guide](https://github.com/xcp-ng/xcp/wiki/Guest-Tools#upgrade-from-citrix-registered-xenserver-registered-client-tools)
+
+
 # After Upgrade
 
 ### The Server stays in Maintenance Mode
