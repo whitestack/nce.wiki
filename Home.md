@@ -29,6 +29,7 @@ This is a community-contributed wiki that anyone with a github account can modif
 * [[Custom kernel driver Howto]]
 * [[Client Tools Development]]
 * [[Concepts (Delevopment Ideas)]]
+* [[How to install kernel-exp (4.9) for XCP-NG dom0]]
 
 ## General Documentation
 * [[What's XCP-ng?]]
