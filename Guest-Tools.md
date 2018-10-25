@@ -32,7 +32,7 @@ Download: https://github.com/xcp-ng/win-pv-drivers/releases
 7. Start setup.exe
 8. Follow the install wizard
 
-#### Workaround Steps for 8.2.2-RC1
+#### Workaround Steps _only_ for 8.2.2-RC1
 9. Change to directory `C:\Program Files\XCP-ng\XenTools\Drivers`
 10. Install all drivers (choose the right bitness) by left click on the .inf-file -> Install
 11. Reboot and/or follow the instructions in the messageboxes
