@@ -1,6 +1,6 @@
 !!! Warning - Experimental kernels are not fully tested, hence can break or may not receive future updates !!!
 
-You can report issues [here](https://github.com/xcp-ng-rpms/kernel-4.9/issues).
+You can report issues [here](https://github.com/xcp-ng/xcp/issues).
 
 ## Kernel-exp (4.9) is an experimental kernel made available for XCP-NG dom0 system. With this kernel a bunch of [new features](https://kernelnewbies.org/Linux_4.9) can be available. 
 
