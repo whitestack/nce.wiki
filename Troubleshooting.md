@@ -74,7 +74,7 @@ Restart your Windows and login in as administrative user. Follow the next messag
 * cd to `C:\Program Files\XCP-ng\XenTools`
 * execute `InstallAgent.exe DEFAULT`
 
-After that the drivers should install and a messagebox should requesting a reboot.
+After that the drivers should install and a messagebox should request a reboot.
 
 
 ***
@@ -85,7 +85,10 @@ After that the drivers should install and a messagebox should requesting a reboo
 ???
 
 #### Possible Solution
-* Clean your system from all Citrix and XCP-ng Client Tools and install the Client Tools from scratch -> follow [this Guide](https://github.com/xcp-ng/xcp/wiki/Guest-Tools#upgrade-from-citrix-registered-xenserver-registered-client-tools)
+* Clean your system from `Citrix Client Tools` _AND_ `XCP-ng Client Tools` to create a clean state.
+* Then install the Client Tools from scratch.
+
+[This Guide](https://github.com/xcp-ng/xcp/wiki/Guest-Tools#upgrade-from-citrix-registered-xenserver-registered-client-tools) may help you through the process.
 
 
 # After Upgrade
