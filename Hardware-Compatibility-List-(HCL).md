@@ -57,8 +57,10 @@ Using default `bnx2x` driver, triggering kernel Oops on XCP-ng 7.5 (no ping and 
 
 ![](https://i.imgur.com/0FB7qVp.png)
 
-
-Working on finding workarounds
+An update candidate is being tested. Install it with:
+```
+yum update qlogic-netxtreme2 --enablerepo='xcp-ng-updates_testing'
+```
 
 ## Exceptions to Citrix HCL
 
