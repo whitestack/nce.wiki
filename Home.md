@@ -36,6 +36,7 @@ This is a community-contributed wiki that anyone with a github account can modif
 * [[Features]]
     * ~~License Fees~~
 * [[Guest Systems]]
+    * [[Guest tools]]
 * [[Licenses]]
 * Installation:
   * [[Installation Howto]]
@@ -48,7 +49,6 @@ This is a community-contributed wiki that anyone with a github account can modif
 * Migrate from another hypervisor (VMware, HyperV...): [[Hypervisor Migration Howto]]
 * [[How to check the authenticity of files downloaded from XCP mirrors]]
 * [[Useful additional packages for XCP-ng]]
-* [[Guest tools]]
 * [[Glossary, Explanation of Terms|Glossary,-Explanation-of-Terms]]
 
 ## Managing your XCP-ng
