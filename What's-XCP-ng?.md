@@ -1,4 +1,4 @@
-Based on XenServer, XCP-ng is the result of massive cooperation between individuals and companies, to deliver a product without limits. No restrictions on features and every bit available on GitHub!.
+Based on XenServer, XCP-ng is the result of massive cooperation between individuals and companies, to deliver a product without limits. **All for free**, no restrictions on features and every bit available on GitHub!.
 
 * Modern Web UI . Use the powerful web based Xen Orchestra to manage your hosts
 
@@ -9,6 +9,6 @@ Based on XenServer, XCP-ng is the result of massive cooperation between individu
 * Secure . Control your VMs on your own baremetal, no neighbors
  
 
-**Need Commercial Support?**
+**Need Commercial Support? [XCP-ng.com](https://xcp-ng.com/)**
 
 Vates is the main company that supports the development of XCP-ng. They provide professional service to assure that businesses get the most out of the solution.
