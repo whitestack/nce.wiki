@@ -1,0 +1,1 @@
+Moved to [[How to install kernel exp (4.9)]]
