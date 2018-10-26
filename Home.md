@@ -28,7 +28,7 @@ This is a community-contributed wiki that anyone with a github account can modif
 * [[How to (re)build a RPM package]]
 * [[Custom kernel driver Howto]]
 * [[Client Tools Development]]
-* [[Concepts (Delevopment Ideas)]]
+* [[Concepts (Development Ideas)]]
 * [[Alternate kernel (experimental)|Alternate kernel]]
 
 ## General Documentation
