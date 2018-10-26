@@ -26,7 +26,7 @@ yum swap blktap blktap-kernel4.9 --enablerepo=xcp-ng-extras_testing
 
 ### Boot
 
-Create grub entry at 0:
+Create grub entry at 0 (adapt the values to your system):
 
 ```
 menuentry 'XCP-ng 4.9' {
