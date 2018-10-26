@@ -1,10 +1,13 @@
-!!! Warning - Experimental kernels are not fully tested, hence can break or may not receive future updates !!!
+> **Warning - Experimental kernels are not fully tested, hence can break or may not receive future updates**
 
 You can report issues [here](https://github.com/xcp-ng/xcp/issues).
 
-## Kernel-exp (4.9) is an experimental kernel made available for XCP-NG dom0 system. With this kernel a bunch of [new features](https://kernelnewbies.org/Linux_4.9) can be available. 
+## Kernel-exp (4.9)
 
-Some notables are
+It's an experimental kernel made available for XCP-NG dom0 system. With this kernel a bunch of [new features](https://kernelnewbies.org/Linux_4.9) can be available.
+
+Some of them are:
+
 * copy-on-write support on XFS
 * BBR TCP congestion control algorithm (improved network throughput)
 * EXT4 - Allow parallel DIO reads
@@ -12,13 +15,17 @@ Some notables are
 * Recent rbd & libceph
 * General fixes and performance improvements
 
-## To install the kernel-exp in XCP-NG Host
+## Installation
+
 ```
 yum install kernel-exp --enablerepo=xcp-ng-extras_testing
 yum swap blktap blktap-kernel4.9 --enablerepo=xcp-ng-extras_testing
 ```
 
-### Create grub entry at 0
+### Boot
+
+Create grub entry at 0:
+
 ```
 menuentry 'XCP-ng 4.9' {
         search --label --set root root-kbonvw
@@ -28,14 +35,12 @@ menuentry 'XCP-ng 4.9' {
 }
 ```
 
-### Reboot
+Reboot and you are set!
 
+## Uninstall
 
-***
+Remove the grub entry:
 
-
-## To uninstall/disable the kernel-exp in XCP-NG Host
-### Update grub file to remove menu entry
 ```
 menuentry 'XCP-ng 4.9' {
         search --label --set root root-kbonvw
@@ -44,12 +49,9 @@ menuentry 'XCP-ng 4.9' {
         module2 /boot/initrd-4.9-xen.img
 }
 ```
-
-### Reboot
+Then reboot. If you want to remove it completely:
 
 ```
 yum remove kernel-exp
 yum swap blktap-kernel4.9 blktap
 ```
-
-### Reboot
