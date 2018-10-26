@@ -6,7 +6,7 @@ You can report issues [here](https://github.com/xcp-ng/xcp/issues).
 
 ## Kernel-exp (4.9)
 
-It's an experimental kernel made available for XCP-NG dom0 system. With this kernel a bunch of [new features](https://kernelnewbies.org/Linux_4.9) can be available.
+It's an experimental kernel made available for XCP-NG dom0 system 7.6. With this kernel a bunch of [new features](https://kernelnewbies.org/Linux_4.9) can be available.
 
 Some of them are:
 
