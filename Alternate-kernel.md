@@ -19,6 +19,8 @@ Some of them are:
 
 ## Installation
 
+Note that although it is possible to have several kernels on the same system, only one will work at a given time, because the `blktap` package is tighly linked to the kernel version.
+
 ```
 yum install kernel-exp --enablerepo=xcp-ng-extras_testing
 yum swap blktap blktap-kernel4.9 --enablerepo=xcp-ng-extras_testing
@@ -51,9 +53,14 @@ menuentry 'XCP-ng 4.9' {
         module2 /boot/initrd-4.9-xen.img
 }
 ```
+
+Restore the original `blktap`
+```
+yum swap blktap-kernel4.9 blktap
+```
+
 Then reboot. If you want to remove it completely:
 
 ```
 yum remove kernel-exp
-yum swap blktap-kernel4.9 blktap
 ```
