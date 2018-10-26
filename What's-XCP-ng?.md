@@ -9,6 +9,6 @@ Based on XenServer, XCP-ng is the result of massive cooperation between individu
 * Secure . Control your VMs on your own baremetal, no neighbors
  
 
-**Need Commercial Support? [XCP-ng.com](https://xcp-ng.com/)**
+**Need Commercial Support? **
 
-Vates is the main company that supports the development of XCP-ng. They provide professional service to assure that businesses get the most out of the solution.
+Vates is the main company that supports the development of XCP-ng. They provide professional service to assure that businesses get the most out of the solution. [More here](https://xcp-ng.com/)
