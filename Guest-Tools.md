@@ -47,7 +47,7 @@ Download: https://github.com/xcp-ng/win-pv-drivers/releases
     * `XCP-ng PV Bus (0002)` or `XCP-ng PV Bus (0001)`
 13. Yehaaa! (optional)
 
-## Using the Windows guest tools from Citrix
+# Using the Windows guest tools from Citrix
 
 Those are not included in the guest tools ISO distributed with XCP-ng for legal reasons.
 
