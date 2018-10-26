@@ -1,6 +1,4 @@
-This page details how to upgrade to the latest version of XCP-ng from a previous release.
-
-Eg. 7.4 to 7.5.
+This page details how to upgrade to the latest version of XCP-ng from a previous release. Eg. 7.4 to 7.5.
 
 For updates that don't change the version numbers (bugfixes, security fixes), see [[Updates Howto]]
 
