@@ -4,6 +4,8 @@
 
 # Windows Guest Tools
 
+Current status: test drivers are available. See at the end of this page if you prefer to use the drivers from XenServer.
+
 Download: https://github.com/xcp-ng/win-pv-drivers/releases
 
 ## Installing on fresh installed Windows
@@ -44,3 +46,11 @@ Download: https://github.com/xcp-ng/win-pv-drivers/releases
     * `XCP-ng PV Bus (c000)`
     * `XCP-ng PV Bus (0002)` or `XCP-ng PV Bus (0001)`
 13. Yehaaa! (optional)
+
+## Using the Windows guest tools from Citrix
+
+Those are not included in the guest tools ISO distributed with XCP-ng for legal reasons.
+
+If you are using Xen Orchestra, you can switch the "Windows Update tools" advanced parameter on from the "Advanced" tab of the VM view. This will allow you to install the tools directly from Windows Updates. Reported to work best with Windows systems whose locale is `en_US`.
+
+You can also extract the guest tools ISO from an existing XenServer installation (in `/opt/xensource/packages/iso/`)  or from XenServer's installation CD: it is inside the `xenserver-pv-tools` RPM that most good archiver tools are able to extract.
