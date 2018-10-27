@@ -16,8 +16,10 @@ XCP-ng Windows Guest Tools are currently only availabe as a test version.
 
 | Windows | Status | Comment |
 | :---    |  :---: | :---    |
-| Windows 10 (1803, Build 17134.345, german locale) | mostly working | VSS provider does not work (https://github.com/xcp-ng/xcp/issues/87) |
+| Windows 10<br>(1803, Build 17134.345, german locale) | mostly working | VSS provider does not work<br>(https://github.com/xcp-ng/xcp/issues/87) |
+| Windows Server 2016<br>(1607, Build 14393.2273, german locale) | mostly working | Management Agent switches between installed and uninstalled<br>(https://github.com/xcp-ng/xcp/issues/79) |
 | Windows XP |  not supported ||
+
 
 ## Installing on fresh installed Windows
 
