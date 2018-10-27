@@ -12,7 +12,7 @@ XCP-ng Windows Guest Tools are currently only availabe as a test version.
 
 **Download**: https://github.com/xcp-ng/win-pv-drivers/releases
 
-**Status**:
+**Status of XCP-ng Client Tools for Windows 8.2.2-RC2**:
 
 | Windows                                                                | PV-Drivers | Management Agent | VSS-Driver | Comment                                | Tested by / at |
 | :---                                                                   |   :---:    |   :---:          |   :---:    | :---                                   | :---
