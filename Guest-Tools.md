@@ -4,13 +4,20 @@
 
 # Windows Guest Tools
 
-Current status: test drivers are available. See at the end of this page if you prefer to use the drivers from XenServer.
+```
+See at the end of this page if you prefer to use the drivers from XenServer.
+```
 
-Download: https://github.com/xcp-ng/win-pv-drivers/releases
+XCP-ng Windows Guest Tools are currently only availabe as a test version.
+
+**Download**: https://github.com/xcp-ng/win-pv-drivers/releases
+
+**Status**:
+* Windows 10, 1803, Build 17134.345 - working, except VSS provider
 
 ## Installing on fresh installed Windows
 
-1. Unpack ZIP file
+1. unpack the ZIP file
 2. start setup.exe
 3. follow the install wizard
 
