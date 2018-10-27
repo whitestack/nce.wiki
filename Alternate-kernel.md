@@ -1,8 +1,10 @@
 # How to install our experimental alternate kernel package: kernel-exp (4.9)
 
-> **Warning - Experimental kernels are not fully tested, hence can break or may not receive future updates**
+> **Warning - Experimental kernels are not fully tested, hence can break or may not receive future updates.**
 
 You can report issues [here](https://github.com/xcp-ng/xcp/issues).
+
+> **Temporary Warning - An user reported possible VM data corruption. Test it only with test data VMs and not production data VMs.**
 
 ## Kernel-exp (4.9)
 
