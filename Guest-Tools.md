@@ -13,8 +13,11 @@ XCP-ng Windows Guest Tools are currently only availabe as a test version.
 **Download**: https://github.com/xcp-ng/win-pv-drivers/releases
 
 **Status**:
-* Windows 10, 1803, Build 17134.345, german locale - working, except VSS provider
-* Windows XP - currently not supported
+
+| Windows | Status | Comment |
+| :---    |  :---: | :---    |
+| Windows 10 1803, Build 17134.345, german locale | mostly working | except VSS provider |
+| Windows XP |  Not Supported ||
 
 ## Installing on fresh installed Windows
 
