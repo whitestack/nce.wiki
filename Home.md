@@ -35,20 +35,22 @@ This is a community-contributed wiki that anyone with a github account can modif
 * [[What's XCP-ng?]]
 * [[Features]]
     * ~~License Fees~~
-* [[Guest Systems]]
+* [[Guest System Support]]
     * [[Guest tools]]
 * [[Licenses]]
+* [[How to check the authenticity of files downloaded from XCP mirrors]]
 * Installation:
   * [[Installation Howto]]
   * [[Hardware Compatibility List (HCL)]]
   * [[PXE]]
   * [[Software RAID]]
   * [[Testing XCP-ng in Virtual Machine (Nested Virtualization)]]
-* **Upgrade** to a newer release of XCP-ng or from XenServer: [[Upgrade Howto]]
-* **Update** an existing system, apply patches: [[Updates Howto]]
-* Migrate from another hypervisor (VMware, HyperV...): [[Hypervisor Migration Howto]]
-* [[How to check the authenticity of files downloaded from XCP mirrors]]
-* [[Useful additional packages for XCP-ng]]
+* Update/Upgrade:
+    * **Update** an existing system, apply patches: [[Updates Howto]]
+    * **Upgrade** to a newer release of XCP-ng or from XenServer: [[Upgrade Howto]]
+* After Installation:
+    * Migrate from another hypervisor (VMware, HyperV...): [[Hypervisor Migration Howto]]
+    * [[Useful additional packages for XCP-ng]]
 * [[Glossary, Explanation of Terms|Glossary,-Explanation-of-Terms]]
 
 ## Managing your XCP-ng
