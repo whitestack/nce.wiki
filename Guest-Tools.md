@@ -14,6 +14,7 @@ XCP-ng Windows Guest Tools are currently only availabe as a test version.
 
 **Status**:
 * Windows 10, 1803, Build 17134.345 - working, except VSS provider
+* Windows XP - currently not supported
 
 ## Installing on fresh installed Windows
 
