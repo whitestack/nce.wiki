@@ -25,6 +25,8 @@ XCP-ng Windows Guest Tools are currently only availabe as a test version.
 2. start setup.exe
 3. follow the install wizard
 
+**Note**: Restart can take a while if your windows is currently updating! Restart only occurs after windows has the updates finished.
+
 ## Upgrade from Citrix :registered: XenServer :registered: client tools
 
 0. Make a snapshot so you can Rollback! Windows can get unstable/unbootable!
@@ -45,7 +47,9 @@ XCP-ng Windows Guest Tools are currently only availabe as a test version.
 7. Start setup.exe
 8. Follow the install wizard
 
-#### Workaround Steps _only_ for 8.2.2-RC1
+**Note**: Restart can take a while if your windows is currently updating! Restart only occurs after windows has the updates finished.
+
+## Workaround Steps (_only_ for 8.2.2-RC1)
 9. Change to directory `C:\Program Files\XCP-ng\XenTools\Drivers`
 10. Install all drivers (choose the right bitness) by left click on the .inf-file -> Install
 11. Reboot and/or follow the instructions in the messageboxes
