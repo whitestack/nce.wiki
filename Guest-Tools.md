@@ -24,6 +24,7 @@ XCP-ng Windows Guest Tools are currently only availabe as a test version.
 
 ## Installing on fresh installed Windows
 
+0. Please install **.Net 3.5**!
 1. unpack the ZIP file
 2. start setup.exe
 3. follow the install wizard
@@ -46,9 +47,10 @@ XCP-ng Windows Guest Tools are currently only availabe as a test version.
 5. Check that you see these two unknown device in Device Manager:
     * `SCSI-Controller` - PCI-Device ID `5853:0002`
     * `Basissystemgerät` (don't know it's english name) - PCI-Device ID `5853:c000`
-6. Unpack ZIP file
-7. Start setup.exe
-8. Follow the install wizard
+6. Please install **.Net 3.5**!
+7. Unpack ZIP file
+8. Start setup.exe
+9. Follow the install wizard
 
 **Note**: Restart can take a while if your windows is currently updating! Restart only occurs after windows has the updates finished.
 
