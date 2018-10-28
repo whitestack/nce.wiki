@@ -1,4 +1,5 @@
 * HVM - Hardware Virtual Machine
+* PBD - Physical Block Device
 * PIF - Physical Interface
 * SR - Storage Repository
 * VBD - Virtual Block Device
