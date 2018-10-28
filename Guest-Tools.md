@@ -16,9 +16,9 @@ XCP-ng Windows Guest Tools are currently only availabe as a test version.
 
 | Windows                                                                | PV-Drivers | Management Agent | VSS-Driver | Comment                                | Tested by / at |
 | :---                                                                   |   :---:    |   :---:          |   :---:    | :---                                   | :---
-| Windows 10 x64<br>(1803, Build 17134.345, german locale)               | working    | working          | not working |https://github.com/xcp-ng/xcp/issues/87 | [borzel](https://github.com/borzel), 20.10.2018 |
-| Windows Server 2012 R2 x64<br>(Version 6.3, Build 9600, german locale) | working    | working          | not working          | https://github.com/xcp-ng/xcp/issues/87 | [borzel](https://github.com/borzel), 20.10.2018 |
-| Windows Server 2016<br>(1607, Build 14393.2273, german locale)         | working    | working          | not working | https://github.com/xcp-ng/xcp/issues/87 | [borzel](https://github.com/borzel), 20.10.2018 |
+| Windows 10 x64<br>(1803, Build 17134.345, german locale)               | working    | working          | not working |https://github.com/xcp-ng/xcp/issues/87 | [borzel](https://github.com/borzel), 28.10.2018 |
+| Windows Server 2012 R2 x64<br>(Version 6.3, Build 9600, german locale) | working    | working          | not working          | https://github.com/xcp-ng/xcp/issues/87 | [borzel](https://github.com/borzel), 28.10.2018 |
+| Windows Server 2016<br>(1607, Build 14393.2273, german locale)         | working    | working          | not working | https://github.com/xcp-ng/xcp/issues/87 | [borzel](https://github.com/borzel), 28.10.2018 |
 | Windows XP                                                             |     -      |       -          |    -       | Not Supported                          |
 
 
