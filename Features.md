@@ -1,12 +1,12 @@
 # XCP-ng Features
 
-(extracted from xenserver.org)
+(extracted from xenserver.org, corrections may apply)
 
 The following list summarizes some of the key capabilities of XCP-ng.
 
 ## Core Platform
 
-XCP-ng is based on the Xen Project™ hypervisor.  The Xen Project hypervisor is a bare metal virtualization platform used by XenServer and XCP-ng to deliver near native application performance for x86 workloads in an Intel and AMD environment.  
+XCP-ng is based on the Xen Project™ hypervisor.  The Xen Project hypervisor is a bare metal virtualization platform used by XCP-ng to deliver near native application performance for x86 workloads in an Intel and AMD environment.  
 
 ## Management Capabilities
 
