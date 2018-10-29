@@ -1,6 +1,7 @@
 # XCP-ng Features
 
 (extracted from xenserver.org)
+
 The following list summarizes some of the key capabilities of XCP-ng.
 
 ## Core Platform
