@@ -31,7 +31,7 @@ Active virtual machines can be moved to a new host with no application outages o
 
 Deliver high availability by automatically restarting virtual machines if a failure occurs at the VM, hypervisor or server level. Link aggregation bonds network interfaces for network redundancy and increased throughput.
 
-Host Power Management
+**Host Power Management**
 
 Take advantage of embedded hardware features to lower datacenter electricity consumption by dynamically consolidating VMs on fewer systems and then powering off underutilized servers as demand for services fluctuates.
 
@@ -39,7 +39,7 @@ Take advantage of embedded hardware features to lower datacenter electricity con
 
 Reduce costs and improve application performance and protection by sharing unused server memory between VMs on the host server.
 
-Site Recovery
+**Site Recovery**
 
 Provides site-to-site disaster recovery planning and services for virtual environments. Site recovery is easy to set up, fast to recover, and has the ability to frequently test to ensure disaster recovery plans remain valid.
 Advanced Virtual Graphics
