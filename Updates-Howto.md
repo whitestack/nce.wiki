@@ -1,15 +1,25 @@
 This page details how to keep your XCP-ng system updated (bug fixes and security fixes) between major upgrades.
 
-Note that currently we stop releasing updates to the `n-1` version when the `n` version is released (e.g. `7.4` when `7.5` was released). So to keep benefiting from bugfixes and security fixes, one has to [[upgrade|Upgrade Howto]].
+## Support cycle
+We maintain two releases in parallel:
+* The latest release (currently `7.6`).
+* The previous release, on a best-effort basis (currently `7.5`).
+
+If your version is lower than `7.5`, it will not receive updates anymore. To keep benefiting from bugfixes and security fixes you need to [[upgrade|Upgrade Howto]].
 
 ## Prerequisites
+#### Access to the repository (obviously)
+Your dom0 system must either have access to updates.xcp-ng.org, or to a local mirror. In the second case, make sure to update the `baseurl` values in `/etc/yum.repos.d/xcp-ng.repo` to make them point at the local mirror, and keep the mirror up to date, of course.
 
-* Your dom0 system must either have access to updates.xcp-ng.org, or to a local mirror. In the latter case, make sure to update the `baseurl` values in `/etc/yum.repos.d/xcp-ng.repo` to make them point at the local mirror, and keep the mirror up to date, of course.
-* If you have enabled third party repositories (CentOS, EPEL...) in the past, make sure to disable them before updating. Otherwise, core packages from your dom0 system can be overwritten with versions of packages that have not been tested in the context of XCP-ng, or lack specific patches. Set `enabled=0` in the relevant files in `/etc/yum.repos.d/`. Warning: when added, the EPEL repository is automatically enabled. Make sure to disable it right away and use this syntax instead to install anything from it: `yum install packagename --enablerepo='epel'`.
-* Note: installing extra packages from outside the XCP-ng repositories can lead to various issues, including update or system upgrade problems, so make sure to:
-  * install only packages that are known not to have any adverse effect on XCP-ng;
-  * check the dependencies pulled by such packages: they must not overwrite existing packages in XCP-ng;
-  * know you're doing it at your own risk and be prepared to fix any issues that would arise, especially unforeseen upgrade issues (we can't test upgrade scenarios if anything can be installed on your systems).
+#### Be cautious with third party repositories and packages
+If you have enabled third party repositories (CentOS, EPEL...) in the past, make sure to **disable** them before updating. Otherwise, core packages from your dom0 system can be overwritten with versions of packages that have not been tested in the context of XCP-ng, or lack specific patches. 
+
+Set `enabled=0` in the relevant files in `/etc/yum.repos.d/`. Warning: when added, the EPEL repository is automatically enabled. Make sure to disable it right away and use this syntax instead to install anything from it: `yum install packagename --enablerepo='epel'`.
+
+In any case, installing extra packages from outside the XCP-ng repositories can lead to various issues, including update or system upgrade problems, so make sure to:
+* install only packages that are known not to have any adverse effect on XCP-ng;
+* check the dependencies pulled by such packages: they must not overwrite existing packages in XCP-ng;
+* know you're doing it at your own risk and be prepared to fix any issues that would arise, especially unforeseen upgrade issues (we can't test upgrade scenarios where unknown packages are installed on the system).
 
 ## From command line
 Simply run this on each server, starting with the pool master:
@@ -18,6 +28,7 @@ yum update
 ```
 
 ## From Xen Orchestra
+Xen Orchestra can install the patches to all the servers in your pools at once.
 [See this blog post](https://xen-orchestra.com/blog/xcp-ng-updates-from-xen-orchestra/#updatesviaxenorchestra).
 
 ## When to reboot?
