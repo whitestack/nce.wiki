@@ -34,7 +34,7 @@ Xen Orchestra can install the patches to all the servers in your pools at once.
 ## When to reboot?
 There is currently no way for XCP-ng to automatically tell you if a reboot is required.
 
-The safest way is to reboot everytime an update is installed.
+The safest way is to reboot everytime an update is installed (*pool master* **first**).
 
 Else base your decision on an educated guess. Look at the list of the updated packages (`yum update` always tells you) and then decide:
 * Was there a kernel update? If so, reboot. Those are usually security fixes that require a reboot.
