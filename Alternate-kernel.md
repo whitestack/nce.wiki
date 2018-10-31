@@ -15,8 +15,9 @@ Some of them are:
 * copy-on-write support on XFS
 * BBR TCP congestion control algorithm (improved network throughput)
 * EXT4 - Allow parallel DIO reads
-* NFS - Implement the COPY call
+* NFS - Implement the COPY call (NFS Client 4.2)
 * Recent rbd & libceph
+* Enabled write support for NTFS
 * General fixes and performance improvements
 
 ## Installation
