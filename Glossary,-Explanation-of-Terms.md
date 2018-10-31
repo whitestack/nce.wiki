@@ -4,6 +4,6 @@
 * SR - Storage Repository
 * VBD - Virtual Block Device
 * VDI - Virtual Disk Image
-* VM - Virtual Maschine
+* VM - Virtual Machine
 * XCP - Xen Cloud Platform
 * XCP-ng - XCP New Generation
