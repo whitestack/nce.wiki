@@ -13,6 +13,8 @@ Our [Wiki](https://github.com/xcp-ng/xcp/wiki]) needs love ❤️  and care ✍�
 
 Just start writing things down or add things to existing pages!
 
+Anyone with a github account can edit the wiki.
+
 # Developing
 
 You are a developer and want to code with us? Cool!
