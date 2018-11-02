@@ -5,9 +5,4 @@
 ## Additional Notes
 
 ### pfSense
-Under `https://<your_host>/system_advanced_network.php` you have to check following options (check to disable):
-* Hardware Checksum Offloading
-* Hardware TCP Segmentation Offloading
-* Hardware Large Receive Offloading
-
-(Source: https://blog.werk21.de/en/2017/12/17/install-pfsense-24x-xen-ubuntu-1604)
+current diskussion: https://github.com/xcp-ng/xcp/issues/89
