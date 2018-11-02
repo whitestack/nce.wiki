@@ -5,4 +5,4 @@
 ## Additional Notes
 
 ### pfSense
-current diskussion: https://github.com/xcp-ng/xcp/issues/89
+current discussion: https://github.com/xcp-ng/xcp/issues/89
