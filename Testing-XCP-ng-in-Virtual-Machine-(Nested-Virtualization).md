@@ -141,4 +141,57 @@ The VM settings :
 
 ## Nested XCP-ng using QEMU/KVM 
 
-_Work in Progress_
+_The following steps can be performed using QEMU/KVM on a Linux host, Proxmox or oVirt._
+
+Like VMware, you must first enable the nested virtualization feature on your host before creating your XCP-ng virtual machine. 
+
+### Configure KVM nested virtualization (Intel)
+
+* Check if your CPU support virtualization and EPT (Intel)
+
+   On most Linux distributions : 
+
+    `egrep -wo 'vmx|ept' /proc/cpuinfo `
+
+   EPT is required to run nested XS/XCP-ng : https://xcp-ng.org/forum/topic/550/shadow-paging-disable
+
+* If everything is OK, you can check if the nested virtualization is already activated. 
+
+     `$ cat /sys/module/kvm_intel/parameters/nested` 
+
+  If the command returns "Y", nested virtualization is activated, if not, you should activate it (next steps).
+
+* Firstly, check if you don't have any virtual machine running. Then, unload the KVM module using root user or sudo :
+    
+    `# modprobe -r kvm_intel`
+
+* Activate nested virtualization feature :
+
+    `# modprobe kvm_intel nested=1`
+
+* Nested virtualization is enabled until the host is rebooted. To enable it permanently, add the following line to the `/etc/modprobe.d/kvm.conf` file:
+
+    `options kvm_intel nested=1`
+
+_Note from the author : I do not have machines using AMD CPUs, so I can not provide any informations on this topic for AMD. Any contribution is welcome._
+
+### XCP-ng virtual machine settings
+
+The configuration of the virtual machine will use mostly emulated components for disks and network. VirtIO drivers are not include in the XS/XCP-ng kernel.
+
+The VM settings :
+
+* **CPU configuration** : host-model or host-passthrough (mandatory, prefer host-passthrough)
+* **Memory** : 4GB minimum / 8GB recommended
+* **Disk Controller** : LSI Logic SCSI
+* **Network** : E1000
+
+Finally, install/use XCP-ng !
+
+![XOA on KVM](http://image.noelshack.com/fichiers/2018/44/7/1541350058-xoa.png)
+
+
+
+
+
+
