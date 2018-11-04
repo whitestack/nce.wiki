@@ -173,7 +173,7 @@ Like VMware, you must first enable the nested virtualization feature on your hos
 
     `options kvm_intel nested=1`
 
-_Note from the author : I do not have machines using AMD CPUs, so I can not provide any informations on this topic for AMD. Any contribution is welcome._
+_Note from the author : I do not have machines using AMD CPUs, so I can not provide any informations and testing any steps on this topic for AMD. Contributions are welcome._
 
 ### XCP-ng virtual machine settings
 
