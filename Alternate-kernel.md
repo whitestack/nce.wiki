@@ -41,6 +41,7 @@ menuentry 'XCP-ng 4.9' {
         module2 /boot/initrd-4.9-xen.img
 }
 ```
+Pay special attention to **root=LABEL=root-kbonvw** to match it with your root label.
 
 Reboot and you are set!
 
