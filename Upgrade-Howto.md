@@ -2,7 +2,7 @@ This page details how to upgrade to the latest version of XCP-ng from a previous
 
 For updates that don't change the version numbers (bugfixes, security fixes), see [[Updates Howto]]
 
-Warnings:
+## Warnings
 * Always upgrade and reboot the pool master **FIRST**
 * If HA (High Availability) is enabled, disable it before upgrading
 * Eject CDs from your VMs before upgrading [to avoid issues](https://xcp-ng.org/forum/topic/174/upgrade-from-xenserver-7-1-did-not-work): `xe vm-cd-eject --multiple`
