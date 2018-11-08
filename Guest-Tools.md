@@ -2,9 +2,9 @@
 
 * should work like in Citrix :registered: XenServer :registered:
 
-`Pro-Tip:`
+## To install the Linux Guest Tools on an "unsupported" distro
 
-To install the Linux Guest Tools on an "unsupported" distro like Kali Linux, just force the installer to a distro:
+Force the installer to a distro:
 
 Example: `./install.sh -d Debian -m testing`
 
