@@ -9,6 +9,8 @@ Like in other linux/unix systems the logfiles are located in `/var/log`
 ### Storage related (eg. coalescing snapshots)
 `/var/log/SMlog`
 
+### Kernel messages
+`/var/log/kern.log`
 
 # XCP-ng Center
 
