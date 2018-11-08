@@ -2,7 +2,7 @@
 
 * should work like in Citrix :registered: XenServer :registered:
 
-## To install the Linux Guest Tools on an "unsupported" distro
+## Install the Linux Guest Tools on an "unsupported" distro
 
 Force the installer to a distro:
 
