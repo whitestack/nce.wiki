@@ -4,7 +4,7 @@
 
 ## Install the Linux Guest Tools on an "unsupported" distro
 
-Force the installer to a distro:
+Force the installer to a regular distro:
 
 Example: `./install.sh -d Debian -m testing`
 
