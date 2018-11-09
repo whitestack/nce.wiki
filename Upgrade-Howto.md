@@ -7,6 +7,7 @@ For updates that don't change the version numbers (bugfixes, security fixes), se
 * If HA (High Availability) is enabled, disable it before upgrading
 * Eject CDs from your VMs before upgrading [to avoid issues](https://xcp-ng.org/forum/topic/174/upgrade-from-xenserver-7-1-did-not-work): `xe vm-cd-eject --multiple`
 * If upgrading from *XCP-ng 7.5 or lower* or from *XenServer*, **it is very important to make sure clustering is not enabled on your pool**. It's a functionality that relies on proprietary software and that is not available in XCP-ng, and having it enabled before the upgrade will lead to XAPI being unable to start due to it considering that the "Cluster" table is missing.
+* We are currently investigating an issue about live migration that affects XCP-ng 7.5 and 7.6, especially when the VM is under important load: https://github.com/xcp-ng/xcp/issues/72
 
 ## Using the installation ISO (recommended)
 This is the standard XCP-ng way.
