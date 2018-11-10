@@ -18,6 +18,7 @@ This is a community-contributed wiki that anyone with a github account can modif
 * [[FAQ]]
 * [[Troubleshooting]]
     * [[Logfiles (and where to find them)|Logfiles]]
+    * [[Important Systemfiles|Systemfiles]]
 * [[How to report bugs]]
 * [[Known Bugs]]
 
