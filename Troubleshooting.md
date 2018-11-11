@@ -66,10 +66,17 @@ Restart your Windows and login in as administrative user. Follow the next messag
 
 ### The Management Agent Installer was executed, but the PV-Drivers are not installed in the Device Manager
 
-#### Cause
-?
+#### Causes and Solutions
+##### There can be leftovers from old Citrix XenServer Client Tools.
+1. remove any xen*.* files from `C:\Windows\system32` like
+    * xenbus_coinst_7_2_0_51.dll
+    * xenvbd_coinst_7_2_0_40.dll
+    * xenbus_monitor_8_2_1_5.exe
+    * and similiar `xen*_coinst` and `xen*_monitor` files
+2. remove any leftover `XenServer` devices from device manager, also display hidden `XenServer` devices and remove them!
+    * To show hidden devices in Device Manager: `View -> Show Hidden Devices`
 
-#### Solution
+##### ? (Don't know why the installer did not fire)
 * start `CMD` in administrative mode
 * cd to `C:\Program Files\XCP-ng\XenTools`
 * execute `InstallAgent.exe DEFAULT`
