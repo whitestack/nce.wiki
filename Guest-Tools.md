@@ -53,12 +53,13 @@ XCP-ng Windows Guest Tools are currently only availabe as a test version.
 5. Check that you see these two unknown device in Device Manager:
     * `SCSI-Controller` - PCI-Device ID `5853:0002`
     * `Basissystemgerät` (don't know it's english name) - PCI-Device ID `5853:c000`
-6. Please install **.Net 3.5**!
 7. Unpack ZIP file
 8. Start setup.exe
 9. Follow the install wizard
 
 **Note**: Restart can take a while if your windows is currently updating! Restart only occurs after windows has the updates finished.
+
+**Note2**: Also have a look at our [Troubleshooting Guide - Windows PV-Tools](https://github.com/xcp-ng/xcp/wiki/Troubleshooting#windows-management-agent--windows-pv-tools)!
 
 ## Workaround Steps (_only_ for 8.2.2-RC1)
 9. Change to directory `C:\Program Files\XCP-ng\XenTools\Drivers`
