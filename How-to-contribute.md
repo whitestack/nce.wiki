@@ -32,4 +32,4 @@ Your results are very welcome in our [[Hardware Compatibility List (HCL)]]!
 
 It's also important to test Operating Systems on XCP-ng. You have fun to install different Operating Systems? -> great! Test them all on XCP-ng!
 
-Your results are very welcome in our List of supported [[Guest-System-Support]]!
+Your results are very welcome in our [List of supported Guest Systems](https://github.com/xcp-ng/xcp/wiki/Guest-System-Support)!
