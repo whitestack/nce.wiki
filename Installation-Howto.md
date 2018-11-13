@@ -7,5 +7,5 @@ This type of installation requires a server to provide a configuration file (thi
 The definition of the answer file builds on https://github.com/xcp-ng/host-installer/blob/master/doc/answerfile.txt
 
 Some examples are given in the following sections:
-https://github.com/xcp-ng/xcp/wiki/PXE
-https://github.com/xcp-ng/xcp/wiki/Software-RAID
+* https://github.com/xcp-ng/xcp/wiki/PXE
+* https://github.com/xcp-ng/xcp/wiki/Software-RAID
