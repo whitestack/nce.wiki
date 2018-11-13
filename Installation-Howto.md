@@ -1,6 +1,11 @@
+XCP-ng can be installed from ISO burnt on a DVD, via network (PXE) and maybe at some stage via RPMs.
+
 ## Manual installation
 
-## Answer file automated installation
+
+
+
+## Answer file for automated installation
 
 This type of installation requires a server to provide a configuration file (think *kickstart*) and is great for quick clean reinstalls and more.
 
