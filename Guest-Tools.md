@@ -18,15 +18,16 @@ XCP-ng Windows Guest Tools are currently only availabe as a test version.
 
 **Download**: https://github.com/xcp-ng/win-pv-drivers/releases
 
-**Status of XCP-ng Client Tools for Windows 8.2.2-RC2**:
+## Status of 8.2.1-beta1
 
 | Windows                                                                | PV-Drivers | Management Agent | VSS-Driver | Comment                                | Tested by / at |
 | :---                                                                   |   :---:    |   :---:          |   :---:    | :---                                   | :---
-| Windows 10 x64<br>(1803, Build 17134.345, german locale)               | working    | working          | not working |https://github.com/xcp-ng/xcp/issues/87 | [borzel](https://github.com/borzel), 28.10.2018 |
-| Windows Server 2012 R2 x64<br>(Version 6.3, Build 9600, german locale) | working    | working          | not working          | https://github.com/xcp-ng/xcp/issues/87 | [borzel](https://github.com/borzel), 28.10.2018 |
-| Windows Server 2016<br>(1607, Build 14393.2273, german locale)         | working    | not working      | not working | https://github.com/xcp-ng/xcp/issues/79, https://github.com/xcp-ng/xcp/issues/87 | [borzel](https://github.com/borzel), 28.10.2018 |
+| Windows Server 2016<br>(1607, Build 14393.2273, german locale)         | working    | working          | ? | https://github.com/xcp-ng/xcp/issues/87 | [borzel](https://github.com/borzel), 19.11.2018 |
 | Windows XP                                                             |     -      |       -          |    -       | Not Supported                          |
 
+## Status of 8.2.2
+
+We pre-released 8.2.2-RC1 and 8.2.2-RC2, but these drivers are not ready and also not released by the Linux Foundation. We took the pre-releases down to avoid confusion.
 
 ## Installing on fresh installed Windows
 
