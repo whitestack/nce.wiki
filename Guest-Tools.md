@@ -14,7 +14,7 @@ Example: `./install.sh -d Debian -m testing`
 See at the end of this page if you prefer to use the drivers from XenServer.
 ```
 
-XCP-ng Windows Guest Tools are currently only availabe as a test version.
+XCP-ng Windows Guest Tools are currently only availabe as a beta version.
 
 **Download**: https://github.com/xcp-ng/win-pv-drivers/releases
 
