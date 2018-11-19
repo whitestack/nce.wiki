@@ -3,3 +3,5 @@ XCP-ng is Free Software. It is built on top of various components including the 
 A file compiling the texts of the licenses is available at https://github.com/xcp-ng/xcp/tree/master/iso, for each release of XCP-ng, in a file named `LICENSES`.
 
 It is also present in the installer ISO image.
+
+All features are available for free. Pro support is available from https://xcp-ng.com/
