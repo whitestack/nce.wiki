@@ -95,25 +95,25 @@ In the commands below your shell will automatically replace `$VER` with the valu
   yum clean metadata 
   ```
 
-#### 3. Install `xcp-ng-deps` if needed *(only if current installed version < 7.5)*
-Skip this step if your current installed version is 7.5 or higher.
-
-If your current installed version is lower than 7.5, you need to manually install a meta-package that will automatically pull the needed extra dependencies now and during future updates.
-```
-yum install xcp-ng-deps
-```
-
-#### 4. Upgrade the system's packages
+#### 3. Upgrade the system's packages
 ```
 yum update
 ```
 Note: if your current installed version is 7.5 or lower, you will have to accept the use of the GPG key we installed in step 1, several times. Say yes. Alternatively `yum update -y` will automatically answer 'yes' to all questions, but you'll miss a chance to check the list of upgraded packages before they are actually installed.
 
-#### 5. Workaround an upgrade bug in XCP-ng 7.4.0 *(only if current installed version = 7.4.0)*
+#### 4. Workaround an upgrade bug in XCP-ng 7.4.0 *(only if current installed version = 7.4.0)*
 Skip this step if your current installed version is 7.4.1 or higher.
 ```
 # workaround a bug in old xcp-featured
 yum reinstall xcp-featured
+```
+
+#### 5. Install `xcp-ng-deps` if needed *(only if current installed version < 7.5)*
+Skip this step if your current installed version is 7.5 or higher.
+
+If your current installed version is lower than 7.5, you need to manually install a meta-package that will automatically pull the needed extra dependencies now and during future updates.
+```
+yum install xcp-ng-deps
 ```
 
 #### 6. Reboot the host
