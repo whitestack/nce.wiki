@@ -34,8 +34,6 @@ On the plus side, it's a lot *faster* provided you have a decent internet connec
 
 Once upgraded, **keep your system regularly updated** (see [[Updates Howto]]) until the next upgrade.
 
-### Known issues
-
 ### Prerequisites
 #### Access to the repository (obviously)
 Your dom0 system must either have access to updates.xcp-ng.org, or to a local mirror. In the second case, make sure to update the `baseurl` values in `/etc/yum.repos.d/xcp-ng.repo` to make them point at the local mirror, and keep the mirror up to date, of course.
