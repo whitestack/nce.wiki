@@ -108,15 +108,7 @@ Skip this step if your current installed version is 7.4.1 or higher.
 yum reinstall xcp-featured
 ```
 
-#### 5. Install `xcp-ng-deps` if needed *(only if current installed version < 7.5)*
-Skip this step if your current installed version is 7.5 or higher.
-
-If your current installed version is lower than 7.5, you need to manually install a meta-package that will automatically pull the needed extra dependencies now and during future updates.
-```
-yum install xcp-ng-deps
-```
-
-#### 6. Reboot the host
+#### 5. Reboot the host
 **ALWAYS REBOOT THE POOL MASTER FIRST.**
 
 ## Upgrade from XenServer
