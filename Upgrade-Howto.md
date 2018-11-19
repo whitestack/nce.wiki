@@ -35,7 +35,6 @@ On the plus side, it's a lot *faster* provided you have a decent internet connec
 Once upgraded, **keep your system regularly updated** (see [[Updates Howto]]) until the next upgrade.
 
 ### Known issues
-Once the master is updated, it may refuse that VMs are migrated back to it with the following message: "This operation is not supported during an upgrade". We are [investigating](https://github.com/xcp-ng/xcp/issues/90).
 
 ### Prerequisites
 #### Access to the repository (obviously)
