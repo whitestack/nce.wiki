@@ -66,7 +66,7 @@ This is a community-contributed wiki that anyone with a github account can modif
 ## Networking
 * [[Overview of networking in XCP-ng]]
 * [[SR-IOV]] (Single-root input/output virtualization)
-* [[Alternate drivers#Network drivers]](Alternate network drivers)
+* [[Alternate network drivers|Alternate-drivers#network-drivers]]
 
 ## Miscellaneous
 * [[Docker in XCP-ng]]
