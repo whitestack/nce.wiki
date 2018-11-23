@@ -71,6 +71,6 @@ This is a community-contributed wiki that anyone with a github account can modif
 ## Miscellaneous
 * [[Docker in XCP-ng]]
 * [[USB Pass-Through]]
-* [[PCI Pass-Through]]
+* [[PCI Passtrough]]
 * [[High Availability]]
 * [[Partners, sponsors and XCP-ng ecosystem]]
