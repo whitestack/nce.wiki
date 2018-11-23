@@ -33,7 +33,7 @@ This is a community-contributed wiki that anyone with a github account can modif
 * [[Alternate kernel (experimental)|Alternate kernel]]
 
 ## General Documentation
-* [[What's XCP-ng?]]
+* [[What's XCP-ng]]
 * [[Features]]    
 * [[Guest System Support]]
     * [[Guest tools]]
