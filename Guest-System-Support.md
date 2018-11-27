@@ -4,5 +4,4 @@
 
 ## Additional Notes
 
-### pfSense
-current discussion: https://github.com/xcp-ng/xcp/issues/89
+* [[pfSense in a VM|pfSense-in-a-VM]]
