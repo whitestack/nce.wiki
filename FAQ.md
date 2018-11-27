@@ -12,4 +12,4 @@ Short answer: NO!
 
 Medium answer: NO! NO! ... well ... NO! :no_entry_sign: 
 
-Long answer: XCP-ng writes a lot into it's logfiles and this writing will wear out your USB-Stick in a short amount of time.
+Long answer: XCP-ng writes a lot into it's logfiles and this writing will wear out your USB-Stick in a short amount of time. If you can manage to write your logs elsewhere...do it... but it's not "supported".
