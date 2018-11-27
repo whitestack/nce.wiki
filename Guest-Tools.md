@@ -8,25 +8,29 @@ Force the installer to a regular distro:
 
 Example: `./install.sh -d Debian -m testing`
 
-For Linux VMs
 ## Debian, Ubuntu (deb based)
 For a Debian VM, it's pretty simple, as root:
 
+```
 mount /dev/cdrom /mnt
 
 bash /mnt/Linux/install.sh
 
 umount /dev/cdrom
+```
 
 As soon the .deb is installed, tools will report their info: no need to reboot!
 
 ## CentOS, RHEL (rpm based)
 Same principle, almost same procedure than on a Deb based distro:
 
+```
 mount /dev/cdrom /mnt/
 
 bash /mnt/Linux/install.sh
 
+umount /dev/cdrom
+```
 
 Nope, rebooting is not mandatory.
 
