@@ -68,6 +68,7 @@ This is a community-contributed wiki that anyone with a github account can modif
 * [[Overview of networking in XCP-ng]]
 * [[SR-IOV]] (Single-root input/output virtualization)
 * [[Alternate network drivers|Alternate-drivers#network-drivers]]
+* [[pfSense in a VM]]
 
 ## Miscellaneous
 * [[Docker in XCP-ng]]
