@@ -8,8 +8,15 @@ The goal of XCP-ng is to make a fully community backed version of XenServer, wit
 
 # Can I use XCP-ng on a USB-Stick (like ESXi)?
 
-Short answer: NO!
+### Short answer
+NO!
 
-Medium answer: NO! NO! ... well ... NO! :no_entry_sign: 
+### Medium answer
+NO! NO! ... well ... NO! :no_entry_sign: 
 
-Long answer: XCP-ng writes a lot into it's logfiles and this writing will wear out your USB-Stick in a short amount of time. If you can manage to write your logs elsewhere...do it... but it's not "supported".
+### Long answer
+XCP-ng writes a lot into local files and this writing will wear out your USB-Stick in a short amount of time:
+* XAPI: the XenServer API database is changing a lot. Hence writing a lot, and believe me, USB sticks aren't really happy with that on the long run. Note: XAPI DB is what keep tracks on all XenServer "state", and it's replicated on each host (from the slave).
+* Logs: XenServer keep a LOT of debug into into logs. For this part however, there is a workaround: use a remote syslog.
+
+(source: comment from Olivier Lambert on the forum: https://xcp-ng.org/forum/post/1915) 
