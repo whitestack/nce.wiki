@@ -9,10 +9,10 @@ The goal of XCP-ng is to make a fully community backed version of XenServer, wit
 # Can I use XCP-ng on a USB-Stick (like ESXi)?
 
 ### Short answer
-NO!
+No
 
 ### Medium answer
-NO! NO! ... well ... NO! :no_entry_sign: 
+No... well... hmm... uhmm... NO! :no_entry_sign:
 
 ### Long answer
 XCP-ng writes a lot into local files and this writing will wear out your USB-Stick in a short amount of time:
