@@ -6,6 +6,12 @@ But since XenServer 7.3, Citrix removed a lot of features from the free version.
 
 The goal of XCP-ng is to make a fully community backed version of XenServer, without any feature restrictions.
 
+# How many network cards (NICs) I need?
+
+One can be enough! However, if you use a network shared storage (iSCSI or NFS), having a dedicated NIC will be really important to get consistent performances.
+
+And if you want to separate your VM network, your storage network and finally your management network, 3 cards will do the trick. A separation between VM network and management is more for convenience than for performances.
+
 # Can I use XCP-ng on a USB-Stick (like ESXi)?
 
 ### Short answer
