@@ -1,8 +1,9 @@
 This is a draft/generic roadmap so far, things aren't sorted in any way, and there is no ETA for them
 
-* Full ZFS support (import/export too)
+* Full legacy SR stack ZFS support (almost done, import/export left)
 * Full Ceph support
 * General storage perf improvement
+* VXLAN support
 * SMAPIv3 full ZFS driver
 * NVMe driver for near bare metal perfs (specification in progress)
 * smarctl alerts (specification in progress)
