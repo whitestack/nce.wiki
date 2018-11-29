@@ -5,12 +5,12 @@ XCP-ng is a high performance enterprise level hypervisor with a rich ecosystem.
 This is a community-contributed wiki that anyone with a github account can modify, so don't hesitate to improve it. Only one condition: texts must be your own, or copied from a source with a permissive license (and sourced). If in doubt, ask on the forum or IRC.
 
 ## Community
-* [[How to contribute]]: anyone can find a way to contribute.
 * Communication
   * Forum: https://xcp-ng.org/forum/
   * IRC: #xcp-ng and #xcp-ng-dev on irc.freenode.net
   * Newsletter: subscribe on https://xcp-ng.org
   * Blog: https://xcp-ng.org/news/
+* [[How to contribute]]: anyone can find a way to contribute.
 
 ## Support
 * Forum: https://xcp-ng.org/forum/
