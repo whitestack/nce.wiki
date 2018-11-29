@@ -2,7 +2,7 @@
 
 ***
 
-[[Requirements]]
+[[Requirements]] / [[HCL|Hardware Compatibility List (HCL)]]
 
 [**-> Download <-**](https://xcp-ng.org/#easy-to-install)
 
