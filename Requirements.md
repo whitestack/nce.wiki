@@ -12,7 +12,7 @@ One or more 64-bit x86 CPUs, 1.5 GHz minimum, 2 GHz or faster multicore CPU reco
 
 To support VMs running Windows or more recent versions of Linux, you require an Intel VT or AMD-V 64-bit x86-based system with one or more CPUs.
 
-> Note: To run Windows VMs or more recent versions of Linux, enable hardware support for virtualization on the XenServer host. Virtualization support is an option in the BIOS. It is possible that your BIOS might have virtualization support disabled. For more information, see your BIOS documentation.
+> Note: To run Windows VMs or more recent versions of Linux, enable hardware support for virtualization on the XCP-ng host. Virtualization support is an option in the BIOS. It is possible that your BIOS might have virtualization support disabled. For more information, see your BIOS documentation.
 
 To support VMs running supported paravirtualized Linux, you require a standard 64-bit x86-based system with one or more CPUs.
 
