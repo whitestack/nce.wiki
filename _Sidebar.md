@@ -4,6 +4,8 @@
 
 [[Requirements]]
 
+**[Download](https://xcp-ng.org/#easy-to-install)**
+
 [[Troubleshooting]]
 
 [[FAQ]]
