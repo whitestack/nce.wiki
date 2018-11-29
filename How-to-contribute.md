@@ -1,5 +1,8 @@
-# General Help
+There are two ways of contributing:
+* by giving some of your time to work on the project (support, documentation, developement...)
+* with money, by subscribing to [Pro Support](https://xcp-ng.com/), which funds further developments.
 
+# General Help
 You don't have to be a programmer/IT-nerd to help at this project. Just ask or offer your help:
 
 * Forum: https://xcp-ng.org/forum
