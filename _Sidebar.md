@@ -6,6 +6,8 @@
 
 -> [Download](https://xcp-ng.org/#easy-to-install) <-
 
+[[Installation-Howto]]
+
 [[Troubleshooting]]
 
 [[FAQ]]
