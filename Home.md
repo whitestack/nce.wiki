@@ -40,6 +40,7 @@ This is a community-contributed wiki that anyone with a github account can modif
 * [[Licenses]]
 * [[How to check the authenticity of files downloaded from XCP mirrors]]
 * Installation:
+  * [[Requirements]]
   * [[Installation Howto]]
   * [[Hardware Compatibility List (HCL)]]
   * [[PXE]]
