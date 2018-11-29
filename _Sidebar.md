@@ -1,2 +1,3 @@
 [[Home]]
-[[Community]]
+
+[Community](#Community)
