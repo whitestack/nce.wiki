@@ -22,16 +22,6 @@ This is a community-contributed wiki that anyone with a github account can modif
 * [[How to report bugs]]
 * [[Known Bugs]]
 
-## Development
-* [[Development process tour]]
-* [[RPM repositories]]
-* [[git repositories]]
-* [[How to (re)build a RPM package]]
-* [[Custom kernel driver Howto]]
-* [[Client Tools Development]]
-* [[Concepts (Development Ideas)]]
-* [[Alternate kernel (experimental)|Alternate kernel]]
-
 ## General Documentation
 * [[What's XCP-ng?|What's XCP-ng]]
 * [[Features]]    
@@ -77,3 +67,13 @@ This is a community-contributed wiki that anyone with a github account can modif
 * [[PCI Passtrough]]
 * [[High Availability]]
 * [[Partners, sponsors and XCP-ng ecosystem]]
+
+## Development
+* [[Development process tour]]
+* [[RPM repositories]]
+* [[git repositories]]
+* [[How to (re)build a RPM package]]
+* [[Custom kernel driver Howto]]
+* [[Client Tools Development]]
+* [[Concepts (Development Ideas)]]
+* [[Alternate kernel (experimental)|Alternate kernel]]
