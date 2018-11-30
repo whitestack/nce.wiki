@@ -54,7 +54,7 @@ Restart toolstack on CLI with the command `xe-toolstack-restart`. This just rest
 
 # Windows Management Agent / Windows PV-Tools
 
-### I got the error message "Windows Management Agent failed to install" direct after installing it
+### I got the error message "Windows Management Agent failed to install" directly after installing it
 
 #### Cause
 The PV-Drivers you installed are not loaded yet. This is normal. You have to restart your Windows to do so. But we don't know yet why this error message apears.
@@ -83,6 +83,26 @@ Restart your Windows and login in as administrative user. Follow the next messag
 
 After that the drivers should install and a messagebox should request a reboot.
 
+***
+
+### Upgrading from XenTools 6.x to XCP-ng-Client-Tools-for-Windows-8.2.1-beta1 and get the error message "Windows Management Agent failed to install" directly after installing it
+
+#### Cause and solution: 
+
+1. To upgrade XenTools 6.x to XCP-ng Client Tools, no need to uninstall or do manual driver clean up. 
+
+2. Run XCP-ng-Client-Tools-for-Windows-8.2.1-beta1\Setup.exe As Administrator, it will be reported with the error message "Windows Management Agent failed to install".
+    
+3. Reboot
+  
+4. Start `CMD` in administrative mode,
+   * `cd C:\Program Files\XCP-ng\XenTools`
+   * `InstallAgent.exe DEFAULT`
+
+5. Tick Trust Vates, Install and Reboot
+6. Run XCP-ng-Client-Tools-for-Windows-8.2.1-beta1\Setup.exe again As Administrator then click repair then reboot.
+
+Virtualization state will be shown as I/O optimized and Management Agent installed.
 
 ***
 
