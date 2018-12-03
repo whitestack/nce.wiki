@@ -10,6 +10,11 @@ This article describes how to proceed in order to convert your Citrix © XenServ
 * If upgrading from *XCP-ng 7.5 or lower* or from *XenServer*, **it is very important to make sure clustering is not enabled on your pool**. It's a functionality that relies on proprietary software and that is not available in XCP-ng, and having it enabled before the upgrade will lead to XAPI being unable to start due to unexpected data in the database. If it is enabled or you already upgraded, see [this comment](https://github.com/xcp-ng/xcp/issues/94#issuecomment-437838544).
 * We are currently investigating an issue about live migration that affects XCP-ng 7.5 and 7.6, especially when the VM is under important load: https://github.com/xcp-ng/xcp/issues/72
 
+## Before you start
+
+* Please re-read carefully the Warnings paragraph
+* Need a tool to manage your XCP-ng host? We strongly suggest that you use [Xen Orchestra](https://xcp-ng.org/#easy-to-install), the web UI for XCP-ng. Alternatively, you can use `xe` CLI or XCP-ng Center.
+
 ## Migration process
 
 XCP-NG installation follows roughly the same workflow than a XenServer installation. Therefore, the migration procedure will be very similar to an upgrade procedure in XenServer.
