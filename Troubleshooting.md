@@ -17,6 +17,7 @@ Here is our handy **3-Step-Guide**:
 # Topics
 
 * [Common Problems](#common-problems)
+* [Network Performance](#network-performance)
 * [Windows Management Agent / Windows PV-Tools](#windows-management-agent--windows-pv-tools)
 * [After Upgrade](#after-upgrade)
 
@@ -50,6 +51,37 @@ The XAPI database think's that the VM is On / Off. But this are fake news ;-)
 
 #### Solution
 Restart toolstack on CLI with the command `xe-toolstack-restart`. This just restarts the management services, all running VMs are untouched.
+
+# Network Performance
+
+### I'm getting TCP Offload checksum errors 
+
+#### Cause
+When running `# tcpdump -i <device name> -v -nn |grep incorrect`, there are checksum incorrect error messages.
+Example: `# tcpdump -i eth0 -v -nn |grep incorrect`
+
+#### Solution
+**NOTE**: These changes does not guarantee improved network performance, please use iperf3 to check before and after the change.
+
+- If you see transmit TCP offload checksum errors like this:
+
+     `<XCP-ng host IP>.443 > x.x.x.x.19723: Flags [.], cksum 0x848a (incorrect -> 0x1b17), ack 3537, win 1392, length 0`
+
+     then try running
+     `# xe pif-param-set uuid=$PIFUUID other-config:ethtool-tx="off"` where $PIFUUID is the UUID of the physical interface.
+
+- If you see receive TCP offload checksum errors like this:
+
+     `x.x.x.x.445 > <XCP-ng host IP>.58710: Flags [.], cksum 0xa189 (incorrect -> 0xc352), seq 469937:477177, ack 53892, win 256, options [nop,nop,TS val 170183446 ecr 146516], length 7240WARNING: Packet is continued in later TCP segments`
+
+     `x.x.x.x.445 > <XCP-ng host IP>.58710: Flags [P.], cksum 0x8e45 (incorrect -> 0xd531), seq 477177:479485, ack 53892, win 256, options [nop,nop,TS val 170183446 ecr 146516], length 2308SMB-over-TCP packet:(raw data or continuation?)`
+
+     then try running
+     `# xe pif-param-set uuid=$PIFUUID other-config:ethtool-gro="off"` where $PIFUUID is the UUID of the physical interface.
+
+The PIF UUID can be found by executing:
+
+`# xe pif-list`
 
 
 # Windows Management Agent / Windows PV-Tools
