@@ -10,6 +10,8 @@
 
 [[Update|Updates Howto]] / [[Upgrade|Upgrade Howto]]
 
+[[Upgrade from XenServer]]
+
 [[Troubleshooting]]
 
 [[FAQ]]
