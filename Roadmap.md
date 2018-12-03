@@ -10,6 +10,7 @@ This is a draft/generic roadmap so far, things aren't sorted in any way, and the
 * `zstd` support for VM export/import (in progress)
 * Conversion tool (facilitate migration to XCP-ng)
 * Soft RAID status/alerting (via XAPI plugin?)
+* Thin pro on block based SR (architectural review needed)
 * ~~Upgrade detection and upgrade with updater plugin~~ (done)
 * ~~Extra package repo~~ (done)
 * ~~Signed Windows PV tools~~ (done)
