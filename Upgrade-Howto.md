@@ -110,4 +110,5 @@ yum reinstall xcp-featured
 **ALWAYS REBOOT THE POOL MASTER FIRST.**
 
 ## Upgrade from XenServer
-See https://xcp-ng.org/2018/06/11/migrate-from-xenserver-to-xcp-ng/
+
+See the [dedicated Wiki section](https://github.com/xcp-ng/xcp/wiki/Upgrade-from-XenServer).
