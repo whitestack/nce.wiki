@@ -1,3 +1,11 @@
+## Main repositories
+
+* https://github.com/xcp-ng/
+
+## Spec files and sources for RPMs
+
+* https://github.com/xcp-ng-rpms/
+
 ## XCP-ng Center
 * https://github.com/xcp-ng/xenadmin
 ## Windows Client Tools
