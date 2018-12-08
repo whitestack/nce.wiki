@@ -77,4 +77,5 @@ This is a community-contributed wiki that anyone with a github account can modif
 * [[Client Tools Development]]
 * [[Concepts (Development Ideas)]]
 * [[Alternate kernel (experimental)|Alternate kernel]]
+* [[Serial Console for nested XCP NG]]
 * [[Roadmap|https://github.com/xcp-ng/xcp/wiki/Roadmap]]
