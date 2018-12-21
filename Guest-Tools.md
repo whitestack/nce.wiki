@@ -79,7 +79,7 @@ We pre-released 8.2.2-RC1 and 8.2.2-RC2, but these drivers are not ready and als
 4. Reboot
 5. Check that you see these two unknown device in Device Manager:
     * `SCSI-Controller` - PCI-Device ID `5853:0002`
-    * `Basissystemgerät` (don't know it's english name) - PCI-Device ID `5853:c000`
+    * `Base System Device` - PCI-Device ID `5853:c000`
 7. Unpack ZIP file
 8. Start setup.exe
 9. Follow the install wizard
