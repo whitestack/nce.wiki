@@ -1,4 +1,4 @@
-This page details how to install XCP-ng under the differents market hypervisor, in order to test the solution before a bare-metal installation.
+This page details how to install XCP-ng under the differents market hypervisors, in order to test the solution before a bare-metal installation.
 
 Warning : **_This practice is not recommended for production, nested virtualization has only tests/labs purpose._**
 
