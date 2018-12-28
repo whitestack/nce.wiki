@@ -15,11 +15,57 @@ Another problem with this approach, perhaps only specific to pfSense, is that wh
 
 Having to reboot my network's router every time I need to create a new vlan is not ideal for the environment I'm working in; especially because in the current production environment running VMWare, we do not need to reboot the router vm to create new vlans.  (fwiw, I've come to xcp-ng as the IT department has asked me to investigate possibly replacing our VMWare env with XCP-ng.  I started my adventures with xcp-ng by diving in head first at home and replacing my home environment, previously ESXi, with xcp-ng.  Now I'm in the early phases of working with xcp-ng in the test lab at work.)
 
-In conclusion, if you have seven or fewer vifs and you're fairly confident that you'll never need to exceed seven vifs then this approach is probably the path of least resistance.  On the other hand, if you know you'll need more than seven or fairly certain you will some day.  Or you're in an environment where you need to be able to create vlans on the fly then you'll probably want to proceed with the second alternative below.
+In conclusion, if you have seven or fewer vifs and you're fairly confident that you'll never need to exceed seven vifs then this approach is probably the path of least resistance.  On the other hand, if you know you'll need more than seven or fairly certain you will some day.  Or you're in an environment where you need to be able to create vlans on the fly then you'll probably want to proceed with the alternative below.
 
 This document is about the alternative approach, but a quick summary of how this solution works in xcp-ng:
 * Make sure the pif connected to your xcp-ng server is carrying all the required tagged vlans
 * Within XO or XCP Center, create multiple networks off of the pif, adding the vlan tag as needed for each vlan
+* For each vlan you want your router to route for, add a vif for that specific vlan to the vm
+* For pfSense, disable tx offloading for each vif added and reboot the vm.  This [page](https://github.com/xcp-ng/xcp/wiki/pfSense-in-a-VM) will fully explain all of the config changes required when running pfSense in xcp-ng.
 
 ## Adding VLAN Trunk to VM
-The alternative approach involves attaching the vlan trunk port directly to your router vm.  This has the biggest advantage of not requiring a vm reboot each time you need to setup a new vlan.  
+The alternative approach involves attaching the vlan trunk port directly to your router vm.  This has the biggest advantage of not requiring a vm reboot each time you need to setup a new vlan.
+
+The problem we face with this solution is that, at least in pfSense, the xn driver used for the paravirtualization in FreeBSD does not support 802.1q tagging.  So we have to account for this ourselves both in dom0 and in the pfSense vm.  Once you're aware of this limitation, it actually isn't a big deal to get it all working but it just never occurred to me that a presumably relatively modern network driver would not support 802.1q.
+
+Anyway, the first step is to modify the MTU setting of the **pif** that is carrying your tagged vlans into the xcp-ng server from 1500 to 1504.  The extra 4 bytes is, of course, the size of the vlan tagging within each frame.  **Warning:** You're going to have to detach or shutdown any vms that are currently using this interface.  For this example, let's say it's `eth1` that is the pif carrying all our tagged traffic.
+
+Once this is done, attach a new vif to your pfSense vm and select `eth1` as the network.  This will attach the vlan trunk to pfSense.  Boot up pfSense and disable tx offloading, etc. on the vif, reboot as necessary then login to pfSense.
+
+Configure the interace within pfSense by also increasing the MTU value to 1504.  Again, the xn driver does not support vlan tagging, so we have to deal with it ourselves.  **NOTE:** You only increase the MTU on the **parent interface** only in both xcp-ng **and** pfSense.  The MTU for vlans will always be 1500.
+
+Finally, along the same lines, since the xn driver does not support 802.1q, pfSense will not allow you to create vlans on any interface using the xn driver.  We have to modify pfSense to allow us to do this.
+
+From a shell in pfSense, edit `/etc/inc/interfaces.inc` and modify the `is_jumbo_capable` function at around line 6761.  Edit it so it reads like so:
+
+```
+function is_jumbo_capable($iface) {
+        $iface = trim($iface);
+        $capable = pfSense_get_interface_addresses($iface);
+
+        if (isset($capable['caps']['vlanmtu'])) {
+                return true;
+        }
+
+        // hack for some lagg modes missing vlanmtu, but work fine w/VLANs
+        if (substr($iface, 0, 4) == "lagg") {
+                return true;
+        }
+   
+        // hack for Xen xn interfaces
+        if (substr($iface, 0, 2) == "xn")
+                return true;
+   
+        return false;
+}  
+```
+**NOTE:** This modification is based on pfSense 2.4.4p1, ymmv.  However, I copied this mod from [here](https://eliasmoraispereira.wordpress.com/2016/10/05/pfsense-virtualizacao-com-xenserver-criando-vlans/), which was based on pfSense 2.3.x, so this code doesn't change often.
+
+Keep in mind that you will need to reapply this mod anytime you upgrade pfSense.
+
+That's it, you're good to go!  Go to your interfaces > assignments in pfSense, select the VLANs tab and create your vlans.  Everything should work as expected.
+
+# Links/References
+* [Forums: My initial question and discussion about vlan trunk support](https://xcp-ng.org/forum/topic/729/how-to-connect-vlan-trunk-to-vm)
+* [pfSense interface does not support VLANs](https://forum.netgate.com/topic/112359/xenserver-vlan-doesn-t-supporting-eth-device-for-vlan)
+* [pfSense: Adding VLAN support for Xen xn interfaces](https://eliasmoraispereira.wordpress.com/2016/10/05/pfsense-virtualizacao-com-xenserver-criando-vlans/)
