@@ -1,3 +1,13 @@
+# Windows 10
+
+* Login at https://partner.microsoft.com/de-de/dashboard/hardware/Search
+    * Login: admin@signvates.onmicrosoft.com
+* setup Driver Test environment
+    * Windows Server 2016 HLK-Server
+    * Windows 10 Test-VM
+
+# ARCHIV
+
 # Sources
 * https://www.davidegrayson.com/signing - Great Blogpost!
 * http://wrogn.com/getting-a-kernel-mode-driver-signed-for-windows-10/  <-- the **definitive** guide!
