@@ -67,6 +67,7 @@ This is a community-contributed wiki that anyone with a github account can modif
 * [[USB Pass-Through]]
 * [[PCI Passtrough]]
 * [[High Availability]]
+* [[Temperatures, etc: lm-sensors|lm_sensors]]
 * [[Partners, sponsors and XCP-ng ecosystem]]
 
 ## Development
