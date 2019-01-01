@@ -1,6 +1,6 @@
 ## Install lm_sensors
 
-**_Warning: Installing applications on dom0 is generally not considered safe in production_**
+**_Warning: Do be careful what you install into dom0 though, as a conflicting package or some incompatibility could cause issues**
 
 To install lm_sensors, use the following command:
 
