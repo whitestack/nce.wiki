@@ -3,7 +3,7 @@
 * Login at https://partner.microsoft.com/de-de/dashboard/hardware/Search
     * Login: admin@signvates.onmicrosoft.com
 * setup Driver Test environment
-    * Windows Server 2016 HLK-Server
+    * Windows Server 2016 HLK-Server (Hardware Lab Kit)
     * Windows 10 Test-VM
 
 # ARCHIV
