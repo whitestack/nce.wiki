@@ -1,5 +1,7 @@
 This page aims at guiding you through the modification of the installation ISO images, and also serves as documentation on their internals.
 
+Obviously, a modified installation image is not an official installation image anymore, so it's harder to provide support for that. However, it can still be useful in some cases and we also hope that letting you know how to modify the installer will help getting useful contributions on its [code base](https://github.com/xcp-ng/host-installer).
+
 ## Extract an existing ISO image
 ```
 mkdir tmpmountdir/
@@ -78,11 +80,32 @@ From the `iso/` directory
 ```
 cd install/
 find . | cpio -o -H newc | bzip2 > ../install.img # as root!
-rm install/ -rf # or save it somewhere else. We don't want it in the final ISO.
+rm install/ -rf # as root too. Or move it somewhere else. We don't want it in the final ISO.
 ```
 
 Then you can either read the next section or jump to "Build a new ISO image with your changes".
 
 ## Change the list of installed RPMs
+You may want the installer to install more packages, or updated packages.
+
+Read |the usual warnings about the installation of third party RPMs on XCP-ng.] (https://github.com/xcp-ng/xcp/wiki/Updates-Howto#be-cautious-with-third-party-repositories-and-packages)
+
+To achieve this:
+* Change the RPMs in the `Packages/` directory. If you add new packages, be careful about dependencies, else they'll fail to install and the whole installation process will fail. 
+* Copy the file called `repodata/{varying_checksum_here}-groups.xml to a temporary location such as `/tmp/groups.xml`
+* Modify it to add or remove RPMs from the groups. There are two groups and both will be installed, so it's not very important if you don't know which one to modify. Just pick one. You don't need to add all the dependencies: they will be pulled automatically if you made them available in `Packages/`.
+* Update `repodata/`
+  ```
+  rm repodata/ -rf
+  createrepo_c . -o . -g /tmp/groups.xml
+  ```
 
 ## Build a new ISO image with your changes
+From the `iso/` directory:
+```
+OUTPUT=/path/to/destination/iso/file # change me
+VERSION=7.6 # change me
+genisoimage -o $OUTPUT -v -r -J --joliet-long -V "XCP-ng $VERSION" -c boot/isolinux/boot.cat -b boot/isolinux/isolinux.bin \
+            -no-emul-boot -boot-load-size 4 -boot-info-table -eltorito-alt-boot -e boot/efiboot.img -no-emul-boot .         
+isohybrid --uefi $OUTPUT
+```
