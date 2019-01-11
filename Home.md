@@ -81,4 +81,5 @@ This is a community-contributed wiki that anyone with a github account can modif
 * [[Alternate kernel (experimental)|Alternate kernel]]
 * [[Serial Console for nested XCP NG]]
 * [[Modifying the installer]]
+* [[Creating legacy storage drivers]]
 * [[Roadmap|https://github.com/xcp-ng/xcp/wiki/Roadmap]] (not always up to date)
