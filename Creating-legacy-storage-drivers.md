@@ -22,4 +22,4 @@ When your driver is ready, you can test it:
 1. whitelist the driver name into `/etc/xapi.conf`, under the line `# Whitelist of SM plugins`
 1. restart the toolstack
 
-Now you should be able to create the SR with a `xe sr-create type=yournewSR` command.
+Now you should be able to create the SR with a `xe sr-create type=yournewSR` command. If it works as expected, then you can create an issue to ask for an integration into XCP-ng.
