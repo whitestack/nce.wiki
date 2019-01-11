@@ -6,6 +6,8 @@ For updates that don't change the version numbers (bugfixes, security fixes), se
 * Always upgrade and reboot the pool master **FIRST**
 * If HA (High Availability) is enabled, disable it before upgrading
 * Eject CDs from your VMs before upgrading [to avoid issues](https://xcp-ng.org/forum/topic/174/upgrade-from-xenserver-7-1-did-not-work): `xe vm-cd-eject --multiple`
+
+## Known issues that can affect upgrades
 * If upgrading from *XCP-ng 7.5 or lower* or from *XenServer*, **it is very important to make sure clustering is not enabled on your pool**. It's a functionality that relies on proprietary software and that is not available in XCP-ng, and having it enabled before the upgrade will lead to XAPI being unable to start due to unexpected data in the database. If it is enabled or you already upgraded, see [this comment](https://github.com/xcp-ng/xcp/issues/94#issuecomment-437838544).
 * We are currently investigating an issue about live migration that affects XCP-ng 7.5 and 7.6, especially when the VM is under important load: https://github.com/xcp-ng/xcp/issues/72
 * XenServer (and XCP-ng) 7.6 has a regression that makes live migration with storage motion crash HVM guests when the source host has a version lower than 7.6 ([reported here to Citrix](https://bugs.xenserver.org/browse/XSO-924)). PV guests seem unaffected.
