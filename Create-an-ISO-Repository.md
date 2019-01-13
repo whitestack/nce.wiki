@@ -1,5 +1,5 @@
 ### Local ISO SR
-https://xen-orchestra.com/blog/creating-a-local-iso-repository-in-xenserver/
+https://github.com/xcp-ng/xcp/wiki/Create-a-local-ISO-repository
 
 ### NFS ISO SR
 TBD
