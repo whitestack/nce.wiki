@@ -6,7 +6,7 @@ On this new page simply select your host, give the storage a name & description,
 
 ![storage-02](https://i.imgur.com/mYfJVXO.png)
 
-Now simply enter a path to a directory on your hypervisor you would like to use to store ISOs. Keep in mind the default root partition of dom0 uis only 18GB, so if you need to store many ISOs you will need to create a new mount of your own and enter its path here, then click the create button: 
+Now simply enter a path to a directory on your hypervisor you would like to use to store ISOs. Keep in mind the default root partition of dom0 is only 18GB, so if you need to store many ISOs you will need to create a new mount of your own and enter its path here, then click the create button: 
 
 ![storage-03](https://i.imgur.com/qbBiWJP.png)
 
