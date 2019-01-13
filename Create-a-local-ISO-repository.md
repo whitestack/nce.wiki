@@ -1,4 +1,4 @@
-For this guide you will need [Xen Orchestra](https://xen-orchestra.com/#!/xo-features/webinterface) - You can use the free pre-built appliance, or use [XO from sources](https://xen-orchestra.com/docs/from_the_sources.html). Once you have Xen Orchestra running and connected to your pool, select the plus icon on the left and click Storage:
+For this guide you will need [Xen Orchestra](https://xen-orchestra.com/#!/xo-features/webinterface) - You can use the pre-built appliance, or use [XO from sources](https://xen-orchestra.com/docs/from_the_sources.html). Once you have Xen Orchestra running and connected to your pool, select the plus icon on the left and click Storage:
 
 ![storage-01](https://i.imgur.com/usNk8en.png)
 
