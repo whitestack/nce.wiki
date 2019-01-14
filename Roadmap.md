@@ -2,6 +2,7 @@ This is a draft/generic roadmap so far, things aren't sorted in any way, and the
 
 * Full legacy SR stack ZFS support (almost done, import/export left)
 * Full Ceph support
+* `ext4` support
 * General storage perf improvement
 * VXLAN support
 * SMAPIv3 full ZFS driver
