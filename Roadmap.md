@@ -33,3 +33,4 @@ This is a draft/generic roadmap so far, things aren't sorted in any way, and the
 * NVMe driver for near bare metal perfs (specification in progress)
 * smarctl alerts (specification in progress)
 * more recent Xen in alternate repo
+* compression support for VHDs export/import
