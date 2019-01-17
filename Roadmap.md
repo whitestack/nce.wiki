@@ -12,11 +12,11 @@ This is a draft/generic roadmap so far, things aren't sorted in any way, and the
 
 ## Done
 
-* ~~`ext4` support~~ (in testing)
-* ~~Upgrade detection and upgrade with updater plugin~~ (done)
-* ~~Extra package repo~~ (done)
-* ~~Signed Windows PV tools~~ (done)
-* ~~Latest kernel usage in dom0~~ (done for 4.9)
+* `ext4` support~~ (in testing)
+* Upgrade detection and upgrade with updater plugin
+* Extra package repo
+* Signed Windows PV tools
+* Latest kernel usage in dom0 (4.9)
 
 ## Backlog
 
