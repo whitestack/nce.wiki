@@ -5,6 +5,7 @@ This is a draft/generic roadmap so far, things aren't sorted in any way, and the
 * Installer using `ext4` for dom0
 * Installer allow join pool directly during install
 * General storage perf improvement
+* Coalesce process improvement (raw speed, rewrite, multicore?)
 * VXLAN support
 * SMAPIv3 full ZFS driver
 * NVMe driver for near bare metal perfs (specification in progress)
@@ -12,6 +13,7 @@ This is a draft/generic roadmap so far, things aren't sorted in any way, and the
 * `zstd` support for VM export/import (in progress)
 * Conversion tool (facilitate migration to XCP-ng)
 * Soft RAID status/alerting (via XAPI plugin?)
+* Expose logs via XAPI
 * Thin pro on block based SR (architectural review needed)
 * Expose repo URL/modification from XAPI (possibility to use XOA with `apt-cacher-ng`)
 * ~~`ext4` support~~ (in testing)
