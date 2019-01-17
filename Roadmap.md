@@ -12,7 +12,7 @@ This is a draft/generic roadmap so far, things aren't sorted in any way, and the
 
 ## Done
 
-* `ext4` support~~ (in testing)
+* `ext4` support (in testing)
 * Upgrade detection and upgrade with updater plugin
 * Extra package repo
 * Signed Windows PV tools
