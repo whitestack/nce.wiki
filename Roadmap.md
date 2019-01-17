@@ -7,7 +7,7 @@ This is a draft/generic roadmap so far, things aren't sorted in any way, and the
 * General storage perf improvement
 * Coalesce process improvement (raw speed, rewrite, multicore?)
 * VXLAN support
-* SMAPIv3 full ZFS driver
+* SMAPIv3 full ZFS driver (using pyzfs with it)
 * NVMe driver for near bare metal perfs (specification in progress)
 * smarctl alerts (specification in progress)
 * `zstd` support for VM export/import (in progress)
