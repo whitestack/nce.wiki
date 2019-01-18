@@ -36,3 +36,4 @@ This is a draft/generic roadmap so far, things aren't sorted in any way, and the
 * smarctl alerts (specification in progress)
 * more recent Xen in alternate repo
 * compression support for VHDs export/import
+* ISO upload in SR ISO
