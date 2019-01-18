@@ -5,6 +5,7 @@ This is a draft/generic roadmap so far, things aren't sorted in any way, and the
 * `zstd` support for VM export/import
 * Full legacy SR stack ZFS support (import/export left)
 * Full Ceph support
+* `xfs` local SR support
 
 ## Design/spec
 
@@ -12,7 +13,7 @@ This is a draft/generic roadmap so far, things aren't sorted in any way, and the
 
 ## Done
 
-* `ext4` support (in testing)
+* `ext4` local SR support
 * Upgrade detection and upgrade with updater plugin
 * Extra package repo
 * Signed Windows PV tools
