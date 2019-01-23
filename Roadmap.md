@@ -2,10 +2,8 @@ This is a draft/generic roadmap so far, things aren't sorted in any way, and the
 
 ## In progress
 
-* `zstd` support for VM export/import
 * Full legacy SR stack ZFS support (import/export left)
 * Full Ceph support
-* `xfs` local SR support
 
 ## Design/spec
 
@@ -13,14 +11,17 @@ This is a draft/generic roadmap so far, things aren't sorted in any way, and the
 
 ## Done
 
-* `ext4` local SR support
-* Upgrade detection and upgrade with updater plugin
-* Extra package repo
-* Signed Windows PV tools
-* Latest kernel usage in dom0 (4.9)
+* `zstd` support for VM export/import (2019)
+* `ext4` local SR support (2019)
+* `xfs` local SR support (2019)
+* Upgrade detection and upgrade with updater plugin (2018)
+* Extra package repo (2018)
+* Signed Windows PV tools (2018)
+* More recent (4.9) kernel usage in dom0 (2018)
 
 ## Backlog
 
+* VDI export with compression (including `zstd`)
 * Installer allow join pool directly during install
 * Conversion tool (facilitate migration to XCP-ng)
 * Soft RAID status/alerting (via XAPI plugin?)
