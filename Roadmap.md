@@ -12,8 +12,8 @@ This is a draft/generic roadmap so far, things aren't sorted in any way, and the
 ## Done
 
 * `zstd` support for VM export/import (2019)
-* `xfs` local SR support (2019)
-* `ext4` local SR support (2019)
+* `xfs` local SR support SMAPIv1 (2019)
+* `ext4` local SR support SMAPIv1 (2019)
 * More recent (4.9) kernel usage in dom0 (2018)
 * Signed Windows PV tools (2018)
 * Cloudstack compatibility (2018)
