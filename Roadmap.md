@@ -2,7 +2,7 @@ This is a draft/generic roadmap so far, things aren't sorted in any way, and the
 
 ## In progress
 
-* Full legacy SR stack ZFS support (import/export left)
+* Full SMAPIv1 SR stack ZFS support (import/export left)
 * Full Ceph support
 
 ## Design/spec
