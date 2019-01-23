@@ -39,3 +39,4 @@ This is a draft/generic roadmap so far, things aren't sorted in any way, and the
 * more recent Xen in alternate repo
 * compression support for VHDs export/import
 * ISO upload in SR ISO
+* XAPI HTTP lib 1.1 replacement (removing stunnel)
