@@ -27,7 +27,8 @@ This is a draft/generic roadmap so far, things aren't sorted in any way, and the
 * Conversion tool (facilitate migration to XCP-ng)
 * Soft RAID status/alerting (via XAPI plugin?)
 * Expose logs via XAPI
-* Faster Xen Storage Migration
+* Faster Xen Storage Motion (using on the fly compression for disk content? remove stunnel?)
+* Faster Xen Motion (compression in `xenops`?)
 * Thin pro on block based SR (architectural review needed)
 * Expose repo URL/modification from XAPI (possibility to use XOA with `apt-cacher-ng`)
 * General storage perf improvement
