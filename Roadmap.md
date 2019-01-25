@@ -33,6 +33,7 @@ This is a draft/generic roadmap so far, things aren't sorted in any way, and the
 * Expose repo URL/modification from XAPI (possibility to use XOA with `apt-cacher-ng`)
 * General storage perf improvement
 * Coalesce process improvement (raw speed, rewrite, multicore?)
+* DVSC appliance replacement (OpenFlow directly in the dom0, exposed in XAPI)
 * VXLAN support
 * SMAPIv3 full ZFS driver (using pyzfs with it)
 * NVMe driver for near bare metal perfs (specification in progress)
