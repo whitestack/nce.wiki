@@ -32,7 +32,7 @@ This is a draft/generic roadmap so far, things aren't sorted in any way, and the
 * Thin pro on block based SR (architectural review needed)
 * Expose repo URL/modification from XAPI (possibility to use XOA with `apt-cacher-ng`)
 * General storage perf improvement
-* Coalesce process improvement (raw speed, rewrite, multicore?)
+* Coalesce process improvement (raw speed, rewrite, multicore?) [https://github.com/xcp-ng/xcp/issues/127](#127)
 * DVSC appliance replacement (OpenFlow directly in the dom0, exposed in XAPI)
 * VXLAN support
 * SMAPIv3 full ZFS driver (using pyzfs with it)
