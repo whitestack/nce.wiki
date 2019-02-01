@@ -20,7 +20,7 @@ Here is our handy **3-Step-Guide**:
 * [Network Performance](#network-performance)
 * [Windows Management Agent / Windows PV-Tools](#windows-management-agent--windows-pv-tools)
 * [After Upgrade](#after-upgrade)
-
+* [iSCSI Troubleshooting](#iscsi-troubleshooting)
 # Common Problems
 
 
