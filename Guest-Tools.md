@@ -11,7 +11,7 @@ bash /mnt/Linux/install.sh -d debian -m 9
 
 If you have an "unsupported" distro based on Fedora or RHEL/CentOS (like FreePBX for example) the install script will fail to detect it and refuse to install. On .rpm based distros you can override the detection and force the tools to install by using:
 ```
-./install.sh -d rhel -m 7
+bash /mnt/Linux/install.sh -d rhel -m 7
 ```
 
 ## Debian, Ubuntu (deb based)
