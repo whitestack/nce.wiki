@@ -4,9 +4,15 @@
 
 ## Install the Linux Guest Tools on an "unsupported" distro
 
-Force the installer to a regular distro:
+If you have an "unsupported" distro based on Debian or Ubuntu (like TurnKey Linux for example) the install script will fail to detect it and refuse to install. On these "unsupported" .deb based distros you can override the detection and force the tools to install by using:
+```
+bash /mnt/Linux/install.sh -d debian -m 9
+```
 
-Example: `./install.sh -d Debian -m testing`
+If you have an "unsupported" distro based on Fedora or RHEL/CentOS (like FreePBX for example) the install script will fail to detect it and refuse to install. On .rpm based distros you can override the detection and force the tools to install by using:
+```
+./install.sh -d rhel -m 7
+```
 
 ## Debian, Ubuntu (deb based)
 For a Debian VM, it's pretty simple, as root:
@@ -21,10 +27,6 @@ umount /dev/cdrom
 
 As soon the .deb is installed, tools will report their info: no need to reboot!
 
-**Note:** If you have a special distro based on Debian or Ubuntu (like TurnKey Linux for example) the install script will fail to detect it and refuse to install. On these .deb based distros you can override the detection and force the tools to install by using:
-```
-bash /mnt/Linux/install.sh -d debian -m 9
-```
 
 ## CentOS, RHEL (rpm based)
 Same principle, almost same procedure than on a Deb based distro:
@@ -38,11 +40,6 @@ umount /dev/cdrom
 ```
 
 Nope, rebooting is not mandatory.
-
-**Note:** If you have a special distro based on Fedora or CentOS (like FreePBX for example) the install script will fail to detect it and refuse to install. On .rpm based distros you can override the detection and force the tools to install by using:
-```
-./install.sh -d rhel -m 7
-```
 
 # Windows Guest Tools
 
