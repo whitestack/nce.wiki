@@ -71,9 +71,12 @@ This is a community-contributed wiki that anyone with a github account can modif
 * [[Partners, sponsors and XCP-ng ecosystem]]
 
 ## Development
+### Organisational
+* [[Roadmap|https://github.com/xcp-ng/xcp/wiki/Roadmap]]
 * [[Development process tour]]
 * [[RPM repositories]]
 * [[git repositories]]
+### HowTo / Concepts
 * [[How to (re)build a RPM package]]
 * [[Custom kernel driver Howto]]
 * [[Client Tools Development]]
@@ -82,4 +85,3 @@ This is a community-contributed wiki that anyone with a github account can modif
 * [[Serial Console for nested XCP NG]]
 * [[Modifying the installer]]
 * [[Creating legacy storage drivers]]
-* [[Roadmap|https://github.com/xcp-ng/xcp/wiki/Roadmap]]
