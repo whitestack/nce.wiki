@@ -5,6 +5,7 @@ This is a draft/generic roadmap so far, things aren't sorted in any way, and the
 * Full SMAPIv1 SR stack ZFS support (import/export left)
 * Full Ceph support
 * VDI export with compression (including `zstd`)
+* Netdata in XCP-ng with Xen metrics
 
 ## Design/spec
 
@@ -23,23 +24,21 @@ This is a draft/generic roadmap so far, things aren't sorted in any way, and the
 
 ## Backlog
 
+* Coalesce process improvement (raw speed, rewrite, multicore?) [#127](https://github.com/xcp-ng/xcp/issues/127)
+* Faster Xen Storage Motion (using on the fly compression for disk content? remove stunnel?)
 * Installer allow join pool directly during install
 * Conversion tool (facilitate migration to XCP-ng)
 * Soft RAID status/alerting (via XAPI plugin?)
 * Expose logs via XAPI
-* Faster Xen Storage Motion (using on the fly compression for disk content? remove stunnel?)
 * Faster Xen Motion (compression in `xenops`?)
 * Thin pro on block based SR (architectural review needed)
 * Expose repo URL/modification from XAPI (possibility to use XOA with `apt-cacher-ng`)
 * General storage perf improvement
-* Coalesce process improvement (raw speed, rewrite, multicore?) [#127](https://github.com/xcp-ng/xcp/issues/127)
 * DVSC appliance replacement (OpenFlow directly in the dom0, exposed in XAPI)
 * VXLAN support
 * SMAPIv3 full ZFS driver (using pyzfs with it)
 * NVMe driver for near bare metal perfs (specification in progress)
 * smarctl alerts (specification in progress)
 * more recent Xen in alternate repo
-* compression support for VHDs export/import
 * ISO upload in SR ISO
 * XAPI HTTP lib 1.1 replacement (removing stunnel)
-* Netdata in XCP-ng with Xen metrics
