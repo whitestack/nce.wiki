@@ -94,18 +94,23 @@ sort -u srpms.txt -o srpms.txt
 cd ..
 ```
 
-* Get all the SRPMs listed in `centos/srpms.txt` and `epel/srpms.txt`
+### Get all the SRPMs listed in `centos/srpms.txt` and `epel/srpms.txt`
 
-This stage is not well scripted at the moment. Looped through the lists and copy the matching files from the local copy of CentOS / EPEL source RPMs (or download them manually for the latter).
+Loop through the lists and copy the matching files from the local copy of CentOS / EPEL source RPMs (or download them manually for the latter).
 
 Files copied to `centos/SRPMS` and `epel/SRPMS`
 
-* Download all RPMs that match those source RPMs
+### Download all RPMs that match those source RPMs
 
-"WHAT? We first downloaded RPMs, then their matching SRPMs and now we must go back to the RPMs from those SRPMs? Aren't we caught in a loop?"
+"WHAT? We first downloaded the RPMs, then their matching SRPMs and now we must go back to the RPMs from those SRPMs? Aren't we caught in a loop?"
 
-It might look so, but one source RPM can give birth to several built RPMs. Hundreds of them even in some cases (yeah, I'm talking about you, `texlive`!). We want our imported "builds" in koji to be complete (a build is a source RPM + all its RPMs).
+It might look so, but one source RPM can give birth to several built RPMs. Hundreds of them even in some cases (yeah, I'm talking about you, `texlive`!). We want our imported "builds" in koji to be complete (a build is a source RPM + all its RPMs), meaning that each source RPM is accompanied by all its x86_64 and noarch built RPMs.
 
 ```
 cd centos
-download_centos.py . SRPMS/ ~/Vates/git/xcp/data/epel_rpm_sourcerpm-2019-01-30.txt .
+/path/to/xcp/scripts/download_centos.py . SRPMS/ ~/Vates/git/xcp/data/centos_rpm_sourcerpm-2019-02-11.txt .
+cd epel
+/path/to/xcp/scripts/download_centos.py . SRPMS/ ~/Vates/git/xcp/data/epel_rpm_sourcerpm-2019-02-11.txt .
+```
+
+### Import the builds into `koji`
