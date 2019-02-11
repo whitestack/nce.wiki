@@ -4,6 +4,7 @@ This is a draft/generic roadmap so far, things aren't sorted in any way, and the
 
 * Full SMAPIv1 SR stack ZFS support (import/export left)
 * Full Ceph support
+* VDI export with compression (including `zstd`)
 
 ## Design/spec
 
@@ -22,7 +23,6 @@ This is a draft/generic roadmap so far, things aren't sorted in any way, and the
 
 ## Backlog
 
-* VDI export with compression (including `zstd`)
 * Installer allow join pool directly during install
 * Conversion tool (facilitate migration to XCP-ng)
 * Soft RAID status/alerting (via XAPI plugin?)
@@ -42,3 +42,4 @@ This is a draft/generic roadmap so far, things aren't sorted in any way, and the
 * compression support for VHDs export/import
 * ISO upload in SR ISO
 * XAPI HTTP lib 1.1 replacement (removing stunnel)
+* Netdata in XCP-ng with Xen metrics
