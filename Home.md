@@ -75,6 +75,7 @@ This is a community-contributed wiki that anyone with a github account can modif
 * [[Roadmap|https://github.com/xcp-ng/xcp/wiki/Roadmap]]
 * [[Development process tour]]
 * [[Repositories]]
+* [[RPMs Buildsystem]]
 ### HowTo / Concepts
 * [[How to (re)build a RPM package]]
 * [[Custom kernel driver Howto]]
