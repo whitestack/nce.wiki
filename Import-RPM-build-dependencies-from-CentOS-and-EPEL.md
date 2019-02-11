@@ -37,7 +37,7 @@ rsync -avP rsync://mirror.in2p3.fr/pub/epel/7/SRPMS/Packages/*/*.rpm SRPMS/
 for f in $(ls *.rpm|grep -v "\.i686\."); do echo "$f,$(rpm -qp $f --qf '%{sourcerpm}')"; done > ~/Vates/git/xcp/data/epel_rpm_sourcerpm-$(date --iso-8601).txt
 
 ```
-(change mirror depending on your location).
+(change mirrors depending on your location).
 
 ### Download build dependencies for all the source RPMs we have...
 
