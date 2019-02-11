@@ -54,6 +54,8 @@ do
 done
 ```
 
+This is not perfect, because it will omit packages that are already installed on the system the command runs on.
+
 ### Sort the RPMs based on their Vendor tag...
 
 ... in order to identify packages from CentOS and packages from EPEL. At the same time, **produce a list of source RPMs** extracted from those RPMs.
