@@ -41,7 +41,7 @@ for f in $(ls *.rpm|grep -v "\.i686\."); do echo "$f,$(rpm -qp $f --qf '%{source
 
 ### Download build dependencies for all the source RPMs we have...
 
-... using `yum-builddep` (if some are missing, mostly packages that we will obtain by rebuilding some of the source RPMs or by building RPMs from our own RPM git repo, ignore them for now)
+... using `yum-builddep` in a computer or container running the appropriate version of CentOS, with the appropriate media activated (if some are missing, mostly packages that we will obtain by rebuilding some of the source RPMs or by building RPMs from our own RPM git repo, ignore them for now)
 ```
 #/bin/bash
 
