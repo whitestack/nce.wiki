@@ -93,6 +93,7 @@ done
 sort -u srpms.txt -o srpms.txt
 cd ..
 ```
+**TODO**: rewrite as python script and submit to the repository with the other scripts.
 
 ### Get all the SRPMs listed in `centos/srpms.txt` and `epel/srpms.txt`
 
