@@ -110,8 +110,45 @@ It might look so, but one source RPM can give birth to several built RPMs. Hundr
 ```
 cd centos
 /path/to/xcp/scripts/download_centos.py . SRPMS/ ~/Vates/git/xcp/data/centos_rpm_sourcerpm-2019-02-11.txt .
+cd ..
 cd epel
 /path/to/xcp/scripts/download_centos.py . SRPMS/ ~/Vates/git/xcp/data/epel_rpm_sourcerpm-2019-02-11.txt .
 ```
 
 ### Import the builds into `koji`
+
+This stage supposes that you can import packages to koji.
+
+At this stage the important thing is to get the tags right in Koji.
+
+In this example, we're importing build dependencies for XCP-ng "DEV", which means the next release of XCP-ng. 
+
+```
+[samuel2@localhost centos]$ ~/Vates/git/xcp/scripts/koji/import_rpms.py
+usage: import_rpms.py [-h] [--owner OWNER]
+                      srpm_directory rpm_directory package_tags build_tags
+```
+
+We'll run this, shortly, but first I'll explain what it means:
+* `srpm_directory` is where we put the SRPMs to be imported
+* `rpm_directory` is where we put the matching RPMs
+* `package_tags` are tags at the package level (`smartmontools` is a package, `smartmontools-6.2-4.el7` is a build). As a convention we write package tags in upper case and build tags in lower case. We'll tag all CentOS 7 packages `CENTOS-7` and EPEL packages `EPEL-7`. This is just a way for us to know what packages come from where and there's also a technical reason to allow us tagging the builds afterwards (tags of a build need to inherit a tag of the matching package). We also tag the packages with the tag that defines the release of XCP-ng. Here's it's `DEV`.
+* `build_tags` are the most interesting tags because they are associated to a specific build. We'll tag builds from CentOS `centos-7.6` if we've identified that all those builds come from CentOS 7.6. If they come from mixed versions (I hope that will not happen), we need first to identify which version they come from. We'll tag builds from EPEL `epel-7-date-of-last-sync`, for example `epel-7-2019-02-11`. This is because EPEL always evolves so we use the date of last sync as the version. This may change in the future. We also tag all our builds `dev-base` which is the base tag for all our builds in the `DEV` release. This automatically makes the imported packages available for building packages that depend on them.
+
+Don't forget to create the appropriate tags first if needed.
+
+```
+# let's start with EPEL: fewer packages
+cd epel
+~/Vates/git/xcp/scripts/koji/import_rpms.py SRPMS/ . DEV,EPEL-7 dev-base,epel-7-2019-02-11
+cd ..
+
+cd centos
+/path/to/xcp/scripts/koji/import_rpms.py SRPMS/ . DEV,CENTOS-7 dev-base,centos-7.6
+```
+
+### Rebuild packages
+
+Now you can start rebuilding XCP-ng packages. You need to do it in the proper order so that build dependencies, such as `-devel` packages that result from the build of one of our packages are made available to next builds that need them  (you didn't think we were done yet with build dependencies, did you?). 
+
+This will be another story, in another page of this wiki.
