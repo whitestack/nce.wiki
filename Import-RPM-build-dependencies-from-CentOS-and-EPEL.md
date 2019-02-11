@@ -140,7 +140,7 @@ Don't forget to create the appropriate tags first if needed.
 ```
 # let's start with EPEL: fewer packages
 cd epel
-~/Vates/git/xcp/scripts/koji/import_rpms.py SRPMS/ . DEV,EPEL-7 dev-base,epel-7-2019-02-11
+/path/to/xcp/scripts/koji/import_rpms.py SRPMS/ . DEV,EPEL-7 dev-base,epel-7-2019-02-11
 cd ..
 
 cd centos
