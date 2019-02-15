@@ -6,7 +6,7 @@ You can report issues [here](https://github.com/xcp-ng/xcp/issues).
 
 ## Kernel-exp (4.9)
 
-It's an experimental kernel made available for XCP-NG dom0 system 7.6. Current version is based on mainline 4.9.150 and applicable XS patches. With this kernel a bunch of [new features](https://kernelnewbies.org/Linux_4.9) can be available.
+It's an experimental kernel made available for XCP-NG dom0 system 7.6. Current version is based on mainline 4.9.156 and applicable XS patches. With this kernel a bunch of [new features](https://kernelnewbies.org/Linux_4.9) can be available.
 
 Some of them are:
 
@@ -17,6 +17,7 @@ Some of them are:
 * Recent rbd & libceph
 * Enabled write support for NTFS
 * General fixes and performance improvements
+
 
 ## Installation
 
