@@ -24,6 +24,7 @@ This is a draft/generic roadmap so far, things aren't sorted in any way, and the
 
 ## Backlog
 
+* VM migration improvement [#145](https://github.com/xcp-ng/xcp/issues/145)
 * Coalesce process improvement (raw speed, rewrite, multicore?) [#127](https://github.com/xcp-ng/xcp/issues/127)
 * Faster Xen Storage Motion (using on the fly compression for disk content? remove stunnel?)
 * Installer allow join pool directly during install
