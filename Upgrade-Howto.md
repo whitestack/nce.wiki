@@ -6,32 +6,36 @@ For updates that don't change the version numbers (bugfixes, security fixes), se
 * Always upgrade and reboot the pool master **FIRST**
 * If HA (High Availability) is enabled, disable it before upgrading
 * Eject CDs from your VMs before upgrading [to avoid issues](https://xcp-ng.org/forum/topic/174/upgrade-from-xenserver-7-1-did-not-work): `xe vm-cd-eject --multiple`
+* [[Update your pool with the latest updates|Updates Howto]] **before** upgrading, and reboot or restart the toolstack, depending on the nature of the installed updates.
+* [[Install the latest updates|Updates Howto]] **after** upgrading.
 
 ## Known issues that can affect upgrades
 * If upgrading from *XCP-ng 7.5 or lower* or from *XenServer*, **it is very important to make sure clustering is not enabled on your pool**. It's a functionality that relies on proprietary software and that is not available in XCP-ng, and having it enabled before the upgrade will lead to XAPI being unable to start due to unexpected data in the database. If it is enabled or you already upgraded, see [this comment](https://github.com/xcp-ng/xcp/issues/94#issuecomment-437838544).
-* We are currently investigating an issue about live migration that affects XCP-ng 7.5 and 7.6, especially when the VM is under important load: https://github.com/xcp-ng/xcp/issues/72
-* XenServer (and XCP-ng) 7.6 has a regression that makes live migration with storage motion crash linux HVM guests (and maybe some Windows guests too) when the source host has a version lower than 7.6 ([reported here to Citrix](https://bugs.xenserver.org/browse/XSO-924)). PV guests seem unaffected.
+* If you are upgrading using the installation ISO, make sure to [[update|Updates Howto]] each host just after the upgrade and then reboot again to get the latest fixes. This will fix an issue with **live migration** that has been fixed **after** the release of XCP-ng 7.6: https://github.com/xcp-ng/xcp/issues/72.
+* XenServer (and XCP-ng) 7.6 has a regression that makes live migration with storage motion crash guests that are based on the "Other installation media" template when the source host has a version lower than 7.6 ([reported here to Citrix](https://bugs.xenserver.org/browse/XSO-924)).
 
 ## Using the installation ISO (recommended)
 This is the standard XCP-ng way.
 
+It will backup your system to the backup partition and reinstall the system from scratch on the system partition. Your XCP-ng configuration (VMs, storage repositories and so on) is retained.
+
+**Any additional changes made by you to the system will be lost, so you will have to make them again.**
+
+Steps:
 * Download the installation ISO from the [download page](https://xcp-ng.org/download/).
 * [[Check the authenticity and the integrity of the downloaded ISO|How-to-check-the-authenticity-of-files-downloaded-from-XCP-mirrors#check-an-iso-image]].
 * Follow the installation procedure on the [download page](https://xcp-ng.org/download/).
 * When offered the choice, choose to upgrade your existing XCP-ng installation.
-
-This will backup your system to the backup partition and reinstall the system from scratch on the system partition. Your XCP-ng configuration (VMs, storage repositories and so on) is retained.
-
-**Any additional changes made by you to the system will be lost, so you will have to make them again.**
+* After the upgrade completed, reboot your host and then [[install the updates|Updates Howto]] that have been released after the installation ISO was made and reboot. They can fix bugs and/or security issues.
 
 If you can't boot from the ISO, there's an alternate method documented at the bottom of https://xcp-ng.org/blog/2018/06/11/migrate-from-xenserver-to-xcp-ng/.
 
-Once installed, **keep the system regularly updated** (see [[Updates Howto]]). Do it once right after the installation because updates may already be available and fix bugs or security issues.
+Once installed, **keep the system regularly updated** (see [[Updates Howto]]).
 
 ## From command line
 Though it's been successfully tested by numerous people, this method is still considered *slightly riskier* than using the installation ISO, for two reasons:
 - this upgrade method **does not create a backup of your system**, unlike an upgrade via the installation ISO, so there's no possible return to the previous version (unless reinstalling it from scratch and reconfiguring it).
-- there are more things that can go wrong when you upgrade approximately 500 packages one by one than when you reinstall from scratch (which is what the installation ISO does, without losing your data of course).
+- there are more things that can go wrong when you upgrade lots of packages one by one than when you reinstall from scratch (which is what the installation ISO does, without losing your data of course).
 
 On the plus side, it's a lot *faster* provided you have a decent internet connection or a local mirror, and changes you have made to the host are retained.
 
@@ -103,7 +107,7 @@ yum update
 Note: if your current installed version is 7.5 or lower, you will have to accept the use of the GPG key we installed in step 1, several times. Say yes. Alternatively `yum update -y` will automatically answer 'yes' to all questions, but you'll miss a chance to check the list of upgraded packages before they are actually installed.
 
 #### 4. Workaround an upgrade bug in XCP-ng 7.4.0 *(only if current installed version = 7.4.0)*
-Skip this step if your current installed version is 7.4.1 or higher.
+Skip this step if your current installed version is >= 7.4.1.
 ```
 # workaround a bug in old xcp-featured
 yum reinstall xcp-featured
