@@ -50,3 +50,5 @@ So, if you plan to live-migrate VMs as part of the update process (if some of th
 
 * Install the latest update for `xcp-emu-manager` if there's one, on every host. Either from Xen Orchestra's patch management, or from command line directly on the hosts: `yum update xcp-emu-manager`.
 * Restart the XAPI toolstack on each host: `xe-toolstack-restart`. No need to reboot.
+
+Now you can proceed with the rest of the updates and evacuate the hosts one by one (starting with the master) before rebooting it, if the update requires it.
