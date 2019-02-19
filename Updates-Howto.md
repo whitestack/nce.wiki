@@ -1,5 +1,7 @@
 This page details how to keep your XCP-ng system updated (bug fixes and security fixes) between major upgrades.
 
+Note: if you are running XCP-ng 7.5 or 7.6, please read the last section carefully.
+
 ## Support cycle
 We maintain two releases in parallel:
 * The latest release (currently `7.6`).
@@ -40,3 +42,11 @@ Else base your decision on an educated guess. Look at the list of the updated pa
 * Was there a kernel update? If so, reboot. Those are usually security fixes that require a reboot.
 * Were `xen-hypervisor` and/or other `xen-*` packages updated? Reboot too.
 * Other low-level packages may require a reboot too, for example `glibc`.
+
+## A special word about XCP-ng 7.5, 7.6 and live migrations
+Since the component that handles live migrations in XenServer is closed-source, we had to write our own. However, it took several tries before we reached a fully functional replacement, that's why only hosts that have had the latest updates of the `xcp-emu-manager` package have the fully working replacement. Previous versions will or will not manage to migrate your VMs, depending on various contextual factors, including the VM's load.
+
+So, if you plan to live-migrate VMs as part of the update process (if some of the installed updates require a reboot of the hosts), then you should do this first to ensure migration will be smooth:
+
+* Install the latest update for `xcp-emu-manager` if there's one, on every host. Either from Xen Orchestra's patch management, or from command line directly on the hosts: `yum update xcp-emu-manager`.
+* Restart the XAPI toolstack on each host: `xe-toolstack-restart`. No need to reboot.
