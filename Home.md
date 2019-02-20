@@ -53,6 +53,7 @@ This is a community-contributed wiki that anyone with a github account can modif
 * [[Overview of storage in XCP-ng]]
 * Experimental: [[ZFS on XCP ng 7.5 and later]]
 * Experimental: [[Ceph on XCP ng 7.5 or later]]
+* Experimental: [[GlusterFS on XCP-ng 7.6|GlusterFS]]
 * [[XOSAN]]
 
 ## Networking
