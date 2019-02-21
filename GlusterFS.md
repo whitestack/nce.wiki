@@ -23,7 +23,12 @@ ln -s /opt/xensource/sm/GlusterFSSR.py /opt/xensource/sm/GlusterFSSR
 Find the line in the "daemonize" function in the `helpers` section: and add `glusterfs`
 ```
 vi /opt/xensource/sm/cleanup.py
+
+```
+make it look like this:
+```
 ["ext", "nfs", "ocfsoiscsi", "ocfsohba", "smb", "glusterfs"] 
+
 ```
 
 
