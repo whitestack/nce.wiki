@@ -19,8 +19,15 @@ python -O -m compileall /opt/xensource/sm/GlusterFSSR.py
 python -m compileall /opt/xensource/sm/GlusterFSSR.py
 ln -s /opt/xensource/sm/GlusterFSSR.py /opt/xensource/sm/GlusterFSSR
 ```
+2.) Add glusterfs to the cleanup script
+Find the line in the "daemonize" function in the `helpers` section: and add `glusterfs`
+```
+vi /opt/xensource/sm/cleanup.py
+["ext", "nfs", "ocfsoiscsi", "ocfsohba", "smb", "glusterfs"] 
+```
 
-2.) Configuration
+
+3.) Configuration
 
 Edit `xapi.conf` and add `glusterfs`
 
@@ -28,9 +35,9 @@ Edit `xapi.conf` and add `glusterfs`
 sm-plugins=ext nfs iscsi lvmoiscsi dummy file hba rawhba udev iso lvm lvmohba lvmofcoe shm smb glusterfs
 ```
 
-3.) Reboot your XCP-ng Host(s)
+4.) Reboot your XCP-ng Host(s)
 
-4.) Create SR
+5.) Create SR
 
 ```
 xe sr-create content-type=user type=GlusterFS name-label="NAME OF REPOSITORY" shared=true device-config:server=FIRST_GLUSTERFS_NODE:/GLUSTERFS_VOLUME_FOR_XCP device-config:backupservers=SECOND_GLUSTERFS_NODE:THIRD_GLUSTERFS_NODE device-config:fetchattempts=2
