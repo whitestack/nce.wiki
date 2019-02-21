@@ -22,7 +22,7 @@ ln -s /opt/xensource/sm/GlusterFSSR.py /opt/xensource/sm/GlusterFSSR
 
 2.) Configuration
 
-Edit `xapi.conf`, add `glusterfs`
+Edit `xapi.conf` and add `glusterfs`
 
 ```
 sm-plugins=ext nfs iscsi lvmoiscsi dummy file hba rawhba udev iso lvm lvmohba lvmofcoe shm smb glusterfs
