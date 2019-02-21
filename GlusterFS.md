@@ -1,5 +1,7 @@
 :stop_sign: WIP / DRAFT / Do not use in production :stop_sign: 
 
+This is currently unsupported until an official GlusterFS package for XCP-ng is built!
+
 # How to use a GlusterFS volume as a SR
 (based on: https://webcache.googleusercontent.com/search?q=cache:NHrSrMK90X0J:https://blog.tancap.net/wordpress/%3Fp%3D140+&cd=7&hl=de&ct=clnk&gl=de&client=ubuntu (Google Search cache))
 
