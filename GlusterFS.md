@@ -8,7 +8,7 @@
 * running XCP-g 7.6 Host
 * happyness and patience
 
-# 1.) Installation
+1.) Installation
 
 ```
 yum --enablerepo=base install glusterfs glusterfs-fuse
@@ -20,7 +20,7 @@ python -m compileall /opt/xensource/sm/GlusterFSSR.py
 ln -s /opt/xensource/sm/GlusterFSSR.py /opt/xensource/sm/GlusterFSSR
 ```
 
-# 2.) Configuration
+2.) Configuration
 
 Edit `xapi.conf`, add `glusterfs`
 
@@ -28,9 +28,9 @@ Edit `xapi.conf`, add `glusterfs`
 sm-plugins=ext nfs iscsi lvmoiscsi dummy file hba rawhba udev iso lvm lvmohba lvmofcoe shm smb glusterfs
 ```
 
-# 3.) Reboot your XCP-ng Host(s)
+3.) Reboot your XCP-ng Host(s)
 
-# 4.) Create SR
+4.) Create SR
 
 ```
 xe sr-create content-type=user type=GlusterFS name-label="NAME OF REPOSITORY" shared=true device-config:server=FIRST_GLUSTERFS_NODE:/GLUSTERFS_VOLUME_FOR_XCP device-config:backupservers=SECOND_GLUSTERFS_NODE:THIRD_GLUSTERFS_NODE device-config:fetchattempts=2
