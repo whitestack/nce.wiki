@@ -30,6 +30,10 @@ vi /opt/xensource/sm/cleanup.py
 make it look like this:
 ```
 ["ext", "nfs", "ocfsoiscsi", "ocfsohba", "smb", "glusterfs"] 
+
+```
+compile cleanup.py
+```
 python -O -m compileall /opt/xensource/sm/cleanup.py
 python -m compilall /opt/xensource/sm/cleanup.py
 
