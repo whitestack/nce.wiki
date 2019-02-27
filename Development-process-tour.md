@@ -90,3 +90,14 @@ Usually discussion will happen:
 * Over IRC: `#xcp-ng` and `#xcp-ng-devel` on irc.freenode.net.
 
 Then depending on the package, we'll bring the discussion to upstream channels whenever needed.
+
+### Development
+TODO: point at the various git repositories
+
+### RPM packaging for XCP-ng
+TODO:
+* RPM intro
+* Git repos
+* Packaging guidelines
+* Build system (koji) and how to use it
+* xcp-ng-build-env provided as a convenience
