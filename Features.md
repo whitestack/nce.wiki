@@ -1,3 +1,5 @@
+TODO: list the features of XCP-ng as complete virtualization solution.
+
 ## Software RAID support
 Software RAID is now supported during XCP-ng install. Behind the scenes, it uses mdadm, which is the default software RAID system in Linux. It's well supported and very mature. We only exposed RAID1, because for a root partition, this is the most widespread use case. And the safest one too!
 
