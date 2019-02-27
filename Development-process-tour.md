@@ -8,3 +8,11 @@ As usual in the Free Software world, we stand *on the shoulders of giants*:
 * **XenServer**: most packages that make XCP-ng what it is have been rebuilt from source RPMs released by the [XenServer](https://xenserver.org/) project, with or without modifications. This includes xen, a patched linux kernel, the Xen API, and many others. This also includes redistributable drivers or tools from third party vendors.
 * **XCP-ng**: the remaining packages are additions (or replacements of closed-source components) to the original XenServer distribution.
 
+## Release process overview
+
+### Stable release vs development release
+This is very common: released stable versions only get non-disruptive updates: bug fixes and security fixes. We do allow ourselves to add features to an existing stable version as optional packages, or as updates to existing packages provided that we can do it without creating risks of regression. Example: we added support for `zstd` compression for VM exports to an already released XCP-ng 7.6.
+
+On the contrary, the development version (aka the next stable release) can get any kind of breaking change until the day of release.
+
+### XCP-ng's RPM repositories
