@@ -83,3 +83,10 @@ Here are the usual steps. We will expand on them afterwards:
 * **Publish the build** to the appropriate RPM repository (`testing` for stable releases, `base` for developement release of XCP-ng)
 * In the case of a developement release of XCP-ng, when all the above has been done for all the RPMs, generate an ISO image with the installer and the required RPMs.
 
+### Where discussion happens
+Usually discussion will happen:
+* On [github issues]( (https://github.com/xcp-ng/xcp/issues)).
+* In [the forum](https://xcp-ng.org/forum/).
+* Over IRC: `#xcp-ng` and `#xcp-ng-devel` on irc.freenode.net.
+
+Then depending on the package, we'll bring the discussion to upstream channels whenever needed.
