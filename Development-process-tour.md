@@ -1,3 +1,5 @@
+In this document, we will try to give you an overview of the development process as well as guides or pointers to help take part in it.
+
 ## What XCP-ng is made of
 
 XCP-ng is a collection of components, that put together create a complete turnkey virtualization solution that you can install to bare-metal servers. Those components are packaged in the [RPM](http://rpm.org) format.
