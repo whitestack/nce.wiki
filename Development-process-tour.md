@@ -91,10 +91,10 @@ Usually discussion will happen:
 
 Then depending on the package, we'll bring the discussion to upstream channels whenever needed.
 
-### Development
+## Development
 TODO: point at the various git repositories
 
-### RPM packaging for XCP-ng
+## RPM packaging for XCP-ng
 TODO:
 * RPM intro
 * Git repos
