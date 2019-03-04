@@ -17,6 +17,8 @@ Hardware outside the HCL may or may not work, depending on how well the drivers 
 
 - PCI-Vendor-ID: 10df (Emulex Corporation)
 - PCI-Device-ID: 0720
+- Downloads (long loading times, wait a bit!): https://www.broadcom.com/support/download-search/?pg=Legacy+Products&pf=Legacy+Products&pn=OCe14102-NT+Ethernet+Network+Adapter&pa=All&po=&dk=
+
 
 Known to work with latest Firmware 11.2.1153.23 on XCP-ng 7.5
 * Bootable Upgrade ISO: https://docs.broadcom.com/docs/12378839
