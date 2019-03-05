@@ -57,7 +57,7 @@ This is a community-contributed wiki that anyone with a github account can modif
 
 ## Networking
 * [[Overview of networking in XCP-ng]]
-* [[Link Aggregation / Bonding / Etherchannel / Port Aggregation / Teaming|Bonding]]
+* [[Link Aggregation / Bonding / Etherchannel / Port Aggregation / Teaming|Link-Aggregation-or-Bonding-or-Etherchannel-or-Port-Aggregation-or-Teaming]]
 * [[SR-IOV]] (Single-root input/output virtualization)
 * [[Alternate network drivers|Alternate-drivers#network-drivers]]
 * [[pfSense in a VM]]
