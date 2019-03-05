@@ -43,6 +43,8 @@ Else base your decision on an educated guess. Look at the list of the updated pa
 * Were `xen-hypervisor` and/or other `xen-*` packages updated? Reboot too.
 * Other low-level packages may require a reboot too, for example `glibc`.
 
+All updates are announced on https://xcp-ng.org/forum/topic/365/updates-announcements-and-testing along with information about what steps are required after installing the update (reboot, toolstack restart, service restart...).
+
 ## A special word about XCP-ng 7.5, 7.6 and live migrations
 Since the component that handles live migrations in XenServer is closed-source, we had to write our own. However, it took several tries before we reached a fully functional replacement, that's why only hosts that have had the latest updates of the `xcp-emu-manager` package have the fully working replacement. Previous versions will or will not manage to migrate your VMs, depending on various contextual factors, including the VM's load.
 
