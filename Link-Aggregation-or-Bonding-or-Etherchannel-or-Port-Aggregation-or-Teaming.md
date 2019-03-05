@@ -1,4 +1,4 @@
-If you use bonding, you _have_ to disable FCoE!
+If you use bonding (or how you call it), you _have_ to disable FCoE!
 
 ```
 systemctl stop fcoe
