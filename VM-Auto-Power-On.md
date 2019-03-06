@@ -1,4 +1,4 @@
-**Step 0: make sure, you DONT use HA on your pool!**
+**Step 0: make sure, you DON'T use HA on your pool!**
 
 :exclamation: Do NOT use this feature on pools with enabled HA :exclamation: 
 
