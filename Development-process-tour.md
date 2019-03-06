@@ -92,7 +92,15 @@ Usually discussion will happen:
 Then depending on the package, we'll bring the discussion to upstream channels whenever needed.
 
 ## Development
-TODO: point at the various git repositories
+### Contribution to upstream projects
+Development (as in "write code") in XCP-ng project is mostly made of contributions to upstream projects such as https://github.com/xapi-project/, https://wiki.xenproject.org/wiki/Submitting_Xen_Project_Patches or https://github.com/xenserver/. 
+
+For some pieces of upstream software, we have github "forks" at https://github.com/xcp-ng/xcp. For others we contribute directly without a "fork" and apply the patches directly on the RPMs at https://github.com/xcp-ng-rpms/.
+
+### Components we **are** the upstream for
+Our policy is to upstream everything if possible. However, there are some exceptions:
+* Components that have no "upstream" open source equivalent. `xcp-emu-manager` is such a component that we had to write from scratch because the corresponding component in XenServer, `emu-manager`, is closed-source.
+* Bits specific to act of building XCP-ng (various scripts, branding stuff...). The main example is https://github.com/xcp-ng/xcp.
 
 ## RPM packaging for XCP-ng
 TODO:
