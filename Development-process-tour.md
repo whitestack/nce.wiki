@@ -212,3 +212,15 @@ Another (fictitious) example:
 * destination tag: `v8.x-sandbox`
 
 Here build tag and destination tag are different. Possible cause: we don't want packages built by other people in the sandbox to influence our own builds to it. This is a fictitious situation just to explain the concepts of build tag and destination tag.
+
+### Build and release process
+
+### Other tags
+
+### RPM signing
+
+### Repository generation
+
+### Koji tips
+
+## A tool for easy local builds: `xcp-ng-build-env`
