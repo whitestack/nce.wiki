@@ -6,6 +6,8 @@
 
 Go into "Advanced" tab of the VM view and enable "Auto power on".
 
+> Note: Xen Orchestra will automatically set all the values needed when you enable it.
+
 ### Using XCP-ng Center or xe CLI
 
 **Step 1: Enable `auto_poweron` on the pool**
