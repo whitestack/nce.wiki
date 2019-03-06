@@ -1,4 +1,4 @@
-If you use bonding (or how you call it), you may have to disable FCoE services to avoid issues, even if you don't use them.
+If you use bonding (or how you call it) and your hardware supports FCoE, you need to disable the FCoE-related services in XCP-ng to avoid issues, even if you don't use them.
 
 ```
 systemctl stop fcoe
