@@ -2,11 +2,11 @@
 
 :exclamation: Do NOT use this feature on pools with enabled HA :exclamation: 
 
-## Using Xen Orchestra
+### Using Xen Orchestra
 
 Go into "Advanced" tab of the VM view and enable "Auto power on".
 
-## Using XCP-ng Center or xe CLI
+### Using XCP-ng Center or xe CLI
 
 **Step 1: Enable `auto_poweron` on the pool**
 
