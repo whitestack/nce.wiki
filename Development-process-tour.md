@@ -99,7 +99,7 @@ For some pieces of upstream software, we have github "forks" at https://github.c
 
 ### Components we **are** the upstream for
 Our policy is to upstream everything if possible. However, there are some exceptions:
-* Components that have no "upstream" open source equivalent. `xcp-emu-manager` is such a component that we had to write from scratch because the corresponding component in XenServer, `emu-manager`, is closed-source.
+* Components that have no "upstream" open source equivalent. `xcp-emu-manager` (https://github.com/xcp-ng/xcp-emu-manager) is such a component that we had to write from scratch because the corresponding component in XenServer, `emu-manager`, is closed-source.
 * Bits specific to act of building XCP-ng (various scripts, branding stuff...). The main example is https://github.com/xcp-ng/xcp.
 
 ## RPM packaging for XCP-ng
