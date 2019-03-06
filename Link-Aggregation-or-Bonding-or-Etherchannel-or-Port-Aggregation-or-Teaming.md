@@ -7,4 +7,4 @@ systemctl disable fcoe
 systemctl disable xs-fcoe
 ```
 
-See also https://support.citrix.com/article/CTX229847
+See also https://github.com/xcp-ng/xcp/issues/138
