@@ -135,17 +135,78 @@ Two places.
 ### Packaging guidelines
 **TODO.** See https://xcp-ng.org/forum/topic/183/git-repository-structure-and-conventions-for-rpms until we've got something better.
 
-### Build system
+### Our build system
+
+#### Enter Koji
 When building RPMs, many things can and must be automated. This is what a build system is for. Ours is [Koji](https://koji.xcp-ng.org/), which [comes from the Fedora project](https://pagure.io/koji).
 
 Features:
 * Takes a link to a git commit as input for the build and then handles everything: creation of a new buildroot, installation of the build dependencies, RPM build.
 * Build history, logs, produced artifacts.
 * XML-RPC APIs we can use in scripts.
-* Web interface (mostly informative).
+* Public web interface (mostly informative).
 * Portable command line client written in python.
 * User authentication and credentials.
 
-And with a bit of scripting around:
+And with a bit of scripting:
 * GPG signing of RPMs.
 * Creation of RPM repositories.
+
+#### Koji's concepts
+(see also https://pagure.io/docs/koji/ though its howto is very Fedora-centric)
+
+In order to understand how Koji works, one needs to explain a few concepts: packages, builds, RPMs and tags.
+
+**Packages, builds and RPMs**
+
+A **RPM** designates a specific RPM file: `xenopsd-0.66.0-1.1.xcpng.x86_64.rpm`. That RPM belongs to a **build**, which groups a SRPM with all the RPMs it produced, and is identified by the name of the SRPM, without the `.src.rpm` part: `xenopsd-0.66.0-1.1.xcpng`. The build belongs to a **package**: `xenopsd`.
+
+This can be seen in this build information page: https://koji.xcp-ng.org/buildinfo?buildID=663. The package is visible as "Package Name" (you can click on it to see the package view) and the RPMs (SRPM and regular RPMs) are visible under the "RPMs" section.
+
+Take the time to assimilate this, because it will be used in the rest of this document.
+
+**Tags**
+
+The way to define the workflow in koji is by defining **tags**. This is the tricky part which the official documentation did not allow me to understand well, so I had to ask from experienced users of Koji.
+
+I'll try to explain.
+
+*Packages* (as defined above) can be associated with tags. For example we tag package `xenopsd` with tag `V7.6` in order to mean "this package is present in XCP-ng 7.6". It does not achieve much per se but it is necessary for what follows.
+
+*Builds* (as defined above) can be associated to tags too, and that is much more useful. However you cannot tag a build if the package the build belongs to is not tagged itself with that tag, so we need to tag packages first. Or with a tag that is a parent of the latter. Oh yeah, did I mention that tags can inherit other tags? An example will help: tag `v7.6-testing` inherits its ancestor tag `V7.6`. Since `xenopsd` belongs to `V7.6`, we can tag the `xenopsd-0.66.0-1.1.xcpng` build with tag `v7.6-testing`.
+
+In our Koji, here's the inheritance chain of tags for a fictitious 8.x release: 
+```
+V8.x (packages)
+  v8.x-base (builds)
+    v8.x-updates (builds)
+      v8.x-testing (builds)
+```
+* `V8.x` is associated to all the packages used in XCP-ng 8.x, either as installed packages on servers or as build dependencies in Koji. Notice the capslock V which is a convention I'll try to follow to identify tags that are specifically associated to *packages*, not *builds*.
+* `v8.x-base` inherits `V8.x` so we were able to associate it to all the builds in base XCP-ng 8.x. The `base` RPM repository for 8.x is exported from this tag.
+* `v8.x-updates` inherits `v8.x-base` which means it contains all builds from `v8.x-base` plus builds specifically tagged `v8.x-updates`. Those are exported to the `updates` RPM repository for 8.x.
+* `v8.x-testing` inherits `v8.x-updates` so it contains all builds from `v8.x-base`, all builds from `v8.x-updates` and builds specifically tagged `v8.x-testing`. Why? As we will see below with build targets, this allows to make any released update taken into account when pulling dependencies for building packages in `v8.x-testing`. Builds specifically tagged `v8.x-testing` are exported to the `testing` RPM repository for 8.x.
+
+**Build targets**
+When you ask Koji to start a build, you **must** specify a build target.
+
+Actually, in the examples above `xenopsd-0.66.0-1.1.xcpng` was automatically tagged `v7.6-testing` by koji when it was built because of another concept of Koji: **build targets**. That was not a manual operation. From XCP-ng 8.0 onwards, the only builds that we tag manually are packages imported from CentOS or EPEL. Everything that is built by Koji gets a tag depending on the *build target*'s destination tag.
+
+A build target is defined by:
+* a name
+* a build tag
+* a destination tag
+
+Example: 
+* build target name: `v8.x-testing` 
+* build tag: `v8.x-testing`
+* destination tag: `v8.x-testing`
+
+(Yeah, sorry, I named the target the same as the tags it relies on, I hope it will not confuse you). So, this build target will pull dependencies from an internal RPM repository that contains all the RPMs from builds that belong to the `v8.x-testing` tag (including those inherited from `v8.x-base` and `v8.x-updates`). Then once a build task finishes, it will tag the resulting build with the destination tag, here `v8.x-testing`. Here build tag and destination tag are the same, so this means that any build with the `v8.x-testing` target will be itself added to the `v8.x-testing` tag immediately after the build, so the next builds with the same target will be able to use it as a dependency (chained builds).
+
+Another (fictitious) example: 
+* build target name: `v8.x-sandbox` 
+* build tag: `v8.x-testing`
+* destination tag: `v8.x-sandbox`
+
+Here build tag and destination tag are different. Possible cause: we don't want packages built by other people in the sandbox to influence our own builds to it. This is a fictitious situation just to explain the concepts of build tag and destination tag.
