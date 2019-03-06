@@ -102,6 +102,9 @@ Our policy is to upstream everything if possible. However, there are some except
 * Components that have no "upstream" open source equivalent. `xcp-emu-manager` (https://github.com/xcp-ng/xcp-emu-manager) is such a component that we had to write from scratch because the corresponding component in XenServer, `emu-manager`, is closed-source.
 * Bits specific to act of building XCP-ng (various scripts, branding stuff...). The main example is https://github.com/xcp-ng/xcp.
 
+### How to help at development
+It all depends on your skills and areas of interest so it's hard to tell specifically in advance. Having a look at the open github issues and pick one (https://github.com/xcp-ng/xcp/issues) could definitely help. Else, maybe there's a specific topic that you would want to help improve. Even if you don't know where to start, just come and talk with us (see "Where discussion happens" above).
+
 ## RPM packaging for XCP-ng
 TODO:
 * RPM intro
