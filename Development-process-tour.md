@@ -133,6 +133,19 @@ Two places.
 2. All RPMs built by us have been built from a git repository at https://github.com/xcp-ng-rpms/ containing the spec file and sources. The name of the repository matches that of the source package. `git-lfs` is required for cloning and committing, because we use it to store the source tarballs.
 
 ### Packaging guidelines
-
 **TODO.** See https://xcp-ng.org/forum/topic/183/git-repository-structure-and-conventions-for-rpms until we've got something better.
 
+### Build system
+When building RPMs, many things can and must be automated. This is what a build system is for. Ours is [Koji](https://koji.xcp-ng.org/), which [comes from the Fedora project](https://pagure.io/koji).
+
+Features:
+* Takes a link to a git commit as input for the build and then handles everything: creation of a new buildroot, installation of the build dependencies, RPM build.
+* Build history, logs, produced artifacts.
+* XML-RPC APIs we can use in scripts.
+* Web interface (mostly informative).
+* Portable command line client written in python.
+* User authentication and credentials.
+
+And with a bit of scripting around:
+* GPG signing of RPMs.
+* Creation of RPM repositories.
