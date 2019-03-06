@@ -173,9 +173,9 @@ The way to define the workflow in koji is by defining **tags**. This is the tric
 
 I'll try to explain.
 
-*Packages* (as defined above) can be associated with tags. For example we tag package `xenopsd` with tag `V7.6` in order to mean "this package is present in XCP-ng 7.6". It does not achieve much per se but it is necessary for what follows.
+*Packages* (as defined above) can be associated with tags. For example we tagged the [xenopsd](https://koji.xcp-ng.org/packageinfo?packageID=409) package with tag `V7.6` in order to signify "this package is present in XCP-ng 7.6". It does not achieve much per se but it is necessary for what follows: tagging builds.
 
-*Builds* (as defined above) can be associated to tags too, and that is much more useful. However you cannot tag a build if the package the build belongs to is not tagged itself with that tag, so we need to tag packages first. Or with a tag that is a parent of the latter. Oh yeah, did I mention that tags can inherit other tags? An example will help: tag `v7.6-testing` inherits its ancestor tag `V7.6`. Since `xenopsd` belongs to `V7.6`, we can tag the `xenopsd-0.66.0-1.1.xcpng` build with tag `v7.6-testing`.
+*Builds* (as defined above) can be associated with tags too, and that is much more useful. However you cannot tag a build if the package the build belongs to is not tagged itself with that tag, so we need to tag packages first. Or with a tag that is a parent of the latter. Oh yeah, did I mention that tags can inherit other tags? An example will help: tag `v7.6-testing` inherits its ancestor tag `V7.6`. Since `xenopsd` belongs to `V7.6`, we can tag the `xenopsd-0.66.0-1.1.xcpng` build with tag `v7.6-testing`.
 
 In our Koji, here's the inheritance chain of tags for a fictitious 8.x release: 
 ```
