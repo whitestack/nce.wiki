@@ -269,11 +269,30 @@ Most packages imported from CentOS or EPEL are not built by our Koji instance. W
 Bits of information can be inferred from [[Import-RPM-build-dependencies-from-CentOS-and-EPEL]]
 
 ### Other tags
+In a previous section, I've tried to explain what tags are used for in Koji. We use them also for something else. We probably even mis-use them.
+
+Once a day, we run a job that makes sure every *build* in our Koji instance is tagged with one of the following tags:
+* `built-by-xcp`: RPMs built by our build system.
+* `built-by-xs`: RPMs built by Citrix's internal build system. This one is meant to disappear progressively as we rebuild more and more of those packages.
+* `built-by-centos`: imported unmodified from CentOS.
+* `built-by-epel`: imported unmodified from EPEL.
+
+In addition to this, when we import RPMs from CentOS or EPEL we tag their *builds* with tags that contain the version of CentOS they come from, or the date they've been imported from EPEL:
+* `centos-{VERSION}`, for example `centos-7.5`.
+* `epel-{MAJOR_VERSION}-{DATE}`, for example `epel-7-2019-01-30`
+
+Example: https://koji.xcp-ng.org/buildinfo?buildID=655
+
+All those tags have no purpose in Koji's workflow. They are just useful pieces of information for us.
 
 ### RPM signing
+We automatically sign the RPMs built by or imported to Koji before exporting them towards the RPM repositories.
+
+[More information about RPM signing](https://github.com/xcp-ng/xcp/wiki/How-to-check-the-authenticity-of-files-downloaded-from-XCP-mirrors).
 
 ### Repository generation
-
-### Koji tips
+Handled by a cron job on koji's server. Then the repository is synchronised to https://updates.xcp-ng.org/.
 
 ## A tool for easy local builds: `xcp-ng-build-env`
+
+TODO
