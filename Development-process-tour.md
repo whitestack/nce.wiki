@@ -215,8 +215,42 @@ Another (fictitious) example:
 Here build tag and destination tag are different. Possible cause: we don't want packages built by other people in the sandbox to influence our own builds to it. This is a fictitious situation just to explain the concepts of build tag and destination tag.
 
 ### Build and release process
-Here's how to add or update a package in XCP-ng, step by step.
-* Commit 
+Here's how to update a package in XCP-ng, step by step. This process requires writing rights on the git repository corresponding to the package at https://github.com/xcp-ng-rpms/ and submit rights in Koji.
+* Package
+  * Make sure `git-lfs` is installed.
+  * Clone or update your local copy of the relevant repository at https://github.com/xcp-ng-rpms/ (one per package).
+  * If no such repository exists:
+    * either XCP-ng uses unmodified RPMs from CentOS or EPEL for that package (the builds of such packages will usually have a `built-by-centos` or `built-by-epel` tag). If it is the case, then:
+      * either we want to continue using
+    * or 
+  * Switch to the branch that corresponds to the release of XCP-ng you target, e.g. `git checkout 7.6` for XCP-ng 7.6. If you target several releases of XCP-ng, you'll have to make your changes to several branches and start several builds (see below).
+  * Create a temporary work branch from that branch.
+  * Make your changes to the `.spec` file, sources and/or patches. Follow the [[RPM Packaging Guidelines]].
+  * Commit and push
+* Test build
+  * Choose a [build target](https://koji.xcp-ng.org/buildtargets). If the target release is an already released XCP-ng that is in maintenance phase, you will choose `v{VERSION}-testing`, for example `v7.6-testing`.
+  * Use Koji's `--scratch` option to build the RPMs without pushing them to any RPM repository.
+  * `koji build --scratch {BUILD_TARGET} git+https://github.com/xcp-ng-rpms/{PACKAGE_NAME}?#{COMMIT_HASH}`
+  * For a useful history, `{COMMIT_HASH}` must be a commit hash, not a branch name. Commit hashes are stable, branches are a moving target.
+  * If it fails, consult the build logs in [Koji's web interface](https://koji.xcp-ng.org/).
+  * Ask for help if the build error is something that you can't act upon.
+  * Once you got a successful build, test it in your test environment (for example a nested XCP-ng VM or better yet a test pool).
+* Review and merge
+  * If you created several commits, consider squashing them into one unless it really makes sense to keep a separate history. If having several commits resulted from trials and errors, it's usually better to squash them into one single clean commit with a descriptive commit message.
+  * If you are the official maintainer for that package, rebase your work branch on top of the target branch (e.g. `git rebase 7.6`), then merge your branch on the target branch. This will result in your commits being the last on top of the target branch even if someone pushed other commits to that branch while you were working.
+  * If you are not the official maintainer, create a pull request. Your commit message should already explain why the change is needed. In addition to that, link to the successful build result and tell what you have tested. Even when a package requires some specific configuration or hardware, you can usually check that installing it causes no packaging conflits, and no obvious runtime regression. If it is an update, you can also check that the update applies cleanly, that scripts or configuration reloading tasks that are meant to fire during the update are executed, etc.
+* Official build
+  * The official maintainer for the package has the responsibility to start an official build in koji (once without `--scratch`), because the result will be pushed to public RPM repositories as testing RPMs. 
+
+### Special case: new packages
+Importing new packages requires extra steps, described at [[How to import new packages in Koji]].
+
+### Special case: packages not built by us
+Most packages imported from CentOS or EPEL are not built by our Koji instance. We import the source RPM and the built RPMs directly.
+
+**TODO**
+
+Bits of information can be inferred from [[Import-RPM-build-dependencies-from-CentOS-and-EPEL]]
 
 ### Other tags
 
