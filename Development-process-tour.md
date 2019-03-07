@@ -133,7 +133,8 @@ Two places.
 2. All RPMs built by us have been built from a git repository at https://github.com/xcp-ng-rpms/ containing the spec file and sources. The name of the repository matches that of the source package. `git-lfs` is required for cloning and committing, because we use it to store the source tarballs.
 
 ### Packaging guidelines
-**TODO.** See https://xcp-ng.org/forum/topic/183/git-repository-structure-and-conventions-for-rpms until we've got something better.
+
+See [[RPM Packaging guidelines]].
 
 ## Our build system
 
@@ -214,6 +215,8 @@ Another (fictitious) example:
 Here build tag and destination tag are different. Possible cause: we don't want packages built by other people in the sandbox to influence our own builds to it. This is a fictitious situation just to explain the concepts of build tag and destination tag.
 
 ### Build and release process
+Here's how to add or update a package in XCP-ng, step by step.
+* Commit 
 
 ### Other tags
 
