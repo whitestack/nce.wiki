@@ -216,13 +216,13 @@ Here build tag and destination tag are different. Possible cause: we don't want 
 
 ### Build and release process
 Here's how to update a package in XCP-ng, step by step. This process requires writing rights on the git repository corresponding to the package at https://github.com/xcp-ng-rpms/ and submit rights in Koji.
+
+This applies only to packages that we build in Koji. Most packages from CentOS, for example, are not built in Koji: SRPMs and RPMs are imported directly from CentOS into our Koji instance.
+
+Let's go:
 * Package
   * Make sure `git-lfs` is installed.
   * Clone or update your local copy of the relevant repository at https://github.com/xcp-ng-rpms/ (one per package).
-  * If no such repository exists:
-    * either XCP-ng uses unmodified RPMs from CentOS or EPEL for that package (the builds of such packages will usually have a `built-by-centos` or `built-by-epel` tag). If it is the case, then:
-      * either we want to continue using
-    * or 
   * Switch to the branch that corresponds to the release of XCP-ng you target, e.g. `git checkout 7.6` for XCP-ng 7.6. If you target several releases of XCP-ng, you'll have to make your changes to several branches and start several builds (see below).
   * Create a temporary work branch from that branch.
   * Make your changes to the `.spec` file, sources and/or patches. Follow the [[RPM Packaging Guidelines]].
@@ -234,16 +234,21 @@ Here's how to update a package in XCP-ng, step by step. This process requires wr
   * For a useful history, `{COMMIT_HASH}` must be a commit hash, not a branch name. Commit hashes are stable, branches are a moving target.
   * If it fails, consult the build logs in [Koji's web interface](https://koji.xcp-ng.org/).
   * Ask for help if the build error is something that you can't act upon.
-  * Once you got a successful build, test it in your test environment (for example a nested XCP-ng VM or better yet a test pool).
+  * Once you got a successful build, test it in your test environment (for example a nested XCP-ng VM or better yet a test pool). Look at the list of built RPMs, identify those that are updates to RPMs on the system, and install them. If additional RPMs produced by the build deserve testing, test them too.
 * Review and merge
   * If you created several commits, consider squashing them into one unless it really makes sense to keep a separate history. If having several commits resulted from trials and errors, it's usually better to squash them into one single clean commit with a descriptive commit message.
   * If you are the official maintainer for that package, rebase your work branch on top of the target branch (e.g. `git rebase 7.6`), then merge your branch on the target branch. This will result in your commits being the last on top of the target branch even if someone pushed other commits to that branch while you were working.
-  * If you are not the official maintainer, create a pull request. Your commit message should already explain why the change is needed. In addition to that, link to the successful build result and tell what you have tested. Even when a package requires some specific configuration or hardware, you can usually check that installing it causes no packaging conflits, and no obvious runtime regression. If it is an update, you can also check that the update applies cleanly, that scripts or configuration reloading tasks that are meant to fire during the update are executed, etc.
+  * If you are not the official maintainer, **create a pull request**. Your commit message should already explain why the change is needed. In addition to that, **link to the successful build result**, tell which RPMs you have **tested** from the build (no need to test `-devel` packages at this stage) and what you have tested. Even when a package requires some specific configuration or hardware, you can usually check that installing it causes no packaging conflits, and no obvious runtime regression. If it is an update, you can also check that the update applies cleanly, that scripts or configuration reloading tasks that are meant to fire during the update are executed, etc.
 * Official build
-  * The official maintainer for the package has the responsibility to start an official build in koji (once without `--scratch`), because the result will be pushed to public RPM repositories as testing RPMs. 
+  * The official maintainer for the package has the responsibility to start an official build in koji (once without `--scratch`), because the result will be pushed to public RPM repositories as testing RPMs.
+  * Check that the build was successful
+  * Wait a few minutes for the RPMs to reach the RPM repositories at https://updates.xcp-ng.org/
+
+Then, if it is an **update candidate** for an existing package:
+  * Test that you can update a test host from the repositories: look at the list of built RPMs, identify those that are updates to RPMs on the system, and update them with `yum update {PACKAGE1} {PACKAGE2} {...} --enablerepo='xcp-ng-testing'` (or `--enablerepo='xcp-ng-updates_testing'` for XCP-ng <= 7.6).
 
 ### Special case: new packages
-Importing new packages requires extra steps, described at [[How to import new packages in Koji]].
+Importing new packages requires extra steps, described at [[How to add new packages to XCP-ng]].
 
 ### Special case: packages not built by us
 Most packages imported from CentOS or EPEL are not built by our Koji instance. We import the source RPM and the built RPMs directly.
