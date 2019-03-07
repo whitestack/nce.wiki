@@ -223,7 +223,7 @@ Let's go:
 * Package
   * Make sure `git-lfs` is installed.
   * Clone or update your local copy of the relevant repository at https://github.com/xcp-ng-rpms/ (one per package).
-  * Switch to the branch that corresponds to the release of XCP-ng you target, e.g. `git checkout 7.6` for XCP-ng 7.6. If you target several releases of XCP-ng, you'll have to make your changes to several branches and start several builds (see below).
+  * Switch to the branch that corresponds to the release of XCP-ng you target, e.g. `git checkout 7.6` for XCP-ng 7.6. If you target several releases of XCP-ng, you'll have to make your changes to several branches and start several builds.
   * Create a temporary work branch from that branch.
   * Make your changes to the `.spec` file, sources and/or patches. Follow the [[RPM Packaging Guidelines]].
   * Commit and push
@@ -245,7 +245,18 @@ Let's go:
   * Wait a few minutes for the RPMs to reach the RPM repositories at https://updates.xcp-ng.org/
 
 Then, if it is an **update candidate** for an existing package:
-  * Test that you can update a test host from the repositories: look at the list of built RPMs, identify those that are updates to RPMs on the system, and update them with `yum update {PACKAGE1} {PACKAGE2} {...} --enablerepo='xcp-ng-testing'` (or `--enablerepo='xcp-ng-updates_testing'` for XCP-ng <= 7.6).
+  * Test that you can update a host from the repositories: look at the list of built RPMs, identify those that are updates to RPMs on the system, and update them with `yum update {PACKAGE1} {PACKAGE2} {...} --enablerepo='xcp-ng-testing'` (or `--enablerepo='xcp-ng-updates_testing'` for XCP-ng <= 7.6).
+  * Check for obvious regressions (breakages in basic functionalities).
+  * If the update targets several releases (for example `8.x` and `8.x+1`), test for each release.
+  * Announce the update candidate and ask for testers:
+    * Message to https://xcp-ng.org/forum/topic/365/updates-announcements-and-testing
+      * Why the update
+      * List of updated RPMs
+      * Command to install them.
+      * Command to downgrade in case of issues.
+      * What to test.
+      * Is a reboot required...
+    * For better visibility of the update candidate, also create a github issue, such as https://github.com/xcp-ng/xcp/issues/154. Add it to the [team board](https://github.com/orgs/xcp-ng/projects/2) in column "Update candidate".
 
 ### Special case: new packages
 Importing new packages requires extra steps, described at [[How to add new packages to XCP-ng]].
