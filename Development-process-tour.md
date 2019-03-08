@@ -228,7 +228,7 @@ Let's go:
   * Make your changes to the `.spec` file, sources and/or patches. Follow the [[RPM Packaging Guidelines]].
   * Commit and push
 * Test build
-  * Choose a [build target](https://koji.xcp-ng.org/buildtargets). If the target release is an already released XCP-ng that is in maintenance phase, you will choose `v{VERSION}-testing`, for example `v7.6-testing`.
+  * Choose a [build target](https://koji.xcp-ng.org/buildtargets). If the target release is an already released XCP-ng that is in maintenance phase, you will choose `v{VERSION}-testing`, for example `v7.6-testing`. For a development release of XCP-ng, you'll probably choose `v{VERSION}-base` instead.
   * Use Koji's `--scratch` option to build the RPMs without pushing them to any RPM repository.
     * `koji build --scratch {BUILD_TARGET} git+https://github.com/xcp-ng-rpms/{PACKAGE_NAME}?#{COMMIT_HASH}`
     * For a useful history, `{COMMIT_HASH}` must be a commit hash, not a branch name. Commit hashes are stable, branches are a moving target.
