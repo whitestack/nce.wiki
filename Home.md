@@ -62,7 +62,7 @@ This is a community-contributed wiki that anyone with a github account can modif
 * [[Alternate network drivers|Alternate-drivers#network-drivers]]
 * [[pfSense in a VM]]
 * [[VLAN Trunking in a VM]]
-* [Add an extra route for a network](https://github.com/xcp-ng/xcp/wiki/Add-extra-route-to-a-network)
+* [[Add extra route to a network]]
 
 ## Miscellaneous
 * [[Docker in XCP-ng]]
