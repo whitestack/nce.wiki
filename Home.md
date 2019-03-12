@@ -43,6 +43,7 @@ This is a community-contributed wiki that anyone with a github account can modif
     * [[Create an ISO Repository]] (A place for ISO-Images)
     * Migrate from another hypervisor (VMware, HyperV...): [[Hypervisor Migration Howto]]
     * [[Useful additional packages for XCP-ng]]
+    * [[Best Practices Guide]]
 * [[Glossary, Explanation of Terms|Glossary,-Explanation-of-Terms]]
 
 ## Managing your XCP-ng
