@@ -9,7 +9,7 @@ A base installation of XCP-ng comes with:
 * several kernel modules packaged as separate RPMs (example: `broadcom-bnxt-en` for the `bnxt_en` kernel module). Most of those are drivers for hardware devices. Those RPMs either provide drivers that are not included in the base kernel, or updated versions. They are pulled as dependencies of the `vendor-drivers` RPM. Those packages that are installed by default will be designated as **supported modules** in what follows, as opposed to **optional modules**.
 
 Through our update and installation RPM repositories, we also provide additional optional modules for the supported kernel version, to be installed by the user directly using `yum install`:
-  * **alternative versions** of the officially supported drivers. Their name is usually the same as the package they override, with an added `-alt` suffix (example: `broadcom-bnxt-en-alt`). Alternative versions can be installed for better support of recent hardware or in the hope that bugs in the base drivers have been fixed in newer versions. They won't remove the supported drivers, but the kernel will load the alternative ones instead.
+  * **alternate versions** of the officially supported drivers. Their name is usually the same as the package they override, with an added `-alt` suffix (example: `broadcom-bnxt-en-alt`). Alternate versions can be installed for better support of recent hardware or in the hope that bugs in the base drivers have been fixed in newer versions. They won't remove the supported drivers, but the kernel will load the alternate ones instead.
   * additional modules for **extra features** (can be experimental). Example: `kmod-zfs-4.4.0+10` for ZFS support in the `4.4.0+10` kernel.
 
 ## Module Updates
@@ -30,7 +30,7 @@ We'll now discuss naming conventions for packages that provide kernel modules. T
 
 Inherited from XenServer, the naming convention is `{vendor}-{module-name}`. Example: `bnxt_en.ko` => `broadcom-bnxt-en`. Note that underscore character in the `bnxt_en.ko` driver gets replaced by a dash in the RPM name: `bnxt-en`. And `.ko` is omitted. Another accepted scheme if unambiguous, also inherited from XenServer, is `{vendor}-{device-name}`, for example `qlogic-netxtreme2`.
 
-**Alternative versions (optional modules)**
+**Alternate versions (optional modules)**
 
 The convention is the same, with a `-alt` suffix: `{vendor}-{module-name}-alt`. Example: `broadcom-bnxt-en-alt`.
 
@@ -57,27 +57,27 @@ Intended mostly for packagers, this section can also be useful to users.
 Kernel modules can be present in several places. In XCP-ng, we use the following:
 * built-in modules are in 
 * modules packaged as separate RPMs are installed in `/lib/modules/{kernel_version}/updates` (inherited from XenServer). This is quite a standard way to override the built-in modules.
-* alternative optional versions of the default modules are installed in `/lib/modules/{kernel_version}/override`. This is not standard, so we alter the configuration of `depmod` to give the priority to modules in this directory. See "`depmod` configuration for alternative modules" below.
+* alternate optional versions of the default modules are installed in `/lib/modules/{kernel_version}/override`. This is not standard, so we alter the configuration of `depmod` to give the priority to modules in this directory. See "`depmod` configuration for alternate modules" below.
 
-We can have up to three versions of the same module on the system, one from the kernel, one from XCP-ng's set of supported modules, and one alternative modules that overrides both:
+We can have up to three versions of the same module on the system, one from the kernel, one from XCP-ng's set of supported modules, and one alternate modules that overrides both:
 ```
 /usr/lib/modules/4.4.0+10/kernel/drivers/net/ethernet/broadcom/bnxt/bnxt_en.ko
 /usr/lib/modules/4.4.0+10/updates/bnxt_en.ko
 /usr/lib/modules/4.4.0+10/override/bnxt_en.ko
 ```
 
-### `depmod` configuration for alternative modules
+### `depmod` configuration for alternate modules
 
 TODO:
 * per-package override in XCP-ng 7.6
 * system-wide override in XCP-ng 8.0 and above
 
-## How to use alternative modules
+## How to use alternate modules
 
 TODO:
 * how to find them
 * how to install
 * how to load without rebooting (but advised to reboot to make sure they are correctly loaded at boot) 
 * how to check that they are being used (modinfo, depmod -an, kernel messages)
-* how to go back to a lower alternative version and how to prevent them from being updated (with caution, can cause an upgrade issue)
+* how to go back to a lower alternate version and how to prevent them from being updated (with caution, can cause an upgrade issue)
 * how to go back to the main supported driver
