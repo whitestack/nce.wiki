@@ -18,3 +18,4 @@
 * https://github.com/xcp-ng/win-xenguestagent - Windows Management Agent
 * https://github.com/xcp-ng/win-xenvss - VSS Driver
 * https://github.com/xcp-ng/win-installer - Installer
+* https://github.com/xcp-ng/win-installer-ng - New installer with better problem solving
