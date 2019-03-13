@@ -176,3 +176,14 @@ In the case of an additional module, uninstalling the RPM will simply leave your
 
 # Kernel modules for alternate kernels
 
+The policy for [[alternate kernels|Alternate Kernel]] is simpler, because there are no alternate modules (with the meaning of *alternate modules* as described earlier). There's just the kernel's built-in modules and possibly additional or updated modules in `/lib/modules/{kernel_version}/updates`. This means that when an alternate kernel is updated, people who have installed it will get the update through the standard updates process.
+
+RPMs that provide modules for an alternate kernel must follow these conventions:
+* The name must always end with `kernel{MAJOR.MINOR}` (we don't include the patch version because we won't provide two competing kernel packages for the same MAJOR + MINOR versions). 
+
+  The remaining part of the naming convention is the same as that of packages that provide modules for the main supported kernel:
+  * `{vendor}-{module-name}-kernel{MAJOR.MINOR}`
+  * `{name}-module-kernel{MAJOR.MINOR}`
+  * "kmod" packages
+* Drivers are installed in `/lib/modules/{kernel_version}/updates`
+* `Requires` the appropriate alternate kernel package.
