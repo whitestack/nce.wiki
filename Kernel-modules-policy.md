@@ -68,9 +68,45 @@ We can have up to three versions of the same module on the system, one from the 
 
 ### `depmod` configuration for alternate modules
 
-TODO:
-* per-package override in XCP-ng 7.6
-* system-wide override in XCP-ng 8.0 and above
+With `depmod`'s default configuration, the `/usr/lib/modules/{kernel_version}/override/` directory is not taken into account. We need to modify its configuration so that modules we install in the `override` directory are preferred.
+
+**XCP-ng 7.6**
+
+In order to avoid a system-wide configuration change in XCP-ng 7.6 after the initial release, each alternate module needs to modify `depmod`'s configuration relative to this module so that a version in the `override` directory is preferred:
+* name of the file: `/etc/depmod.d/{module_name}-{kernel_version_stripped}.conf`
+  * `module_name` is the module name without its `.ko` extension
+  * `kernel_version_stripped` is the kernel version as reported by `uname -r`, but anything after and including a `+` sign is removed. So `4.4.0+10` becomes `4.4.0`.  
+  Example from the `broadcom-bnxt-en-alt` package for kernel 4.4.0+10: `/etc/depmod.d/bnxt_en-4.4.0.conf`
+* contents: 
+  ```
+  override {module_name} {kernel_version_stripped} override
+  ```
+  It means that for the module {module} in the kernel {kernel_version_stripped}, any version of the module found in `/lib/modules/{kernel_version}/override` will get the priority. See `man depmod.d`.
+
+  Example from the `broadcom-bnxt-en-alt` package for kernel 4.4.0+10:
+  ```
+  override bnxt_en 4.4.0 override
+  ```
+
+See an example spec file: https://github.com/xcp-ng-rpms/broadcom-bnxt-en-alt/blob/7.6/SPECS/broadcom-bnxt-en-alt.spec
+
+**Intended process for XCP-ng 8.0**
+
+In XCP-ng 8.0, we will simplify all this and change the main `depmod` configuration in `/etc/depmod.d/dist.conf`.
+
+The default configuration is:
+```
+# override default search ordering for kmod packaging
+search updates extra built-in weak-updates
+```
+
+And becomes: 
+```
+# override default search ordering for kmod packaging
+search override updates extra built-in weak-updates
+```
+
+This will make `depmod` search in the `override` module directory before trying other module directories, for all modules.
 
 ## How to use alternate modules
 
