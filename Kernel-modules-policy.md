@@ -26,17 +26,21 @@ We'll now discuss naming conventions for packages that provide kernel modules. T
 
 ### Vendor drivers
 
-**Supported modules**
+**Supported drivers**
 
 Inherited from XenServer, the naming convention is `{vendor}-{module-name}`. Example: `bnxt_en.ko` => `broadcom-bnxt-en`. Note that the underscore character in the `bnxt_en.ko` driver gets replaced by a dash in the RPM name: `bnxt-en`. And `.ko` is omitted. Another accepted scheme if unambiguous, also inherited from XenServer, is `{vendor}-{device-name}`, for example `qlogic-netxtreme2`.
 
-**Alternate versions (optional modules)**
+**Alternate versions**
 
 The convention is the same, with a `-alt` suffix: `{vendor}-{module-name}-alt`. Example: `broadcom-bnxt-en-alt`.
 
+This convention applies even if the driver had no dedicated RPM package previously. If it's not an official update of the driver that everyone must install, then it's an alternate driver and the RPM must end in `-alt`.
+
 ### Other modules
 
-Kernel modules that are not directly related to devices from a given vendor escape the above convention and should instead by named: `{module-name}-module`. Example: `ceph.ko` => `ceph-module`.
+Kernel modules that are not directly related to devices from a given vendor escape the above convention and should instead be named: `{module-name}-module`. Example: `ceph.ko` => `ceph-module`.
+
+However, when such a module is an alternate version of a supported module which is not a device driver, then the name **must** be `{name-of-the-supported-package}-alt`.
 
 ### Exceptions
 
@@ -48,7 +52,7 @@ Since we only support one version of the kernel, we don't need to include the ke
 
 Example: `broadcom-bnxt-en-alt-1.9.2-3.xcpng.x86_64.rpm` is the `bnxt_en` module in version 1.9.2.
 
-Exceptions: the abovementioned `kmod`-packages such as `kmod-zfs-4.4.0+10-0.7.11-1.el7.centos.x86_64.rpm` (includes the kernel version in the name, and the module version is 0.7.11).
+Exceptions: the abovementioned `kmod`-packages such as `kmod-zfs-4.4.0+10-0.7.11-1.el7.centos.x86_64.rpm` include the kernel version in the name. In this example the kernel version is `4.4.0+10` and the module version is `0.7.11`.
 
 ## Where the modules are installed on the system
 
@@ -66,11 +70,13 @@ We can have up to three versions of the same module on the system, one from the 
 /usr/lib/modules/4.4.0+10/override/bnxt_en.ko
 ```
 
+When a new optional package adds a module that no other supported module package puts into the `updates` module directory then it can use this directory instead of `override`.
+
 ### `depmod` configuration for alternate modules
 
 With `depmod`'s default configuration, the `/usr/lib/modules/{kernel_version}/override/` directory is not taken into account. We need to modify its configuration so that modules we install in the `override` directory are preferred.
 
-**XCP-ng 7.6**
+**Process for XCP-ng 7.6**
 
 In order to avoid a system-wide configuration change in XCP-ng 7.6 after the initial release, each alternate module needs to modify `depmod`'s configuration relative to this module so that a version in the `override` directory is preferred:
 * name of the file: `/etc/depmod.d/{module_name}-{kernel_version_stripped}.conf`
@@ -108,12 +114,66 @@ search override updates extra built-in weak-updates
 
 This will make `depmod` search in the `override` module directory before trying other module directories, for all modules.
 
-## How to use alternate modules
+## How to use alternate or additional modules
 
-TODO:
-* how to find them
-* how to install
-* how to load without rebooting (but advised to reboot to make sure they are correctly loaded at boot) 
-* how to check that they are being used (modinfo, depmod -an, kernel messages)
-* how to go back to a lower alternate version and how to prevent them from being updated (with caution, can cause an upgrade issue)
-* how to go back to the main supported driver
+First, a warning: alternate modules and additional modules are provided as a convenience, but they do not get the same amount of testing as the modules that are installed by default or through updates. So keep that in mind, test, and be ready to uninstall them if any issue arises.
+
+### how to find alternate or additional modules
+You can list the available alternate and additional modules with the command below, that will search for packages whose name ends in `-alt`, `-module`, or begins with `kmod-` and contains the current kernel version. Only packages that are not currently installed or have an available update will be listed.
+
+```
+yum list available | grep -e '-alt.x86_64' -e '-module.x86_64' -e '^kmod-.*-'$(uname -r)
+```
+
+Then to get more information about a listed package, use `yum info`:
+```
+yum info {package-name}
+```
+
+### how to install
+```
+yum install {package-name}
+```
+
+Installing the RPM will make the module available and give it priority. It will not unload any version that is already running on your system (check with `lsmod`), if there's one, nor load the new one. This is normal. Do **not** remove the RPM that contains the supported module. The chain of dependencies would lead you to remove the `xcp-ng-deps` meta package, which is necessary for updates and upgrades.
+
+Check that the new module has been taken into account by `depmod`: `modinfo {module_name}`, e.g. `modinfo bnxt_en`. It gives the path to the module and its version.
+
+Example output:
+```
+filename:       /lib/modules/4.4.0+10/override/bnxt_en.ko
+version:        1.9.2-214.0.150.0
+description:    Broadcom BCM573xx network driver
+license:        GPL
+[...]
+```
+
+If the module is expected to be loaded automatically at boot, **reboot** to check that it does. Look at the output of `dmesg` for messages indicating that the appropriate version of the module was loaded.
+
+### how to load the new module without a reboot
+
+As we said, if the module is expected to load at boot, we advise to reboot ultimately. However, you may want to test the driver before rebooting. Or maybe it's a driver that is not supposed to be loaded manually. 
+
+**Unload the running module if there's one**
+
+When there's already a version of the module running, there is no way to load a new driver without unloading the old one, so be prepared for issues to arise if the module is in use for important tasks (disks, network, ...).
+
+Now that you've been warned:
+```
+modprobe -rv {module_name}
+```
+
+**Load the new module**
+```
+modprobe -v {module_name}
+```
+
+### How to remove an additional or an alternate module
+
+In the case of an alternate module, we have made it so that you can simply uninstall the RPM and the base supported module will get used instead at next reboot or manual unload/reload of the module. After uninstalling the RPM, follow the same steps as when you installed it (described above): `modinfo`, reboot, check `dmesg`...
+
+In the case of an additional module, uninstalling the RPM will simply leave your system without that module, but shouldn't remove it from the currently loaded modules until next reboot or until you unload it.
+
+# Policy: kernel modules for alternate kernels
+
+TODO
