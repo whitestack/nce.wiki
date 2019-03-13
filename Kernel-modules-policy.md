@@ -118,7 +118,7 @@ This will make `depmod` search in the `override` module directory before trying 
 
 First, a warning: alternate modules and additional modules are provided as a convenience, but they do not get the same amount of testing as the modules that are installed by default or through updates. So keep that in mind, test, and be ready to uninstall them if any issue arises.
 
-### how to find alternate or additional modules
+### How to find alternate or additional modules
 You can list the available alternate and additional modules with the command below, that will search for packages whose name ends in `-alt`, `-module`, or begins with `kmod-` and contains the current kernel version. Only packages that are not currently installed or have an available update will be listed.
 
 ```
@@ -130,7 +130,7 @@ Then to get more information about a listed package, use `yum info`:
 yum info {package-name}
 ```
 
-### how to install
+### How to install
 ```
 yum install {package-name}
 ```
@@ -150,7 +150,7 @@ license:        GPL
 
 If the module is expected to be loaded automatically at boot, **reboot** to check that it does. Look at the output of `dmesg` for messages indicating that the appropriate version of the module was loaded.
 
-### how to load the new module without a reboot
+### How to load the new module without a reboot
 
 As we said, if the module is expected to load at boot, we advise to reboot ultimately. However, you may want to test the driver before rebooting. Or maybe it's a driver that is not supposed to be loaded manually. 
 
