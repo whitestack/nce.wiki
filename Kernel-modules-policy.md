@@ -1,5 +1,8 @@
 In XCP-ng, there is only one version of the kernel that is supported at a given time, and possible experimental [[alternate kernels|Alternate kernel]] provided. The policy differs whether the kernel modules are for XCP-ng's supported kernel or for an alternate kernel.
 
+# What are kernel modules?
+TODO
+
 # Kernel modules of the main supported kernel
 
 ## Supported modules vs optional modules
