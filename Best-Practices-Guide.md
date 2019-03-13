@@ -3,4 +3,4 @@
 * up to 64GB Host RAM -> assign at least 4GB RAM for Dom0
 * 128GB or more Host RAM -> assign at least 8GB RAM for Dom0
 
-If you use ZFS, at least 16GB Dom0 RAM are recommended. ZFS (in standard configuration) uses half the RAM as cache!
+Note: If you use ZFS, at least 16GB Dom0 RAM are recommended to avoid swapping. ZFS (in standard configuration) uses half the RAM as cache!
