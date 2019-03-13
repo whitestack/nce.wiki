@@ -1,6 +1,6 @@
-In XCP-ng, there is only one version of the kernel that is supported at a given time, and possible experimental [[alternate kernels|Alternate kernel]] provided. The policy differs whether the kernel modules are for XCP-ng's supported kernel or for an .
+In XCP-ng, there is only one version of the kernel that is supported at a given time, and possible experimental [[alternate kernels|Alternate kernel]] provided. The policy differs whether the kernel modules are for XCP-ng's supported kernel or for an alternate kernel.
 
-# Policy: kernel modules of the main supported kernel
+# Kernel modules of the main supported kernel
 
 ## Supported modules vs optional modules
 
@@ -59,7 +59,7 @@ Exceptions: the abovementioned `kmod`-packages such as `kmod-zfs-4.4.0+10-0.7.11
 Intended mostly for packagers, this section can also be useful to users.
 
 Kernel modules can be present in several places. In XCP-ng, we use the following:
-* built-in modules are in 
+* built-in modules are in a subdirectory of `/usr/lib/modules/{kernel_version}/kernel`
 * modules packaged as separate RPMs are installed in `/lib/modules/{kernel_version}/updates` (inherited from XenServer). This is quite a standard way to override the built-in modules.
 * alternate optional versions of the default modules are installed in `/lib/modules/{kernel_version}/override`. This is not standard, so we alter the configuration of `depmod` to give the priority to modules in this directory. See "`depmod` configuration for alternate modules" below.
 
@@ -174,6 +174,5 @@ In the case of an alternate module, we have made it so that you can simply unins
 
 In the case of an additional module, uninstalling the RPM will simply leave your system without that module, but shouldn't remove it from the currently loaded modules until next reboot or until you unload it.
 
-# Policy: kernel modules for alternate kernels
+# Kernel modules for alternate kernels
 
-TODO
