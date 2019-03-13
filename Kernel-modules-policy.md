@@ -170,6 +170,10 @@ modprobe -v {module_name}
 
 ### How to remove an additional or an alternate module
 
+```
+yum remove {package-name}
+```
+
 In the case of an alternate module, we have made it so that you can simply uninstall the RPM and the base supported module will get used instead at next reboot or manual unload/reload of the module. After uninstalling the RPM, follow the same steps as when you installed it (described above): `modinfo`, reboot, check `dmesg`...
 
 In the case of an additional module, uninstalling the RPM will simply leave your system without that module, but shouldn't remove it from the currently loaded modules until next reboot or until you unload it.
