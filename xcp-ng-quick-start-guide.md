@@ -22,6 +22,8 @@ and then:
 `xe pool-param-set suspend-image-SR=<SR UUID> uuid=<POOL UUID>`
 
 # Networking
+# installing XOA
+* update hosts
 # Working with VMs - command line
 # Backup
 # Debugging
