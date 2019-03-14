@@ -5,7 +5,7 @@
 
 Note: If you use ZFS, at least 16GB Dom0 RAM are recommended to avoid swapping. ZFS (in standard configuration) uses half the RAM as cache!
 
-# Creating SR
+# Creating SRs
 # Networking
 # Working with VMs - command line
 # Backup
