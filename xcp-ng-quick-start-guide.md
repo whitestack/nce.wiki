@@ -12,6 +12,7 @@ list avaiable storage devices:
 lsblk
 - identify disk where your SR will be eg. /dev/sda
 run command:
+
 `xe sr-create host-uuid=46e3dd3c-8c47-4d16-9d2e-1912e04236ed content-type=user name-label="storage-label" shared=false device-config:device=/dev/sdX type=ext`
 - it will take some time to create sr. Creating 16TB raid10 SR takes about 20 minutes.
 # Define Suspend-SR
