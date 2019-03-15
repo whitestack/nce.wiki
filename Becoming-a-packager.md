@@ -1,3 +1,5 @@
+## How to become a packager in the XCP-ng project
+
 TODO
 
 ## Koji initial setup
