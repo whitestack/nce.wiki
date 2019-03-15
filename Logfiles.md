@@ -5,7 +5,7 @@ Like in other linux/unix systems the logfiles are located in `/var/log`
 ### General log
 `/var/log/daemon.log` 
 
-Output of various running daemons involved in XCP-ng's functioning. Examples: output of `xenopsd` which handles the communication with the VMs, and other executables involved for example in live migration and storage motion, and more...
+Output of various running daemons involved in XCP-ng's functioning. Examples: output of `xenopsd` which handles the communication with the VMs, of executables involved in live migration and storage motion, and more...
 
 ### XAPI's log
 `/var/log/xensource.log`
