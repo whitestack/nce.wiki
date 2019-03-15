@@ -1,4 +1,4 @@
-## XCP-ng Server
+# XCP-ng Server
 
 Like in other linux/unix systems the logfiles are located in `/var/log`
 
@@ -20,13 +20,13 @@ Contains the output of the XAPI toolstack.
 
 All kernel logs since last boot: type `dmesg`.
 
-## XCP-ng Center
+# XCP-ng Center
 
 You can display the logfiles via menu `Help` -> `View XCP-ng Center Log Files`.
 
 The logfiles are located in `C:\Users\<user>\AppData\Roaming\XCP-ng\XCP-ng Center\logs`.
 
-## Windows VM
+# Windows VM
 
 ### (PV-)Driver install log
 `C:\Windows\INF\setupapi.dev.log`
