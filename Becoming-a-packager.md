@@ -8,6 +8,8 @@ TODO
 
 ## Koji initial setup
 
+See [[Development process tour]] for an introduction about the packaging process and Koji.
+
 ### Certificates
 Once accepted as a proven packager or as an apprentice, you will receive your connection certificate as well as the server's CA public certificate:
 ```
