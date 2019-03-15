@@ -1,3 +1,7 @@
+## What does it mean to be a packager?
+
+TODO
+
 ## How to become a packager in the XCP-ng project
 
 TODO
