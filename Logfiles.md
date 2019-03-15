@@ -1,4 +1,4 @@
-# XCP-ng Server
+## XCP-ng Server
 
 ### General
 Like in other linux/unix systems the logfiles are located in `/var/log`
@@ -6,19 +6,28 @@ Like in other linux/unix systems the logfiles are located in `/var/log`
 ### General log
 `/var/log/xensource.log`
 
+Contains the output of the XAPI toolstack.
+
+### `daemon.log`
+`/var/log/daemon.log` 
+
+For output of `xenopsd` which handles the communication with the VMs, and other executables involved for example in live migration and storage motion.
+
 ### Storage related (eg. coalescing snapshots)
 `/var/log/SMlog`
 
 ### Kernel messages
 `/var/log/kern.log`
 
-# XCP-ng Center
+All kernel logs since last boot: type `dmesg`.
+
+## XCP-ng Center
 
 You can display the logfiles via menu `Help` -> `View XCP-ng Center Log Files`.
 
 The logfiles are located in `C:\Users\<user>\AppData\Roaming\XCP-ng\XCP-ng Center\logs`.
 
-# Windows VM
+## Windows VM
 
 ### (PV-)Driver install log
 `C:\Windows\INF\setupapi.dev.log`
