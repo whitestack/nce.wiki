@@ -1,6 +1,5 @@
 ## XCP-ng Server
 
-### General
 Like in other linux/unix systems the logfiles are located in `/var/log`
 
 ### General log
