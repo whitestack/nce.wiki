@@ -20,6 +20,11 @@ Contains the output of the XAPI toolstack.
 
 All kernel logs since last boot: type `dmesg`.
 
+### Installation logs and debug information
+`/var/log/installer/`
+
+The main log file is `/var/log/installer/install-log`
+
 # XCP-ng Center
 
 You can display the logfiles via menu `Help` -> `View XCP-ng Center Log Files`.
