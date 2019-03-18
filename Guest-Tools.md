@@ -45,9 +45,7 @@ The likeliness for the installation to work correctly will depend on how far tho
 
 # Windows Guest Tools
 
-```
-See at the end of this page if you prefer to use the drivers from XenServer, which may be safer at this stage.
-```
+***See at the end of this page if you prefer to use the drivers from XenServer, which may be safer at this stage.***
 
 XCP-ng Windows Guest Tools are currently only available as a beta version.
 
