@@ -247,10 +247,11 @@ Let's go:
 * Check that the build was successful
 * Wait a few minutes for the RPMs to reach the RPM repositories at https://updates.xcp-ng.org/
 
-#### 5. Post-build tasks (update candidates)
-Then, if it is an **update candidate** for an existing package:
+#### 5. Post-build tasks
 * Test that you can update a host from the repositories: look at the list of built RPMs, identify those that are updates to RPMs on the system, and update them with `yum update {PACKAGE1} {PACKAGE2} {...} --enablerepo='xcp-ng-testing'` (or `--enablerepo='xcp-ng-updates_testing'` for XCP-ng <= 7.6).
 * Check for obvious regressions (breakages in basic functionalities).
+
+Then, if it is an **update candidate** for an existing package:
 * If the update targets several releases (for example `8.x` and `8.x+1`), test for each release.
 * Announce the update candidate and ask for testers:
   * Message to https://xcp-ng.org/forum/topic/365/updates-announcements-and-testing
