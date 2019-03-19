@@ -1,5 +1,5 @@
 ## Build dependencies from CentOS and EPEL
-The source RPMs provided by the Xenserver project is missing many needed build dependencies from CentOS and EPEL. 
+The source RPMs ISO provided by the Xenserver project is missing many needed build dependencies from CentOS and EPEL. 
 
 One can guess that Citrix has internal frozen repositories for those packages and does not communicate about their contents (we can mostly infer it from RPM build dependencies), nor says what exact versions of the packages are used (we have to guess). It looks like they stick to a given version of CentOS (e.g. 7.2) for some time, maybe with a few exceptions.
 
