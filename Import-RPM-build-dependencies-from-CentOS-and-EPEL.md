@@ -62,13 +62,13 @@ This is not perfect, because it will omit packages that are already installed on
 ```
 #!/bin/bash
 
-mkdir -p epel
-mkdir -p centos
-mkdir -p other
+mkdir -p XS epel centos other
 
 for f in *.rpm; do
     VENDOR=$(rpm -qp $f --qf "%{vendor}" 2>/dev/null)
-    if [ "$VENDOR" == "CentOS" ]; then
+    if [ "$VENDOR" == "(none)" -o "$VENDOR" == "Citrix Systems, Inc." -o "$VENDOR" == "Citrix" ]; then
+      mv $f XS/
+    elif [ "$VENDOR" == "CentOS" ]; then
       mv $f centos/
     elif [ "$VENDOR" == "Fedora Project" ]; then
       mv $f epel/
@@ -77,23 +77,16 @@ for f in *.rpm; do
     fi
 done
 
-cd epel
-rm -f srpms.txt
-for f in *.rpm; do
-    SRPM=$(rpm -qp $f --qf "%{sourcerpm}" 2>/dev/null)
-    echo $SRPM >> srpms.txt
+for d in XS epel centos other; do
+  cd $d
+  rm -f srpms.txt
+  for f in *.rpm; do
+      SRPM=$(rpm -qp $f --qf "%{sourcerpm}" 2>/dev/null)
+      echo $SRPM >> srpms.txt
+  done
+  sort -u srpms.txt -o srpms.txt
+  cd ..
 done
-sort -u srpms.txt -o srpms.txt
-cd ..
-
-cd centos
-rm -f srpms.txt
-for f in *.rpm; do
-    SRPM=$(rpm -qp $f --qf "%{sourcerpm}" 2>/dev/null)
-    echo $SRPM >> srpms.txt
-done
-sort -u srpms.txt -o srpms.txt
-cd ..
 ```
 **TODO**: rewrite as python script and submit to the repository with the other scripts.
 
