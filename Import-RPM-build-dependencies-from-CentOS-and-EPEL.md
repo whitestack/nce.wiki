@@ -43,7 +43,7 @@ for f in $(ls *.rpm|grep -v "\.i686\."); do echo "$f,$(rpm -qp $f --qf '%{source
 
 ... using `yum-builddep` in a computer or container running the appropriate version of CentOS, with the appropriate media activated (if some are missing, mostly packages that we will obtain by rebuilding some of the source RPMs or by building RPMs from our own RPM git repo, ignore them for now)
 ```
-#/bin/bash
+#!/bin/bash
 
 for f in *.src.rpm
 do
@@ -60,7 +60,7 @@ This is not perfect, because it will omit packages that are already installed on
 
 ... in order to identify packages from CentOS and packages from EPEL. At the same time, **produce a list of source RPMs** extracted from those RPMs.
 ```
-/bin/bash
+#!/bin/bash
 
 mkdir -p epel
 mkdir -p centos
