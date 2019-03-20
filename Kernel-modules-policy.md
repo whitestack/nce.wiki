@@ -152,13 +152,22 @@ This will make `depmod` search in the `override` module directory before trying 
 First, a warning: alternate modules and additional modules are provided as a convenience, but they do not get the same amount of testing as the modules that are installed by default or through updates. So keep that in mind, test, and be ready to uninstall them if any issue arises.
 
 ### How to find alternate or additional modules
-You can list the available alternate and additional modules with the command below, that will search for packages whose name ends in `-alt`, `-module`, or begins with `kmod-` and contains the current kernel version. Only packages that are not currently installed or have an available update will be listed.
 
+#### List available alternate modules
+You can list the available RPMs for alternate modules with the command below, that will search for packages whose name ends in `-alt`. Only packages that are not currently installed or have an available update will be listed.
 ```
-yum list available | grep -e '-alt.x86_64' -e '-module.x86_64' -e '^kmod-.*-'$(uname -r)
+yum list available | grep -e '-alt.x86_64'
 ```
 
-Then to get more information about a listed package, use `yum info`:
+#### List available additional modules
+You can list the available RPMs for alternate modules with the command below, that will search for packages whose name ends in `-module`, or begins with `kmod-` and contains the current kernel version. Only packages that are not currently installed or have an available update will be listed.
+```
+yum list available | grep -e '-module.x86_64' -e '^kmod-.*-'$(uname -r)
+```
+
+#### Get more information about a package
+
+To get more information about one of the listed packages, use `yum info`:
 ```
 yum info {package-name}
 ```
@@ -168,7 +177,7 @@ yum info {package-name}
 yum install {package-name}
 ```
 
-Installing the RPM will make the module available and give it priority. It will not unload any version that is already running on your system (check with `lsmod`), if there's one, nor load the new one. This is normal. Do **not** remove the RPM that contains the supported module. The chain of dependencies would lead you to remove the `xcp-ng-deps` meta package, which is necessary for updates and upgrades.
+Installing the RPM will make the module available and give it priority in most cases. It will not unload any version that is already running on your system (check with `lsmod`) if there's one, nor load the new one. This is normal. Do **not** remove the RPM that contains the supported module. The chain of dependencies would lead you to remove the `xcp-ng-deps` meta package, which is necessary for updates and upgrades.
 
 Check that the new module has been taken into account by `depmod`: `modinfo {module_name}`, e.g. `modinfo bnxt_en`. It gives the path to the module and its version.
 
