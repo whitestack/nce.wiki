@@ -4,7 +4,7 @@ XCP-ng can be installed from ISO burnt on a DVD, via network (PXE) and maybe at 
 
 We'll write a proper installation guide, but the installation process is quite straightforward really and the main instructions are given [on the download page](https://xcp-ng.org/#easy-to-install).
 
-
+Hint: [[Best Practices Guide]]
 
 ## Answer file for automated installation
 
