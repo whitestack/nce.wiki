@@ -227,7 +227,7 @@ The policy for [[alternate kernels|Alternate Kernel]] is simpler, because there 
 RPMs that provide modules for an alternate kernel must follow these conventions:
 * The name must always end with `-kernel{MAJOR.MINOR}` (we don't include the patch version because we won't provide two competing kernel packages for the same MAJOR + MINOR versions). 
 * The remaining part of the naming convention is the same as that of packages that provide modules for the main supported kernel:
-  * `{vendor}-{module-name}-kernel{MAJOR.MINOR}`
+  * `{inherited-name-from-XS}-kernel{MAJOR.MINOR}`
   * `{name}-module-kernel{MAJOR.MINOR}`
   * "kmod" packages
 * Modules are installed in `/lib/modules/{kernel_version}/updates` or `/lib/modules/{kernel_version}/extra` whether they are updates for built-in modules (if that situation happens) or additional packages.
