@@ -5,7 +5,7 @@ _At least set 2GB RAM. Below that your host may experience performance issues or
 * up to 64GB Host RAM -> 4GB RAM for Dom0 / Control Domain
 * 128GB or more Host RAM -> 8GB RAM for Dom0 / Control Domain
 
-Note: If you use ZFS, assign at least 16GB RAM to avoid swapping. ZFS (in standard configuration) uses half the RAM as cache!
+Note: If you use ZFS, assign at least 16GB RAM to avoid swapping. ZFS (in standard configuration) uses half the Dom0 / Control Domain RAM as cache!
 
 # Should I build a pool or use separate hosts?
 
