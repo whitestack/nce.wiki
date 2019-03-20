@@ -15,12 +15,14 @@ Hardware outside the HCL may or may not work, depending on how well the drivers 
 
 #### Emulex Corporation OneConnect NIC (Skyhawk) (rev 10) - 10Gbps NIC "OCe14102-NT"
 
+**Current State:** Works, but sporadic card/port lockups - avoid in production!
+
 - PCI-Vendor-ID: 10df (Emulex Corporation)
 - PCI-Device-ID: 0720
 - Downloads (long loading times, wait a bit!): https://www.broadcom.com/support/download-search/?pg=Legacy+Products&pf=Legacy+Products&pn=OCe14102-NT+Ethernet+Network+Adapter&pa=All&po=&dk=
 
 
-Known to work with latest Firmware 11.2.1153.23 on XCP-ng 7.5
+Known to work (relatively stable) with latest Firmware 11.2.1153.23 on XCP-ng 7.5
 * Bootable Upgrade ISO: https://docs.broadcom.com/docs/12378839
     * If you are coming from firmware below 10.0.803.37 -> "You must perform the firmware
 update procedure twice to ensure that the flash regions are properly configured, and
@@ -34,7 +36,8 @@ Known Issues (with old firmware; also on XenServer 7.2 with current firmware)
     * pulling the network cable puts the card in a locked state, LED's keeps flashing; putting the cable back does nothing; network connection stays lost
     * Solutions
         * Short Term: power off the host and pull power cords (the card needs to be completely powerless!, just switching the host OFF is not enough)
-        * Long Term: Upgrade Firmware to match XCP-ng Driver version (for XCP-ng 7.5 -> 11.2.XXXXX)
+        * Mid Term: Upgrade Firmware to match XCP-ng Driver version (for XCP-ng 7.5 -> 11.2.XXXXX)
+        * Long Term: Avoid Emulex cards!
 
 ***
 
@@ -47,7 +50,8 @@ also known as "HPE FlexFabric 10Gb 2-port 554FLB Adapter"
 
 Known Issues
 
-* Bond failing after upgrade to XCP-ng 7.5 (https://xcp-ng.org/forum/post/4001)
+* ~Bond failing after upgrade to XCP-ng 7.5 (https://xcp-ng.org/forum/post/4001)~
+    * issue seems to belong to FCoE-capable network cards in combination with bonding: https://github.com/xcp-ng/xcp/wiki/Link-Aggregation-or-Bonding-or-Etherchannel-or-Port-Aggregation-or-Teaming
 
 
 ***
