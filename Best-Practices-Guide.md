@@ -4,3 +4,15 @@
 * 128GB or more Host RAM -> assign at least 8GB RAM for Dom0 / Control Domain
 
 Note: If you use ZFS, assign at least 16GB RAM to avoid swapping. ZFS (in standard configuration) uses half the RAM as cache!
+
+# Should I build a pool or use separate hosts?
+
+Build a pool:
+   * If you want to live migrate VMs without copying the virtual disks.
+   * **You need**
+        * Shared Storage (NFS, iSCSI or some other sort of non-local storage)
+        * Hosts with the same amount of network cards, the network setup has to be the same on all pool members.
+
+In every other case: use separate hosts.
+
+
