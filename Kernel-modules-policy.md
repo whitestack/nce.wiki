@@ -230,5 +230,5 @@ RPMs that provide modules for an alternate kernel must follow these conventions:
   * `{vendor}-{module-name}-kernel{MAJOR.MINOR}`
   * `{name}-module-kernel{MAJOR.MINOR}`
   * "kmod" packages
-* Modules are installed in `/lib/modules/{kernel_version}/updates`
+* Modules are installed in `/lib/modules/{kernel_version}/updates` or `/lib/modules/{kernel_version}/extra` whether they are updates for built-in modules (if that situation happens) or additional packages.
 * `Requires` the appropriate alternate kernel package.
