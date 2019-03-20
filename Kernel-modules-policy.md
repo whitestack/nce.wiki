@@ -7,55 +7,82 @@ They can be loaded (or unloaded) dynamically into the kernel to provide more fun
 
 # Kernel modules of the main supported kernel
 
-## Supported modules vs optional modules
+## Definitions: supported modules, alternate modules, additional modules
 
 A base installation of XCP-ng comes with:
-* a linux kernel (the `kernel` RPM), including lots of drivers,
-* several kernel modules packaged as separate RPMs (example: `broadcom-bnxt-en` for the `bnxt_en` kernel module). Most of those are drivers for hardware devices. Those RPMs either provide drivers that are not included in the base kernel, or updated versions. They are pulled as dependencies of the `vendor-drivers` RPM. Those packages that are installed by default will be designated as **supported modules** in what follows, as opposed to **optional modules**.
+* a linux kernel (the `kernel` RPM), including lots of modules already,
+* several kernel modules packaged as separate RPMs (example: `broadcom-bnxt-en` for the `bnxt_en` kernel module). Most of those are drivers for hardware devices. Those RPMs either provide drivers that are not included in the base kernel, or updated versions. They are pulled as dependencies of the `vendor-drivers` RPM. Those packages that are installed by default will be designated as **supported modules** in what follows.
 
-Through our update and installation RPM repositories, we also provide additional optional modules for the supported kernel version, to be installed by the user directly using `yum install`:
-  * **alternate versions** of the officially supported drivers. Their name is usually the same as the package they override, with an added `-alt` suffix (example: `broadcom-bnxt-en-alt`). Alternate versions can be installed for better support of recent hardware or in the hope that bugs in the base drivers have been fixed in newer versions. They won't remove the supported drivers, but the kernel will load the alternate ones instead.
-  * additional modules for **extra features** (can be experimental). Example: `kmod-zfs-4.4.0+10` for ZFS support in the `4.4.0+10` kernel.
+Through our RPM repositories (configured by default on the hosts for `yum` to install from them), we may also provide:
+* **official updates** for **supported modules**
+* **alternate modules**, which are alternate versions of the officially supported modules. The supported modules can either be built-in kernel modules or modules provided through supported separate RPMs such as the `qlogic-netxtreme2` RPM. Their name is usually the same as the package they override, with an added `-alt` suffix (example: `broadcom-bnxt-en-alt`). Alternate versions can be installed for better support of recent hardware or in the hope that bugs in the supported drivers have been fixed in newer versions. They won't remove the supported drivers from the system, but the kernel will load the alternate ones instead. **Warning**: *they receive less testing than the supported modules*.
+* **additional (or "extra") modules** for **additional features** (can be experimental). Example: `kmod-zfs-4.4.0+10` for ZFS support in the `4.4.0+10` kernel, or `ceph-module` for CephFS support. To know whether such a module is experimental or is fully supported, read its description or search the wiki.
 
 ## Module Updates
 
-This section discusses the kind of updates kernel modules can receive during the maintenance cycle of a given release of XCP-ng (e.g. XCP-ng 7.6). For information about the update process, see [[Updates Howto]].
+This section discusses the kind of updates kernel modules can receive during the maintenance cycle of a given release of XCP-ng (e.g. XCP-ng 7.6). For information about the general update process, see [[Updates Howto]].
 
-Updates for *supported modules* are offered automatically when one updates their host. In order to avoid risks of regression, they are usually only updated if there's an important bug to fix, or a security issue with them.
+Updates for *supported modules* are offered automatically when one updates their host. In order to avoid risks of regression, they are usually only updated if there's an important bug to fix, or a security issue with them... Until the next upgrade of XCP-ng.
 
-Updates for *optional modules* are offered only if the given optional modules are installed on the host. We may update to a newer version of the modules at any time.
+Updates for *alternate modules* are offered only if the given alternate modules are installed on the host. We may update to a newer version of the modules at any time, so use them if you believe that for your hardware or system, *newer is better* even if that means that their version changes from time to time.
 
-## Naming of the RPMs
+Updates for *additional modules* are offered only if the given additional modules are installed on the host. We may update them to a newer version of the module at any time - more likely if the module is considered experimental, less likely if it's supported officially.
 
-We'll now discuss naming conventions for packages that provide kernel modules. This is mostly targeted at packagers, but can also be useful to users who wish to understand the naming schemes.
+## Module package naming conventions
 
-### Vendor drivers
+We'll now discuss naming conventions for packages that provide kernel modules. This is mostly targeted at packagers, but can also be useful to users who wish to understand the naming schemes. We've tried to make it simple and to use meaningful naming conventions, but legacy and the variety of situations led to a mixed result, so hold on!
 
-**Supported drivers**
+### Supported or additional module RPMs
+
+Both supported modules and additional modules share the same package naming schemes.
+
+#### Vendor driver RPMs inherited from XenServer
+
+Those are packages that are pulled by the `vendor-drivers` RPM.
 
 Inherited from XenServer, the naming convention is `{vendor}-{module-name}`. Example: `bnxt_en.ko` => `broadcom-bnxt-en`. Note that the underscore character in the `bnxt_en.ko` driver gets replaced by a dash in the RPM name: `bnxt-en`. And `.ko` is omitted. Another accepted scheme if unambiguous, also inherited from XenServer, is `{vendor}-{device-name}`, for example `qlogic-netxtreme2`.
 
-**Alternate versions**
+Only supported modules are in this case.
 
-The convention is the same, with a `-alt` suffix: `{vendor}-{module-name}-alt`. Example: `broadcom-bnxt-en-alt`.
+#### Common case
 
-This convention applies even if the driver had no dedicated RPM package previously. If it's not an official update of the driver that everyone must install, then it's an alternate driver and the RPM must end in `-alt`.
+The modules whose name does not come from XenServer RPMs follow this base naming scheme:
 
-### Other modules
+`{module-name}-module`.  Example: `ceph.ko` => `ceph-module`.
 
-Kernel modules that are not directly related to devices from a given vendor escape the above convention and should instead be named: `{module-name}-module`. Example: `ceph.ko` => `ceph-module`.
+If the RPM contains several modules (to be avoided), then find an unambiguous name and add the `modules` suffix:
 
-However, when such a module is an alternate version of a supported module which is not a device driver, then the name **must** be `{name-of-the-supported-package}-alt`.
+`{unambiguous-name}-modules`. No example available at the day of writing.
 
-### Exceptions
+#### Exceptions: `kmod` packages
 
-When we import third party RPMs that build kernel modules, we may choose to keep the original name in order to minimize spec file changes. Examples that fall in that category: `kmod-zfs-{kernel_version}` and `kmod-spl-{kernel_version}`. Their name depends on the version of the kernel. In XCP-ng 7.6, they are named `kmod-zfs-4.4.0+10` and `kmod-spl-4.4.0+10`.
+When we import third-party RPMs that build kernel modules, we may choose to keep the original names in order to minimize spec file changes. Examples that fall in that category: `kmod-zfs-{kernel_version}` and `kmod-spl-{kernel_version}`. Their name depends on the version of the kernel. In XCP-ng 7.6, they are named `kmod-zfs-4.4.0+10` and `kmod-spl-4.4.0+10`.
+
+### Alternate modules
+
+Alternate modules (see their definition at the beginning of this document) can either override a built-in module or one that is provided as a separate *supported* or *additional* module RPM.
+
+Alternate module packages that override a built-in kernel module will follow the "common case" convention described above for supported or additional modules, but we'll add `-alt` at the end of the name:
+
+`{module-name}-module-alt`. Example: `ceph-module-alt` (fictitious).
+
+Alternate module packages that override a supported or additional module are named after the package whose module they override, with a `-alt` suffix:
+
+`{original-name}-alt`. 
+
+Examples:
+* `broadcom-bnxt-en-alt`
+* `tn40xx-module-alt` (fictitious)
 
 ## Versioning of the RPMs
 
 Since we only support one version of the kernel, we don't need to include the kernel version in the package name in addition to the module version. So the `Version` tag of the RPM is that of the module.
 
-Example: `broadcom-bnxt-en-alt-1.9.2-3.xcpng.x86_64.rpm` is the `bnxt_en` module in version 1.9.2.
+Example: `broadcom-bnxt-en-alt-1.9.2-5.xcpng.x86_64.rpm` is the `bnxt_en` module in version 1.9.2.
+
+Another case is when we backport a module from a newer kernel but the module itself has no version. In this case, then we'll use the version of the kernel it is coming from as the module version.
+
+Example `ceph-module-4.4.176` is a version of the `ceph` module extracted from kernel 4.4.176 and provided as an additional module for the currently supported kernel (4.4.0+10 at the time of writing).
 
 Exceptions: the abovementioned `kmod`-packages such as `kmod-zfs-4.4.0+10-0.7.11-1.el7.centos.x86_64.rpm` include the kernel version in the name. In this example the kernel version is `4.4.0+10` and the module version is `0.7.11`.
 
@@ -64,18 +91,19 @@ Exceptions: the abovementioned `kmod`-packages such as `kmod-zfs-4.4.0+10-0.7.11
 Intended mostly for packagers, this section can also be useful to users.
 
 Kernel modules can be present in several places. In XCP-ng, we use the following:
-* built-in modules are in a subdirectory of `/usr/lib/modules/{kernel_version}/kernel`
-* modules packaged as separate RPMs are installed in `/lib/modules/{kernel_version}/updates` (inherited from XenServer). This is quite a standard way to override the built-in modules.
-* alternate optional versions of the default modules are installed in `/lib/modules/{kernel_version}/override`. This is not standard, so we alter the configuration of `depmod` to give the priority to modules in this directory. See "`depmod` configuration for alternate modules" below.
+* **built-in modules** are in a subdirectory of `/usr/lib/modules/{kernel_version}/kernel`
+* `/lib/modules/{kernel_version}/updates` is reserved for:
+  * driver RPM packages inherited from XenServer (e.g. `broadcom-bnxt-en`)
+  * official updates of kernel built-in modules if those updates are provided as separate RPMs instead of a kernel update.
+* additional modules are installed in `/lib/modules/{kernel_version}/extra` 
+* alternate optional versions of the default modules are installed in `/lib/modules/{kernel_version}/override`. This is not a standard directory for modules, so we alter the configuration of `depmod` to give the priority to modules in this directory. See "`depmod` configuration for alternate modules" below.
 
-We can have up to three versions of the same module on the system, one from the kernel, one from XCP-ng's set of supported modules, and one alternate modules that overrides both:
+We can have up to three versions of the same module on the system, one from the kernel, one from XCP-ng's set of supported or additional modules, and one alternate modules that overrides both:
 ```
 /usr/lib/modules/4.4.0+10/kernel/drivers/net/ethernet/broadcom/bnxt/bnxt_en.ko
 /usr/lib/modules/4.4.0+10/updates/bnxt_en.ko
 /usr/lib/modules/4.4.0+10/override/bnxt_en.ko
 ```
-
-When a new optional package adds a module that no other supported module package puts into the `updates` module directory then it can use this directory instead of `override`.
 
 ### `depmod` configuration for alternate modules
 
