@@ -4,6 +4,8 @@
 
 _At least set 2GB RAM for Dom0. Below that your XCP-ng may experience performance issues or other weird errors._
 
+In general it depends on the amount of VM's and their workload.
+
 * up to 64GB Host RAM -> 4GB RAM for Dom0
 * 128GB or more Host RAM -> 8GB RAM for Dom0
 
