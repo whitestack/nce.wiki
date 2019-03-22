@@ -1,6 +1,7 @@
+The "best practices" below are contributed by XCP-ng's community. If you think that some need to be refined or corrected, please open a thread about it on the forum and/or add your point of view in this page until a consensus is reached.
+
 # RAM Size of Dom0 / Control Domain
 
-The "best practices" below are contributed by XCP-ng's community. If you think that some need to be refined or corrected, please open a thread about it on the forum and/or add your point of view in this page until a consensus is reached.
 **Hint: `Dom0` or `Control Domain` means the same.**
 
 Issues can arise when the control domain is lacking memory, that's why we advise to be generous with it whenever possible. Default values from the installer may be too low for your setup. In general it depends on the amount of VM's and their workload. If constraints do not allow you to follow the advice below, you can try to set lower values.
@@ -41,4 +42,6 @@ Build a pool:
     * Shared Storage (NFS, iSCSI or some other sort of non-local storage)
     * Same or feature compatible CPU's. The pool uses only the CPU features that are present on all CPU's for live migration purposes. If you have a very old CPU in one of the pool members, all the other pool members will only use it's reduced featureset.
 
+# HVM or PV?
 
+TODO
