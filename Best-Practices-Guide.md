@@ -8,7 +8,7 @@ Issues can arise when the control domain is lacking memory, that's why we advise
 
 In any case:
 * monitor RAM usage in the control domain
-* if issues arise (failed live migration for example), [look at the logs|LogFiles] for messages related to lack of memory
+* if issues arise (failed live migration for example), [[look at the logs|Logfiles]] for messages related to lack of memory
 
 #### Advised values
 
