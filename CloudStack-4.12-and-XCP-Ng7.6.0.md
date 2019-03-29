@@ -16,4 +16,4 @@ But don't proceed  with configuring your Cloudstack Management Server just yet.
 
 6. After this succeeds proceed to setting up your Cloudstack Management host and your infrastructure and that point of adding your primary storage use the "Presetup" option. You'll see that it works without issues. 
 
-Note : At the time of writing this page: Cloudstack 4.12 , XCP-Ng 7.6.0 and FreeNAS 11.2 where the latest versions of the respective softwares. 
+Note : At the time of writing this page: Cloudstack 4.12 and XCP-Ng 7.6.0  where the latest versions of the respective softwares. 
