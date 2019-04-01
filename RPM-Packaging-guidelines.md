@@ -5,9 +5,9 @@ See https://xcp-ng.org/forum/topic/183/git-repository-structure-and-conventions-
 
 ## Release tag
 
-The Release tag versions the packaging itself (whereas the Version tag is the version of the software that we package).
+The `Release` tag versions the packaging itself (whereas the `Version` tag is the version of the software that we package).
 
-Usually, any change warrants increasing the Release tag by one. However, for packages that initially come from XenServer and which we patch, we increment the release by less than one, using what is called "subrelease".
+Usually, any change warrants increasing the `Release` tag by one. However, for packages that initially come from XenServer and which we patch, we increment the release by less than one, using what is called "subrelease".
 
 Example 1. 
 * Initial release `3%{?dist}`
