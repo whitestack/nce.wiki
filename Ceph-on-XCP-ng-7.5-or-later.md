@@ -1,3 +1,6 @@
+**Update**: in XCP-ng 7.6, no modified version of qemu-dp is provided yet, due to the discussion at https://github.com/xcp-ng-rpms/qemu-dp/issues/5 not being resolved. However work is in progress to understand and build on the storage stack. Help welcome.
+
+
 For the full discussion about Ceph in XCP-ng, see this forum thread: https://xcp-ng.org/forum/topic/4/ceph-on-xcp-ng
 
 Introduced in XCP-ng 7.5, a patched version of the `qemu-dp` package has been pushed to the `extras_testing` repository. It adds RBD support.
