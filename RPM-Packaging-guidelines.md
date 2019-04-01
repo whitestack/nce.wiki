@@ -9,7 +9,7 @@ The `Release` tag versions the packaging itself (whereas the `Version` tag is th
 
 Usually, any change warrants increasing the `Release` tag by one. However, for packages that initially come from XenServer and which we patch, we increment the release by less than one, using what is called "subrelease".
 
-Example 1. 
+Example: 
 * Initial release `3%{?dist}`
 * Package is our own: increment to `4%{?dist}`
 * Upstream for the source RPM is XenServer project, CentOS or other: increment to `3.1%{?dist}` so that any upstream `4%{?dist}` is still considered higher as ours.
