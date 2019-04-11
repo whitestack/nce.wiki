@@ -9,7 +9,7 @@ This is a draft/generic roadmap so far, things aren't sorted in any way, and the
 
 ## Design/spec
 
-* Installer using `ext4` for dom0
+
 
 ## Done
 
@@ -24,22 +24,37 @@ This is a draft/generic roadmap so far, things aren't sorted in any way, and the
 
 ## Backlog
 
+### Compute
+
+* Faster Xen Motion (compression in `xenops`?)
 * VM migration improvement [#145](https://github.com/xcp-ng/xcp/issues/145)
+* more recent Xen in alternate repo
+
+### Storage
+
 * Coalesce process improvement (raw speed, rewrite, multicore?) [#127](https://github.com/xcp-ng/xcp/issues/127)
 * Faster Xen Storage Motion (using on the fly compression for disk content? remove stunnel?)
-* Installer allow join pool directly during install
-* Conversion tool (facilitate migration to XCP-ng)
-* Soft RAID status/alerting (via XAPI plugin?)
-* Expose logs via XAPI
-* Faster Xen Motion (compression in `xenops`?)
-* Thin pro on block based SR (architectural review needed)
-* Expose repo URL/modification from XAPI (possibility to use XOA with `apt-cacher-ng`)
-* General storage perf improvement
-* DVSC appliance replacement (OpenFlow directly in the dom0, exposed in XAPI)
-* VXLAN support
 * SMAPIv3 full ZFS driver (using pyzfs with it)
 * NVMe driver for near bare metal perfs (specification in progress)
 * smarctl alerts (specification in progress)
-* more recent Xen in alternate repo
-* ISO upload in SR ISO
+* General storage perf improvement
+* Thin pro on block based SR (architectural review needed)
+
+### Network
+
+* DVSC appliance replacement (OpenFlow directly in the dom0, exposed in XAPI)
+* VXLAN support
+
+### API
+
 * XAPI HTTP lib 1.1 replacement (removing stunnel)
+* ISO upload in SR ISO
+
+### Platform/Installer
+
+* Conversion tool (facilitate migration to XCP-ng)
+* Installer using `ext4` for dom0
+* Installer allow join pool directly during install
+* Netinstaller checking GPG
+* Expose repo URL/modification from XAPI (possibility to use XOA with `apt-cacher-ng`)
+* Soft RAID status/alerting (via XAPI plugin?)
