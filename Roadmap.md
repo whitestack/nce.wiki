@@ -49,6 +49,7 @@ This is a draft/generic roadmap so far, things aren't sorted in any way, and the
 
 * XAPI HTTP lib 1.1 replacement (removing stunnel)
 * ISO upload in SR ISO
+* Support JSON-RPC compression
 
 ### Platform/Installer
 
