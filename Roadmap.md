@@ -5,11 +5,9 @@ This is a draft/generic roadmap so far, things aren't sorted in any way, and the
 * Full SMAPIv1 SR stack ZFS support (import/export left)
 * Full Ceph support
 * VDI export with compression (including `zstd`)
-* Netdata in XCP-ng with Xen metrics
+* Netdata in XCP-ng with [Xen metrics](https://github.com/netdata/netdata/pull/5660) (2019)
 
 ## Design/spec
-
-
 
 ## Done
 
@@ -44,6 +42,8 @@ This is a draft/generic roadmap so far, things aren't sorted in any way, and the
 
 * DVSC appliance replacement (OpenFlow directly in the dom0, exposed in XAPI)
 * VXLAN support
+* GRE/VXLAN with IPSEC support (passphrase then certs)
+* DPDK support
 
 ### API
 
