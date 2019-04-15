@@ -40,7 +40,7 @@ This is a draft/generic roadmap so far, things aren't sorted in any way, and the
 
 ### Network
 
-* DVSC appliance replacement (OpenFlow directly in the dom0, exposed in XAPI)
+* DVSC appliance replacement (OpenFlow directly in the dom0, exposed in XAPI) [#175](https://github.com/xcp-ng/xcp/issues/175)
 * VXLAN support
 * GRE/VXLAN with IPSEC support (passphrase then certs)
 * DPDK support
