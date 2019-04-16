@@ -44,7 +44,7 @@ rsync -rlptv --delete-after updates.xcp-ng.org::repo/ /local/path/to/mirror
 
 Send an e-mail to mirrors (AT) xcp-ng [DOT] com, following the example below:
 
-Subject: "Mirror application for updates2.xcp-ng.org".
+Subject: "Mirror application for mymirror.example.com".
 
 Body:
 ```
