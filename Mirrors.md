@@ -40,6 +40,8 @@ Here's how to sync from the main mirror. Adapt if syncing from another mirror.
 rsync -rlptv --delete-after updates.xcp-ng.org::repo/ /local/path/to/mirror
 ```
 
+Note: rsync access will be unlocked for your host after your application, see below.
+
 ### Send your application
 
 Send an e-mail to mirrors (AT) xcp-ng [DOT] com, following the example below:
