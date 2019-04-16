@@ -80,6 +80,7 @@ This is a community-contributed wiki that anyone with a github account can modif
 * [[Development process tour]]
 * [[Git Repositories]]
 * [[RPMs Buildsystem]]
+* [[Mirrors]]
 ### HowTo / Concepts
 * [[How to (re)build a RPM package]]
 * [[Custom kernel driver Howto]]
