@@ -48,15 +48,15 @@ Subject: "Mirror application for updates2.xcp-ng.org".
 
 Body:
 ```
-Server name: updates2.xcp-ng.org
-City: Grenoble
+Server name: mymirror.example.com
+City: Paris
 Country: France
 Bandwidth: 1 Gbit/s
 Source mirror: updates.xcp-ng.org
-Allow rsync from main mirror for: updates2.xcp-ng.org
+Allow rsync from main mirror for: mymirror.example.com
 Sync frequency: every 15 min
-HTTP(S) URL: http://updates2.xcp-ng.org/
-RSYNC URL: rsync://updates2.xcp-ng.org/repo/
+HTTP(S) URL: http://mymirror.example.com/
+RSYNC URL: rsync://mymirror.example.com/xcp-ng/
 Other prerequisites from https://github.com/xcp-ng/xcp/wiki/Mirrors checked: yes
 ```
 
