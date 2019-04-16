@@ -31,10 +31,22 @@ In order to guarantee the quality of the mirrors offered to our users, there a s
 * Minimum bandwidth: 100 Mbit/s. Preferrably 1 Gbit/s. At some point, we may refuse applications that offer only 100 Mbit/s in areas with already enough quicker mirrors available.
 * Up 24/24.
 
+If one of those prerequisites is causing an issue to you as a mirror provider, tell us.
+
+### How to sync
+
+Here's how to sync from the main mirror. Adapt if syncing from another mirror.
+```
+rsync -rlptv --delete-after updates.xcp-ng.org::repo/ /local/path/to/mirror
+```
+
 ### Send your application
 
 Send an e-mail to mirrors (AT) xcp-ng [DOT] com, following the example below:
 
+Subject: "Mirror application for updates2.xcp-ng.org".
+
+Body:
 ```
 Server name: updates2.xcp-ng.org
 City: Grenoble
@@ -43,8 +55,8 @@ Bandwidth: 1 Gbit/s
 Source mirror: updates.xcp-ng.org
 Allow rsync from main mirror for: updates2.xcp-ng.org
 Sync frequency: every 15 min
-HTTP(S): http://updates2.xcp-ng.org/
-RSYNC: rsync://updates2.xcp-ng.org/repo/
+HTTP(S) URL: http://updates2.xcp-ng.org/
+RSYNC URL: rsync://updates2.xcp-ng.org/repo/
 Other prerequisites from https://github.com/xcp-ng/xcp/wiki/Mirrors checked: yes
 ```
 
