@@ -53,13 +53,13 @@ City: Paris
 Country: France
 Bandwidth: 1 Gbit/s
 Source mirror: updates.xcp-ng.org
-Allow rsync from main mirror for: mymirror.example.com
+Host or IP to authorize: mymirror.example.com
 Sync frequency: every 15 min
 HTTP(S) URL: http://mymirror.example.com/
 RSYNC URL: rsync://mymirror.example.com/xcp-ng/
 Other prerequisites from https://github.com/xcp-ng/xcp/wiki/Mirrors checked: yes
 ```
 
-"Source mirror" is the mirror you will sync from. At this stage, we suggest that the source always be `updates.xcp-ng.org` which is the main, most up to date, mirror. Rsync is restricted by default on this mirror, so we need you to provide either a hostname or an IP address access that will we allowed to sync from that mirror (Hence the "Allow rsync from main mirror for:..." line above).
+"Source mirror" is the mirror you will sync from. At this stage, we suggest that the source always be `updates.xcp-ng.org` which is the main, most up to date, mirror. Rsync is restricted by default on this mirror, so we need you to provide either a hostname or an IP address access that will we allowed to sync from that mirror (Hence the "Host or IP to authorize:..." line above).
 
 Ask any question.
