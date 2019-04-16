@@ -6,6 +6,7 @@ This is a draft/generic roadmap so far, things aren't sorted in any way, and the
 * Full Ceph support
 * VDI export with compression (including `zstd`)
 * Netdata listening on mgmt, in XCP-ng with [Xen metrics](https://github.com/netdata/netdata/pull/5660) (2019)
+* Netinstaller checking GPG (2019)
 
 ## Design/spec
 
@@ -56,6 +57,5 @@ This is a draft/generic roadmap so far, things aren't sorted in any way, and the
 * Conversion tool (facilitate migration to XCP-ng)
 * Installer using `ext4` for dom0
 * Installer allow join pool directly during install
-* Netinstaller checking GPG
 * Expose repo URL/modification from XAPI (possibility to use XOA with `apt-cacher-ng`)
 * Soft RAID status/alerting (via XAPI plugin?)
