@@ -31,7 +31,7 @@ In order to guarantee the quality of the mirrors offered to our users, there a s
 * Minimum bandwidth: 100 Mbit/s. Preferrably 1 Gbit/s. At some point, we may refuse applications that offer only 100 Mbit/s in areas with already enough quicker mirrors available.
 * Up 24/24.
 
-### Applications
+### Send your application
 
 Send an e-mail to mirrors (AT) xcp-ng [DOT] com, following the example below:
 
