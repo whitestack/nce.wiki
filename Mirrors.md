@@ -44,7 +44,7 @@ Note: rsync access will be unlocked for your host after your application, see be
 
 ### Send your application
 
-Send an e-mail to mirrors (AT) xcp-ng [DOT] com, following the example below:
+Send an e-mail to mirrors (AT) xcp-ng [DOT] org, following the example below:
 
 Subject: "Mirror application for mymirror.example.com".
 
