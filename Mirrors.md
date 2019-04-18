@@ -12,6 +12,8 @@ Previous versions of XCP-ng downloaded files directly from `https://updates.xcp-
 
 http://mirrors.xcp-ng.org/?mirrorstats
 
+(If loading this page fails due to too many redirections, just go to https://xcp-ng.org once, then try again)
+
 ## Add your mirror to the list
 
 Anyone or any entity can submit a mirror to our approval so that we add it to the list used by mirrorbits. It is a way to contribute to the XCP-ng project!
