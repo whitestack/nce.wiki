@@ -39,7 +39,7 @@ If one of those prerequisites is causing an issue to you as a mirror provider, t
 
 Here's how to sync from the main mirror. Adapt if syncing from another mirror.
 ```
-rsync -rlptv --delete-after updates.xcp-ng.org::repo/ /local/path/to/mirror
+rsync -rlptv --delete-delay updates.xcp-ng.org::repo/ /local/path/to/mirror
 ```
 
 Note: rsync access will be unlocked for your host after your application, see below.
