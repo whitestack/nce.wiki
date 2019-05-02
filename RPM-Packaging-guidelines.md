@@ -14,4 +14,4 @@ Example:
 * Package is our own: increment to `4%{?dist}`
 * Upstream for the source RPM is XenServer project, CentOS or other: increment to `3.1%{?dist}` so that any upstream `4%{?dist}` is still considered higher as ours.
 
-About `%{dist}` (or `%{?dist}`, which is the same but better for portability because it will evaluate to an empty string if the `%dist` macro is not defined. In our case it always is.): our build system will replace this with `.xcpng`, so `3%{dist}` becomes `3.xcpng` when built.
+About `%{?dist}`: our build system will replace this with `.xcpng{VERSION}`, so `3%{?dist}` becomes `3.xcpng8.0` when built for XCP-ng 8.0.
