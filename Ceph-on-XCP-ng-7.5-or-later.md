@@ -33,7 +33,7 @@ Install the Ceph Packages
 =========================
 Install the yum-plugin-priority:
 ```
-yum yum-plugin-priorities --enablerepo='base,extras'
+yum install yum-plugin-priorities --enablerepo='base'
 ```
 
 Install the Ceph packages needed:
