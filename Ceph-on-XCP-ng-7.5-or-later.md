@@ -75,6 +75,8 @@ To go back to the base version of qemu-dp: `yum downgrade qemu-dp`
 > Once installed, note that future updates of `qemu-dp` will get installed from the `base` repository, not from `extras_testing`, unless you activate the `extras_testing` repository for updates. So you will have to run the above `yum install` command again after an update of `qemu-dp`. If you choose to activate the `extras_testing` repository for updates, any package that has an experimental version in `extras_testing` will get installed instead of that of `base`.
 
 Then install the RBD plugin from this repo: https://github.com/rposudnevskiy/RBDSR
+
+# What's next?
 You can follow this discussion about build an open driver for XCP 7.6 here: https://github.com/xcp-ng-rpms/qemu-dp/issues/5
 
 
