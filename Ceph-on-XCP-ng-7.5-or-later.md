@@ -15,8 +15,8 @@ The first one is EPEL:
 ```
 yum install epel-release -y --enablerepo=extras
 ```
-Remember to disable EPEL (which is turned on after installation).
-Because EPEL will conflict with XCP upgrade scripts.
+> **WARNING**: Remember to disable EPEL (which is automatically turned on after installation).
+> Because EPEL will conflict with XCP upgrade scripts.
 
 Install Ceph Release Repo
 =========================
@@ -38,14 +38,12 @@ yum yum-plugin-priorities --enablerepo='base,extras'
 
 Install the Ceph packages needed:
 ```
-# yum install ceph-common --enablerepo='base,extras,epel,centos-release-ceph-{version}'
-
-yum install ceph-common --enablerepo='base,extras,epel,centos-release-ceph-nautilus'
+yum install ceph-common --enablerepo='base,extras,epel'
 ```
 
 Choose your connection mode Ceph
 ================================
-Warning: Ceph is not yet supported at it's best.
+> Warning: Ceph is not yet supported at it's best.
 Currently there are many concurrent solution in order to plugin.
 No one of theme are fully tested.
 
