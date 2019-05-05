@@ -56,8 +56,8 @@ XCP-ng Windows Guest Tools are currently only available as a beta version.
 | Windows                                                                | PV-Drivers | Management Agent | VSS-Driver | Comment                                | Tested by / at |
 | :---                                                                   |   :---:    |   :---:          |   :---:    | :---                                   | :---
 | Windows Server 2016<br>(1607, Build 14393.2273, German locale)         | Working    | Working          | ? | https://github.com/xcp-ng/xcp/issues/87 | [borzel](https://github.com/borzel), 19.11.2018 |
-| Windows Server 2019 Core<br>(LTSC, Build 10.0.17763.0, French locale)         | Working    | Working          | Probably (VSS state OK) | [Testing results on the forum (Desktop Experience)](https://xcp-ng.org/forum/topic/636/beta-release-xcp-ng-windows-client-tools-8-2-1-beta1/41) | [ruskofd](https://github.com/ruskofd), 05.05.2019 |
-| Windows Server 2019 Desktop Experience<br>(LTSC, Build 10.0.17763.0 French locale)         | Working    | Working          | Probably (VSS state OK) | [Testing results on the forum (Core)](https://xcp-ng.org/forum/topic/636/beta-release-xcp-ng-windows-client-tools-8-2-1-beta1/39) | [ruskofd](https://github.com/ruskofd), 04.05.2019 |
+| Windows Server 2019 Core<br>(LTSC, Build 10.0.17763.0, French locale)         | Working    | Working          | Probably (VSS state OK) | [Testing results on the forum (Core)](https://xcp-ng.org/forum/topic/636/beta-release-xcp-ng-windows-client-tools-8-2-1-beta1/41) | [ruskofd](https://github.com/ruskofd), 05.05.2019 |
+| Windows Server 2019 Desktop Experience<br>(LTSC, Build 10.0.17763.0 French locale)         | Working    | Working          | Probably (VSS state OK) | [Testing results on the forum (Desktop Experience)](https://xcp-ng.org/forum/topic/636/beta-release-xcp-ng-windows-client-tools-8-2-1-beta1/39) | [ruskofd](https://github.com/ruskofd), 04.05.2019 |
 | Windows XP                                                             |     -      |       -          |    -       | Not Supported                          |
 
 ## Status of 8.2.2
