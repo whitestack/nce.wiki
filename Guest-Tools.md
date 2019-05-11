@@ -62,7 +62,9 @@ XCP-ng Windows Guest Tools are currently only available as a beta version.
 
 ## Status of 8.2.2
 
-We pre-released 8.2.2-RC1 and 8.2.2-RC2, but these drivers are not ready and also not released by the Linux Foundation. We took the pre-releases down to avoid confusion.
+~We pre-released 8.2.2-RC1 and 8.2.2-RC2, but these drivers are not ready and also not released by the Linux Foundation. We took the pre-releases down to avoid confusion.~
+
+comming soon ...
 
 ## Installing on fresh installed Windows
 
