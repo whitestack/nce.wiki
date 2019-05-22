@@ -36,10 +36,14 @@ Install the yum-plugin-priority:
 yum install yum-plugin-priorities --enablerepo='base'
 ```
 
+**Note from the release manager (stormi)**: I do not advise installing yum-plugin-priorities in dom0, due to possible upgrade issues in the future. It would be good to test whether the procedure really needs this step.
+
 Install the Ceph packages needed:
 ```
 yum install ceph-common --enablerepo='base,extras,epel'
 ```
+
+**Note from stormi, still**: make sure this doesn't overwrite existing libs or packages from original dom0.
 
 Choose your connection mode Ceph
 ================================
