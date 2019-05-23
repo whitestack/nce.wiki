@@ -7,6 +7,8 @@ This is experimental, use at your own risks!
 ## Limitations
 It is not yet possible to import, migrate or export a VDI to/from a ZFS SR.
 
+But there is also a [Workaround of the Limitations](#workaround-of-the-limitations).
+
 ## ZFS Knowledge
 
 * Wikipedia: https://en.wikipedia.org/wiki/ZFS
@@ -101,6 +103,49 @@ Run the above `yum install` commands again after every [[system update|Updates h
 ## System upgrades
 [[System upgrades|Upgrade Howto]] through the installation ISO image will not retain the changes made on the system.
 [[System upgrades|Upgrade Howto]] using `yum` will retain them, but will create no backup.
+
+## Workaround of the Limitations
+As a workaround you can do a "stacked" setup with `ext4` ontop of a `ZVOL`. Here we show the creation of a file SR, because the EXT3 SR or EXT4 SR has an additional LVM-Layer between. But you could also use them as well :-)
+
+1) Create ZVOL (use 128k sector size to get best performance!)
+
+```
+zfs create -b 128k -V 100G testpool/ext4-ontop-zfs
+```
+
+Hint: In default zfs creates ZVOLs with 8K sector size. This was intended for RAW use in database applications, but doesn't perform with a filesystem ontop. 
+
+2) Format `ZVOL` with `ext4`
+```
+mkfs.ext4 /dev/zvol/testpool/ext4-ontop-zfs
+```
+
+3) Create the mountpoint
+```
+mkdir /srv/ext4-ontop-zfs
+```
+
+4) Mount it
+```
+mount /dev/zvol/testpool/ext4-ontop-zfs /srv/ext4-ontop-zfs
+```
+
+5) (optional) add the mount information to `/etc/fstab`
+```
+/dev/zvol/testpool/ext4-ontop-zfs /srv/ext4-ontop-zfs ext4 noatime,nodiratime 0 0
+```
+
+6) create a subfolder in the mounted ext4 filsystem (because the 'file' SR can not be created in the root of a filesystem)
+```
+mkdir /srv/ext4-ontop-zfs/SR
+```
+
+7) create the file SR
+```
+xe sr-create name-label=zfs-ext4 type=file shared=false device-config:location=/srv/zfs-ontop-ext4/SR host-uuid=XXXXXXXXXXXX
+```
+
+8.) Enjoy your supercool local ZFS storage!
 
 ## ZFS module parameter
 
