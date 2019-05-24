@@ -4,7 +4,7 @@ We introduced experimental ZFS support in XCP-ng 7.5. This page documents how to
 
 This is experimental, use at your own risks!
 
-## Limitations
+## Limitations (only until XCP-ng 7.6 / ZoL v0.7)
 It is not yet possible to import, migrate or export a VDI to/from a ZFS SR.
 
 But there is also a [Workaround of the Limitations](#workaround-of-the-limitations).
