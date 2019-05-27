@@ -1,5 +1,7 @@
 # XCP-ng Server
 
+## Log files 
+
 Like in other linux/unix systems the logfiles are located in `/var/log`
 
 ### General log
@@ -24,6 +26,16 @@ All kernel logs since last boot: type `dmesg`.
 `/var/log/installer/`
 
 The main log file is `/var/log/installer/install-log`
+
+## Produce a status report
+
+To help someone else identify an issue or reproduce a bug, you can generate a full status report containing all log files, details about your configuration and more.
+
+```
+xen-bugtool  --yestoall
+```
+
+Then upload the resulting archive somewhere. It may contain sensitive information about your setup, so it may be better to upload it to a private area and give the link only to those you trust to analyze it.
 
 # XCP-ng Center
 
