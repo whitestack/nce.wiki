@@ -116,3 +116,9 @@ and
 - compare speed of write/read of disks in the old and in the new release
 - compare speed of interfaces in the old and in the new release
 - (add more here...)
+
+# VM Export / Import
+* Export using ZSTD compression
+* Import using ZSTD compression
+* Export using gzip compression
+* Import using gzip compression
