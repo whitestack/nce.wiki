@@ -23,6 +23,12 @@ Give priority to tests on actual hardware, but if you don't have any hardware av
 - [check your logs](https://github.com/xcp-ng/xcp/wiki/Logfiles) for uncommon info or warnings.
 - (add more here...)
 
+# Installer
+* installation, upgrade
+* net-install with GPG check on
+* installation with answer file
+* compatibility with driver disks from Citrix?
+
 # Live migration tests
 Live migration needs to be tested, with or without storage motion (ie. moving the VM disk data to another storage repository). It is both a very important feature and something that can break in subtle ways, especially across different versions of XenServer or XCP-ng.
 
