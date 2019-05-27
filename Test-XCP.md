@@ -122,3 +122,11 @@ and
 * Import using ZSTD compression
 * Export using gzip compression
 * Import using gzip compression
+
+# Guest tools and drivers
+* Linux VM created on an older pool, with older guest tools not updated
+* Update existing Linux guest tools
+* Installation of guest tools on new Linux VM
+* Windows VM from an upgraded pool, with older guest drivers not updated
+* Update existing Windows guest drivers
+* Installation of guest drivers on new Windows VM
