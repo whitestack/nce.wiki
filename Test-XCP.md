@@ -33,20 +33,30 @@ Mixed combinations of:
 * PV linux
 * (PV-)HVM Windows
 * ...
+
 and
+
 * VMs created in older releases and carried over several upgrades
 * recent VMs
 * VMs imported from other hypervisors
+
 and
+
 * very small VMs
 * large VMs
+
 and
-* VMs with high CPU / memory / I/O usage (can be done on linux using various options of the `stress` command). Example to be adapted and modified: `
+
+* VMs with high CPU / memory / I/O usage (can be done on linux using various options of the `stress` command). Example to be adapted and modified: `stress --io 4 --hdd 2 --vm 6 --vm-keep --vm-bytes 1000M`
+
 and
+
 * live migration using a shared repository (no storage migration)
 * live migration with storage migration using local storage repositories
 * live migration with storage migration using network repositories (or network to local / local to network)
+
 and
+
 * migration withing a pool
 * cross-pool migration, same versions
 * migration from earlier releases, during pool upgrade (see below)
@@ -78,18 +88,26 @@ Mixed combinations of:
 * PV linux
 * (PV-)HVM Windows
 * ...
+
 and
+
 * VMs created in older releases and carried over several upgrades
 * recent VMs
 * VMs imported from other hypervisors
+
 and
+
 * very small VMs
 * large VMs
+
 and
+
 * local storage to local storage
 * local storage to network storage and conversely
 * network storage to network storage
+
 and
+
 * migration withing a pool
 * cross-pool migration, same versions
 * migration from earlier releases, cross-pool
