@@ -3,7 +3,7 @@ pfSense works great in a VM, but there are a few extra steps that need to be tak
 * When creating the VM, choose the `other install media` VM template
 * Continue through the pfSense installer like normal
 
-Now that you have a pfSense VM running, we need to install guest utilities and tell them to run on boot. First, use Xen Orchestra or XCP-NG Center to mount the `guest-tools.iso` image in the VM. Now SSH (or other CLI method) to the pfSense VM and perform the following:
+Now that you have a pfSense VM running, we need to install guest utilities and tell them to run on boot. SSH (or other CLI method) to the pfSense VM and perform the following:
 
 ```
 pkg install xe-guest-utilities
