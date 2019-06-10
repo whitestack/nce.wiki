@@ -40,6 +40,7 @@ This is a community-contributed wiki that anyone with a github account can modif
     * **Update** an existing system, apply patches: [[Updates Howto]]
     * **Upgrade** to a newer release of XCP-ng or from XenServer: [[Upgrade Howto]]
 * After Installation:
+    * [[Backup!! Metadata Backup!!|Backup]]
     * [[Create an ISO Repository]] (A place for ISO-Images)
     * Migrate from another hypervisor (VMware, HyperV...): [[Hypervisor Migration Howto]]
     * [[Useful additional packages for XCP-ng]]
