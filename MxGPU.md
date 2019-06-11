@@ -1,4 +1,4 @@
-# How to get AMD S7150x2 working in XCP-NG 7.6
+# How to get AMD MxGPU working in XCP-NG 7.6
 
 Enable SR-IOV in the server's BIOS
 
@@ -21,7 +21,8 @@ Assign an MxGPU to the VM from the VM properties page.  Go to the GPU section.  
 Start the VM and log into the guest OS and load the appropriate guest driver from AMD's Drivers & Support page.
 
 
-
+Known working cards
+* S7150x2
 
 
 
