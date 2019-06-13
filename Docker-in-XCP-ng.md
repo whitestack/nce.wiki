@@ -98,6 +98,8 @@ You need to have this installed inside the VM:
 * openssh-server
 * ncat
 
+You also have to have the Xen guest tools to be installed.
+
 For Debian/Ubuntu like distro: `apt-get install docker.io openssh-server nmap`. For RHEL and derived (CentOS...): `yum install docker openssh-server nmap-ncat`.
 
 To use Docker as non-root, please add the user you want inside the "Docker" group, eg with: `sudo usermod -aG docker $(whoami)`
