@@ -30,6 +30,22 @@ The problem we face with this solution is that, at least in pfSense, the xn driv
 
 Anyway, the first step is to modify the MTU setting of the **pif** that is carrying your tagged vlans into the xcp-ng server from 1500 to 1504.  The extra 4 bytes is, of course, the size of the vlan tagging within each frame.  **Warning:** You're going to have to detach or shutdown any vms that are currently using this interface.  For this example, let's say it's `eth1` that is the pif carrying all our tagged traffic.
 
+
+***
+
+1.) List all your networks
+```
+xe network-list
+```
+2.) Set MTU on the relevant network(s)
+```
+xe network-param-set uuid=xxx MTU=1504
+```
+3.) Reboot your XCP-ng host to apply the MTU change on the physical network cards
+
+***
+
+
 Once this is done, attach a new vif to your pfSense vm and select `eth1` as the network.  This will attach the vlan trunk to pfSense.  Boot up pfSense and disable tx offloading, etc. on the vif, reboot as necessary then login to pfSense.
 
 Configure the interace within pfSense by also increasing the MTU value to 1504.  Again, the xn driver does not support vlan tagging, so we have to deal with it ourselves.  **NOTE:** You only increase the MTU on the **parent interface** only in both xcp-ng **and** pfSense.  The MTU for vlans will always be 1500.
