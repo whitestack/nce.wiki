@@ -51,7 +51,7 @@ XCP-ng Windows Guest Tools are currently only available as a beta version.
 
 **Download**: https://github.com/xcp-ng/win-pv-drivers/releases
 
-## Status of 8.2.1-beta1
+## State of 8.2.1-beta1
 
 | Windows                                                                | PV-Drivers | Management Agent | VSS-Driver | Comment                                | Tested by / at |
 | :---                                                                   |   :---:    |   :---:          |   :---:    | :---                                   | :---
@@ -60,11 +60,16 @@ XCP-ng Windows Guest Tools are currently only available as a beta version.
 | Windows Server 2019 Desktop Experience<br>(LTSC, Build 10.0.17763.0 French locale)         | Working    | Working          | Probably (VSS state OK) | [Testing results on the forum (Desktop Experience)](https://xcp-ng.org/forum/topic/636/beta-release-xcp-ng-windows-client-tools-8-2-1-beta1/39) | [ruskofd](https://github.com/ruskofd), 04.05.2019 |
 | Windows XP                                                             |     -      |       -          |    -       | Not Supported                          |
 
-## Status of 8.2.2
+## State of 8.2.2-beta
 
-~We pre-released 8.2.2-RC1 and 8.2.2-RC2, but these drivers are not ready and also not released by the Linux Foundation. We took the pre-releases down to avoid confusion.~
+Download: https://github.com/xcp-ng/win-pv-drivers/releases/tag/v8.2.2-beta
 
-comming soon ...
+
+| Windows                                                                | PV-Drivers | Management Agent | VSS-Driver | Comment                                | Tested by / at |
+| :---                                                                   |   :---:    |   :---:          |   :---:    | :---                                   | :---
+| Windows 10 Pro x64<br>(1803, Build 17134.112, German locale)         | Working    | Working          | ? | | [borzel](https://github.com/borzel), 27.06.2019 |
+| Windows XP                                                             |     -      |       -          |    -       | Not Supported                          |
+
 
 ## Installing on fresh installed Windows
 
