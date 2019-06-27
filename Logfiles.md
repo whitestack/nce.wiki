@@ -37,6 +37,12 @@ xen-bugtool  --yestoall
 
 Then upload the resulting archive somewhere. It may contain sensitive information about your setup, so it may be better to upload it to a private area and give the link only to those you trust to analyze it.
 
+# During installation
+
+You can reach a shell with ALT+F2 (or ALT+RIGHT) and a logs console with ALT+F3 (or ALT+RIGHT twice).
+
+Full installation log can be read with `view /tmp/install-log`.
+
 # XCP-ng Center
 
 You can display the logfiles via menu `Help` -> `View XCP-ng Center Log Files`.
