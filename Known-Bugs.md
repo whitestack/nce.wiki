@@ -1,11 +1,12 @@
-# XCP-ng 7.5 and 7.6
+As every hand-updated list, this list below can quickly become obsolete or incomplete, so also check this: https://github.com/xcp-ng/xcp/issues
 
-* We are currently investigating an issue about live migration that affects XCP-ng 7.5 and 7.6, especially when the VM is under important load: https://github.com/xcp-ng/xcp/issues/72
+## Cross-pool live migration from XenServer < 7.1
 
-# XCP-ng 7.4.1 and newer
+Live migrating a VM from an old XenServer can sometimes end with an error, with the following consequences:
+* The VM reboots
+* It gets duplicated: the same VM uuid (and usually its VDIs too) is present both on the sender and the receiver host. Remove it from the receiver host.
 
-* AMD IOMMU support may not work, it will be fixed in 7.6 (https://xcp-ng.org/forum/topic/269/amd-apu-as-gpu)
+Would require a hotfix to the old XenServer, but since those versions are not supported anymore, Citrix won't develop one.
 
-# XCP-ng Center 7.4.0 and newer
+Reference: https://bugs.xenserver.org/browse/XSO-938
 
-* no help files (https://github.com/xcp-ng/xenadmin/issues/20)
