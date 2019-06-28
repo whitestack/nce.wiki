@@ -10,6 +10,12 @@ Would require a hotfix to the old XenServer, but since those versions are not su
 
 Reference: https://bugs.xenserver.org/browse/XSO-938
 
+## Dell servers do not get the best partitioning
+
+Due to the presence of the diagnostic partition on Dell servers, the installer does not create all partitions, so for example there's no dedicated /var/log partition (side-effect: log rotation switches to aggressive mode, so old logs are deleted quickly, sometimes even the same day!).
+
+Reference: https://github.com/xcp-ng/xcp/issues/149
+
 ## XCP-ng Center 7.4.0 and newer
 
 No help files (https://github.com/xcp-ng/xenadmin/issues/20)
