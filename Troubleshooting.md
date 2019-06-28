@@ -17,7 +17,7 @@ Here is our handy **3-Step-Guide**:
 
 ## The 1-Step-Guide
 
-If you have subscribed to Pro support[Pro support](https://xcp-ng.com/), well, don't hesitate to use it!
+If you have subscribed to [Pro support](https://xcp-ng.com/), well, don't hesitate to use it!
 
 # Topics
 
