@@ -10,7 +10,7 @@ Here is our handy **3-Step-Guide**:
     * :factory: Infrastructure
     * :newspaper_roll: Logfiles
     * :tv: Screenshots
-    * :stop_sign: Errormessages
+    * :stop_sign: Error messages
 3. Share your solution ([forum](https://xcp-ng.org/forum), [wiki](https://github.com/xcp-ng/xcp/wiki)) - others can benefit from your experience.
     * And we are therefore officially proud of you! :heart: 
 
