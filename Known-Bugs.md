@@ -16,6 +16,18 @@ Due to the presence of the diagnostic partition on Dell servers, the installer d
 
 Reference: https://github.com/xcp-ng/xcp/issues/149
 
+## Installation on software RAID may fail on previously used disks
+
+Sometimes the presence of old `mdadm` metadata on the disks cause the installer to fail creating the software RAID. Zeroing the disks fixes it.
+
+Reference: https://github.com/xcp-ng/xcp/issues/107
+
+## Installer crashes on some hardware with AMD Ryzen APUs
+
+The installer for XCP-ng 8.0 gives an error on some hardware. Reducing the maximum amount of memory allocated to the installer workarounds it.
+
+Reference: https://github.com/xcp-ng/xcp/issues/206
+
 ## XCP-ng Center 7.4.0 and newer
 
 No help files (https://github.com/xcp-ng/xenadmin/issues/20)
