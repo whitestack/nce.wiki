@@ -10,3 +10,6 @@ Would require a hotfix to the old XenServer, but since those versions are not su
 
 Reference: https://bugs.xenserver.org/browse/XSO-938
 
+## XCP-ng Center 7.4.0 and newer
+
+No help files (https://github.com/xcp-ng/xenadmin/issues/20)
