@@ -1,5 +1,6 @@
 # General
 
+## The 3-Step-Guide
 Here is our handy **3-Step-Guide**:
 
 1. Check the [Logfiles](https://github.com/xcp-ng/xcp/wiki/Logfiles). Check your settings. [Read below](#topics)... if you already did, proceed to Step 2.
@@ -13,6 +14,10 @@ Here is our handy **3-Step-Guide**:
     * :stop_sign: Error messages
 3. Share your solution ([forum](https://xcp-ng.org/forum), [wiki](https://github.com/xcp-ng/xcp/wiki)) - others can benefit from your experience.
     * And we are therefore officially proud of you! :heart: 
+
+## The 1-Step-Guide
+
+If you have subscribed to Pro support[Pro support](https://xcp-ng.com/), well, don't hesitate to use it!
 
 # Topics
 
