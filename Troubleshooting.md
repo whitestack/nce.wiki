@@ -94,13 +94,10 @@ The PIF UUID can be found by executing:
 ### I got the error message "Windows Management Agent failed to install" directly after installing it
 
 #### Cause
-~~The PV-Drivers you installed are not loaded yet. This is normal. You have to restart your Windows to do so. But we don't know yet why this error message apears.~~
-
-There was a issue with the installing of the drivers certificate, so the drivers did not load silently. Resolved with version 8.2.2.200-RC1 and newer.
+There was a issue with the installing of the drivers certificate, so the drivers did not load silently.
 
 #### Solution
-Is still valid:
-Restart your Windows and login in as administrative user. Follow the next message boxes, sometimes you have to reboot up to 3 times.
+Resolved with version 8.2.2.200-RC1 and newer.
 
 ***
 
@@ -124,31 +121,24 @@ Resolved with version 8.2.2.200-RC1 and newer.
 
 ### Upgrading from XenTools 6.x to XCP-ng-Client-Tools-for-Windows-8.2.1-beta1 and get the error message "Windows Management Agent failed to install" directly after installing it
 
-There was a issue with the installing of the drivers certificate, so the drivers did not load silently. Resolved with version 8.2.2.200-RC1 and newer.
-
 #### Cause and solution: 
 
-1. To upgrade XenTools 6.x to XCP-ng Client Tools, no need to uninstall or do manual driver clean up. 
-2. Run XCP-ng-Client-Tools-for-Windows-8.2.1-beta1\Setup.exe As Administrator, it will be reported with the error message "Windows Management Agent failed to install".
-3. Reboot
-4. Fire the install agent service
-    * restart the service `InstallAgent` / `XCP-ng Installation and Update Agent` via taskmanager
-    * OR start `cmd` in administrative mode:
-        * `net stop InstallAgent`
-        * `net start InstallAgent`
-6. Tick Trust Vates, Install and Reboot
-7. Run XCP-ng-Client-Tools-for-Windows-8.2.1-beta1\Setup.exe again As Administrator then click repair then reboot.
+There was a issue with the installing of the drivers certificate, so the drivers did not load silently. 
 
-Virtualization state will be shown as I/O optimized and Management Agent installed.
+Resolved with version 8.2.2.200-RC1 and newer.
 
 ***
 
 ### I installed the Client Tools. XCP-ng Center says that I/O is optimized but my network card is not (correct) installed and the Management Agent is (also) not working.
 
 ##### Cause
-???
 
-#### Possible Solution
+There was a issue with the installing of the drivers certificate, so the drivers did not load silently. 
+
+#### Possible Solutions
+
+* Resolved with version 8.2.2.200-RC1 and newer.
+
 * Clean your system from `Citrix Client Tools` _AND_ `XCP-ng Client Tools` to create a clean state.
 * Then install the Client Tools from scratch.
 
