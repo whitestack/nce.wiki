@@ -54,7 +54,7 @@ The likeliness for the installation to work correctly will depend on how far tho
 | Windows                                                                | PV-Drivers | Management Agent | VSS-Driver | Comment                                | Tested by / at |
 | :---                                                                   |   :---:    |   :---:          |   :---:    | :---                                   | :---
 | Windows 10 Pro x64<br>(1803, Build 17134.112, German locale)         | Working    | Working          | ? | | [borzel](https://github.com/borzel), 27.06.2019 |
-| Windows XP                                                             |     -      |       -          |    -       | Not Supported  
+| Windows XP                                                             |     -      |       -          |    -       | Not Supported                          |
 
 
 ## State of 8.2.1-beta1
@@ -65,8 +65,6 @@ The likeliness for the installation to work correctly will depend on how far tho
 | Windows Server 2019 Core<br>(LTSC, Build 10.0.17763.0, French locale)         | Working    | Working          | Probably (VSS state OK) | [Testing results on the forum (Core)](https://xcp-ng.org/forum/topic/636/beta-release-xcp-ng-windows-client-tools-8-2-1-beta1/41) | [ruskofd](https://github.com/ruskofd), 05.05.2019 |
 | Windows Server 2019 Desktop Experience<br>(LTSC, Build 10.0.17763.0 French locale)         | Working    | Working          | Probably (VSS state OK) | [Testing results on the forum (Desktop Experience)](https://xcp-ng.org/forum/topic/636/beta-release-xcp-ng-windows-client-tools-8-2-1-beta1/39) | [ruskofd](https://github.com/ruskofd), 04.05.2019 |
 | Windows XP                                                             |     -      |       -          |    -       | Not Supported                          |
-
-                        |
 
 
 ## Installing on fresh installed Windows
