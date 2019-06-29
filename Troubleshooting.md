@@ -129,17 +129,15 @@ There was a issue with the installing of the drivers certificate, so the drivers
 #### Cause and solution: 
 
 1. To upgrade XenTools 6.x to XCP-ng Client Tools, no need to uninstall or do manual driver clean up. 
-
 2. Run XCP-ng-Client-Tools-for-Windows-8.2.1-beta1\Setup.exe As Administrator, it will be reported with the error message "Windows Management Agent failed to install".
-    
 3. Reboot
-  
-4. Start `CMD` in administrative mode,
-   * `cd C:\Program Files\XCP-ng\XenTools`
-   * `InstallAgent.exe DEFAULT`
-
-5. Tick Trust Vates, Install and Reboot
-6. Run XCP-ng-Client-Tools-for-Windows-8.2.1-beta1\Setup.exe again As Administrator then click repair then reboot.
+4. Fire the install agent service
+    * restart the service `InstallAgent` / `XCP-ng Installation and Update Agent` via taskmanager
+    * OR start `cmd` in administrative mode:
+        * `net stop InstallAgent`
+        * `net start InstallAgent`
+6. Tick Trust Vates, Install and Reboot
+7. Run XCP-ng-Client-Tools-for-Windows-8.2.1-beta1\Setup.exe again As Administrator then click repair then reboot.
 
 Virtualization state will be shown as I/O optimized and Management Agent installed.
 
