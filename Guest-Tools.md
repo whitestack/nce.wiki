@@ -43,13 +43,19 @@ bash /mnt/Linux/install.sh -d rhel -m 7
 
 The likeliness for the installation to work correctly will depend on how far those distros differ from their "parent".
 
-# Windows Guest Tools
+# XCP-ng Windows Guest Tools (Release Candidate)
 
 ***See at the end of this page if you prefer to use the drivers from XenServer, which may be safer at this stage.***
 
-XCP-ng Windows Guest Tools are currently only available as a beta version.
-
 **Download**: https://github.com/xcp-ng/win-pv-drivers/releases
+
+## State of 8.2.2.200-RC1 (and 8.2.2-beta)
+
+| Windows                                                                | PV-Drivers | Management Agent | VSS-Driver | Comment                                | Tested by / at |
+| :---                                                                   |   :---:    |   :---:          |   :---:    | :---                                   | :---
+| Windows 10 Pro x64<br>(1803, Build 17134.112, German locale)         | Working    | Working          | ? | | [borzel](https://github.com/borzel), 27.06.2019 |
+| Windows XP                                                             |     -      |       -          |    -       | Not Supported  
+
 
 ## State of 8.2.1-beta1
 
@@ -60,15 +66,7 @@ XCP-ng Windows Guest Tools are currently only available as a beta version.
 | Windows Server 2019 Desktop Experience<br>(LTSC, Build 10.0.17763.0 French locale)         | Working    | Working          | Probably (VSS state OK) | [Testing results on the forum (Desktop Experience)](https://xcp-ng.org/forum/topic/636/beta-release-xcp-ng-windows-client-tools-8-2-1-beta1/39) | [ruskofd](https://github.com/ruskofd), 04.05.2019 |
 | Windows XP                                                             |     -      |       -          |    -       | Not Supported                          |
 
-## State of 8.2.2-beta
-
-Download: https://github.com/xcp-ng/win-pv-drivers/releases/tag/v8.2.2-beta
-
-
-| Windows                                                                | PV-Drivers | Management Agent | VSS-Driver | Comment                                | Tested by / at |
-| :---                                                                   |   :---:    |   :---:          |   :---:    | :---                                   | :---
-| Windows 10 Pro x64<br>(1803, Build 17134.112, German locale)         | Working    | Working          | ? | | [borzel](https://github.com/borzel), 27.06.2019 |
-| Windows XP                                                             |     -      |       -          |    -       | Not Supported                          |
+                        |
 
 
 ## Installing on fresh installed Windows
@@ -78,6 +76,10 @@ Download: https://github.com/xcp-ng/win-pv-drivers/releases/tag/v8.2.2-beta
 3. follow the install wizard
 
 **Note**: Restart can take a while if your windows is currently updating! Restart only occurs after windows has the updates finished.
+
+4. after restart one of two messages should pop up
+    * request for restart <- just restart!
+    * Management Agent installed successfull <- enjoy :-)
 
 ## Upgrade from Citrix :registered: XenServer :registered: client tools
 
