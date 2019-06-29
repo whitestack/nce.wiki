@@ -94,9 +94,12 @@ The PIF UUID can be found by executing:
 ### I got the error message "Windows Management Agent failed to install" directly after installing it
 
 #### Cause
-The PV-Drivers you installed are not loaded yet. This is normal. You have to restart your Windows to do so. But we don't know yet why this error message apears.
+~~The PV-Drivers you installed are not loaded yet. This is normal. You have to restart your Windows to do so. But we don't know yet why this error message apears.~~
+
+There was a issue with the installing of the drivers certificate, so the drivers did not load silently. Resolved with version 8.2.2.200-RC1 and newer.
 
 #### Solution
+Is still valid:
 Restart your Windows and login in as administrative user. Follow the next message boxes, sometimes you have to reboot up to 3 times.
 
 ***
@@ -113,16 +116,15 @@ Restart your Windows and login in as administrative user. Follow the next messag
 2. remove any leftover `XenServer` devices from device manager, also display hidden `XenServer` devices and remove them!
     * To show hidden devices in Device Manager: `View -> Show Hidden Devices`
 
-##### Cause b) ?!? (Don't know why the installer did not fire)
-* start `CMD` in administrative mode
-* cd to `C:\Program Files\XCP-ng\XenTools`
-* execute `InstallAgent.exe DEFAULT`
+##### Cause b) There was a issue with the installing of the drivers certificate, so the drivers did not load silently
 
-After that the drivers should install and a messagebox should request a reboot.
+Resolved with version 8.2.2.200-RC1 and newer.
 
 ***
 
 ### Upgrading from XenTools 6.x to XCP-ng-Client-Tools-for-Windows-8.2.1-beta1 and get the error message "Windows Management Agent failed to install" directly after installing it
+
+There was a issue with the installing of the drivers certificate, so the drivers did not load silently. Resolved with version 8.2.2.200-RC1 and newer.
 
 #### Cause and solution: 
 
