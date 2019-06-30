@@ -56,6 +56,7 @@ The likeliness for the installation to work correctly will depend on how far tho
 | Windows 10 Pro x64<br>(1803, Build 17134.112, German locale)         | Working    | Working          | ? | | [borzel](https://github.com/borzel), 27.06.2019 |
 | Windows 10 Pro x64<br>(1903, Build 18362.207, German locale)         | Working    | Working          | ? | | [borzel](https://github.com/borzel), 30.06.2019 |
 | Windows Server 2016 Standard (Desktop)<br>(1607, Build 14393.1884, German locale)| Working    | Working          | ? | | [borzel](https://github.com/borzel), 30.06.2019 |
+| Windows Server 2019 Standard (Core)<br>(1903, Build 10.0.18362, German locale)| Working    | Working          | ? | | [borzel](https://github.com/borzel), 30.06.2019 |
 | Windows XP                                                             |     -      |       -          |    -       | Not Supported                          |
 
 
