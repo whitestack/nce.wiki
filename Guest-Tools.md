@@ -54,6 +54,7 @@ The likeliness for the installation to work correctly will depend on how far tho
 | Windows                                                                | PV-Drivers | Management Agent | VSS-Driver | Comment                                | Tested by / at |
 | :---                                                                   |   :---:    |   :---:          |   :---:    | :---                                   | :---
 | Windows 10 Pro x64<br>(1803, Build 17134.112, German locale)         | Working    | Working          | ? | | [borzel](https://github.com/borzel), 27.06.2019 |
+| Windows 10 Pro x64<br>(1903, Build 18362.207, German locale)         | Working    | Working          | ? | | [borzel](https://github.com/borzel), 30.06.2019 |
 | Windows XP                                                             |     -      |       -          |    -       | Not Supported                          |
 
 
