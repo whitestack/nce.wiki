@@ -4,6 +4,12 @@
 
 You can report issues [here](https://github.com/xcp-ng/xcp/issues).
 
+# In XCP-ng 8.0
+
+No experimental kernel available for now.
+
+# In XCP-ng 7.6
+
 ## Kernel-exp (4.9)
 
 It's an experimental kernel made available for XCP-NG dom0 system 7.6. Current version is based on mainline 4.9.156 and applicable XS patches. With this kernel a bunch of [new features](https://kernelnewbies.org/Linux_4.9) can be available.
