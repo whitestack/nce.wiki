@@ -6,12 +6,12 @@ This is a draft/generic roadmap so far, things aren't sorted in any way, and the
 * Full Ceph support
 * VDI export with compression (including `zstd`)
 * Netdata listening on mgmt, in XCP-ng with [Xen metrics](https://github.com/netdata/netdata/pull/5660) (2019)
-* Netinstaller checking GPG (2019)
 
 ## Design/spec
 
 ## Done
 
+* Netinstaller checking GPG (2019)
 * `zstd` support for VM export/import (2019)
 * `xfs` local SR support SMAPIv1 (2019)
 * `ext4` local SR support SMAPIv1 (2019)
