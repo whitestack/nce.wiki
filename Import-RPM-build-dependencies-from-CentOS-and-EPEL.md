@@ -1,3 +1,6 @@
+**This page is now obsolete, but I'm keeping it in case it could be useful to someone**
+
+
 ## Build dependencies from CentOS and EPEL
 The source RPMs ISO provided by the Xenserver project is missing many needed build dependencies from CentOS and EPEL. 
 
