@@ -81,7 +81,6 @@ This is a community-contributed wiki that anyone with a github account can modif
 * [[Roadmap|https://github.com/xcp-ng/xcp/wiki/Roadmap]]
 * [[Development process tour]]
 * [[Git Repositories]]
-* [[RPMs Buildsystem]]
 * [[Mirrors]]
 ### HowTo / Concepts
 * [[How to (re)build a RPM package]]
