@@ -14,7 +14,7 @@ As usual in the Free Software world, we stand *on the shoulders of giants*:
 Let's first discuss the RPM repository structure and define stable and development releases. Then we'll see development and packaging aspects.
 
 ### XCP-ng's RPM repositories
-*The first release after XCP-ng 7.6 will see (or has seen) a new repository structure, which is what this section will cover. For the structure used in XCP-ng 7.5 and 7.6, see https://xcp-ng.org/forum/topic/185/structure-of-the-rpm-repositories.*
+*A new repository structure has been introduced with XCP-ng 8.0, which is what this section will cover. For the structure used in XCP-ng 7.5 and 7.6, see https://xcp-ng.org/forum/topic/185/structure-of-the-rpm-repositories.*
 
 First, the *goals* behind the RPM repository structure are:
 * Allow fast release of fixes to the maintained stable releases.
