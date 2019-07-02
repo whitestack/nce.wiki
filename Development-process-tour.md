@@ -19,7 +19,7 @@ Let's first discuss the RPM repository structure and define stable and developme
 First, the *goals* behind the RPM repository structure are:
 * Allow fast release of fixes to the maintained stable releases.
 * Allow users to test future updates before they are pushed to everyone, to help validate them.
-* Allow users to upgrade from an older XCP-ng to the latest release with a simple yum update.
+* Allow users to upgrade from an older XCP-ng to the latest release with a simple yum update (as long as we don't cross major release borders. 7.4 to 7.6 is supported. 7.6 to 8.0 isn't).
 * Have a place where additional packages from XCP-ng's core team or from the community can be made available even after the release.
 
 You can browse the repository structure at https://updates.xcp-ng.org/
