@@ -31,3 +31,18 @@ Reference: https://github.com/xcp-ng/xcp/issues/206
 ## XCP-ng Center 7.4.0 and newer
 
 No help files (https://github.com/xcp-ng/xenadmin/issues/20)
+
+## Boot process stalled between splash screen and xconsole in XCP-ng < 8.0
+
+Host boot process is stalled by 70 seconds between splash screen and xconsole. At that point some non critical messages from dmesg are shown e.g.:
+
+```
+mce: Unable to init device /dev/mcelog (rc: -16)
+systemd[1]: Failed to insert module 'autofs4'
+sd 0:1:0:0: [sda] No Caching mode page found
+sd 0:1:0:0: [sda] Assuming drive cache: write through
+```
+
+Stall is caused by a faulty `ntpdate.service`. If this bothers you too much, you can speed up the boot process by running `systemctl disable ntpdate.service` (`ntpd.service` is still enabled which should handle clock syncing).
+
+Reference: https://github.com/xcp-ng/xcp/issues/216
