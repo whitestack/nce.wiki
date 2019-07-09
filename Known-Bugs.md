@@ -1,5 +1,7 @@
 As every hand-updated list, this list below can quickly become obsolete or incomplete, so also check this: https://github.com/xcp-ng/xcp/issues
 
+Some hardware related issues are also described in [this page](https://github.com/xcp-ng/xcp/wiki/Hardware-Compatibility-List-(HCL)).
+
 ## Cross-pool live migration from XenServer < 7.1
 
 Live migrating a VM from an old XenServer can sometimes end with an error, with the following consequences:
