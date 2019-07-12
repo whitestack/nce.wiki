@@ -59,6 +59,8 @@ ca = ~/.koji/clientca.crt
 serverca = ~/.koji/serverca.crt
 ```
 
+In some cases, we've found that the configuration file in ~/.koji was not used. Solution: `cp ~/.koji /etc/koji.conf`.
+
 ### Test your connection
 `koji moshimoshi`. If it replies to you (in any language), then your connection to the server works.
 
