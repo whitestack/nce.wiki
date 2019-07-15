@@ -46,7 +46,7 @@ The likeliness for the installation to work correctly will depend on how far tho
 # Windows guest tools
 **(Do not modify this title: it is used in the guest tools ISO's README)**
 
-For Windows guests, you can either use the guest drivers and tools build by the XCP-ng community, or use the official XenServer/Citrix Hypervisor drivers which are compatible with XCP-ng.
+For Windows guests, you can either use the guest drivers and tools build by the XCP-ng community, or [use the official XenServer/Citrix Hypervisor drivers](https://github.com/xcp-ng/xcp/wiki/Guest-Tools#using-the-windows-guest-tools-from-citrix) which are compatible with XCP-ng.
 
 ## XCP-ng Windows Guest Tools
 Drivers built by the XCP-ng community.
