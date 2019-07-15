@@ -53,7 +53,7 @@ Drivers built by the XCP-ng community.
 
 **Download**: https://github.com/xcp-ng/win-pv-drivers/releases
 
-## State of 8.2.2.200-RC1 (and 8.2.2-beta)
+### State of 8.2.2.200-RC1 (and 8.2.2-beta)
 
 | Windows                                                                | PV-Drivers | Management Agent | VSS-Driver | Comment                                | Tested by / at |
 | :---                                                                   |   :---:    |   :---:          |   :---:    | :---                                   | :---
@@ -64,7 +64,7 @@ Drivers built by the XCP-ng community.
 | Windows XP                                                             |     -      |       -          |    -       | Not Supported                          |
 
 
-## State of 8.2.1-beta1
+### State of 8.2.1-beta1
 
 | Windows                                                                | PV-Drivers | Management Agent | VSS-Driver | Comment                                | Tested by / at |
 | :---                                                                   |   :---:    |   :---:          |   :---:    | :---                                   | :---
@@ -74,7 +74,7 @@ Drivers built by the XCP-ng community.
 | Windows XP                                                             |     -      |       -          |    -       | Not Supported                          |
 
 
-## Installing on fresh installed Windows
+### Installing on fresh installed Windows
 
 1. unpack the ZIP file
 2. start setup.exe
@@ -86,7 +86,7 @@ Drivers built by the XCP-ng community.
     * request for restart <- just restart!
     * Management Agent installed successfull <- enjoy :-)
 
-## Upgrade from Citrix :registered: XenServer :registered: client tools
+### Upgrade from Citrix :registered: XenServer :registered: client tools
 
 0. Make a snapshot so you can Rollback! Windows can get unstable/unbootable!
 1. Uninstall Citrix :registered: XenServer :registered: Clienttools
@@ -110,7 +110,7 @@ Drivers built by the XCP-ng community.
 
 **Note2**: Also have a look at our [Troubleshooting Guide - Windows PV-Tools](https://github.com/xcp-ng/xcp/wiki/Troubleshooting#windows-management-agent--windows-pv-tools)!
 
-# Using the Windows guest tools from Citrix
+## Using the Windows guest tools from Citrix
 
 Those are not included in the guest tools ISO distributed with XCP-ng for legal reasons.
 
