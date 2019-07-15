@@ -19,6 +19,7 @@ With limited possibilities:
 * create a new VM from CentOS 7 template with minimum 2 vCPU and 4GB RAM
 * change disk size to 100GB
 * enable nested virtualisation with the special command on CLI: `xe vm-param-set uuid=<UUID> platform:exp-nested-hvm=true`
+* default NIC type of realtek may create stability issue for nested XCP-NG, change it to intel e1000 : `xe vm-param-set uuid=<UUID> platform:nic_type="e1000"`
 * install/use it like normal :-)
 
 ## Nested XCP-ng using VMware (ESXi and Workstation)
@@ -189,7 +190,6 @@ The VM settings :
 Finally, install/use XCP-ng !
 
 ![XOA on KVM](http://image.noelshack.com/fichiers/2018/44/7/1541350058-xoa.png)
-
 
 
 
