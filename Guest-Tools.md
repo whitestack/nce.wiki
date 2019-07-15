@@ -43,9 +43,13 @@ bash /mnt/Linux/install.sh -d rhel -m 7
 
 The likeliness for the installation to work correctly will depend on how far those distros differ from their "parent".
 
-# XCP-ng Windows Guest Tools (Release Candidate)
+# Windows guest tools
+**(Do not modify this title: it is used in the guest tools ISO's README)**
 
-***See at the end of this page if you prefer to use the drivers from XenServer, which may be safer at this stage.***
+For Windows guests, you can either use the guest drivers and tools build by the XCP-ng community, or use the official XenServer/Citrix Hypervisor drivers which are compatible with XCP-ng.
+
+## XCP-ng Windows Guest Tools
+Drivers built by the XCP-ng community.
 
 **Download**: https://github.com/xcp-ng/win-pv-drivers/releases
 
@@ -110,8 +114,8 @@ The likeliness for the installation to work correctly will depend on how far tho
 
 Those are not included in the guest tools ISO distributed with XCP-ng for legal reasons.
 
-If you are using Xen Orchestra, you can switch the "Windows Update tools" advanced parameter on from the "Advanced" tab of the VM view. This will allow you to install the tools directly from Windows Updates. Reported to work best with Windows systems whose locale is `en_US`.
+If you are using Xen Orchestra, you can switch the "Windows Update tools" advanced parameter on from the "Advanced" tab of the VM view. This will allow you to install the tools directly from Windows Updates. Currently only works with Windows systems whose locale is `en_US` (see this [upstream bug report](https://bugs.xenserver.org/browse/XSO-951)).
 
-You can also extract the guest tools ISO from an existing XenServer installation (in `/opt/xensource/packages/iso/`)  or from XenServer's installation CD: it is inside the `xenserver-pv-tools` RPM that most good archiver tools are able to extract.
+You can also extract the guest tools ISO from an existing XenServer host (in `/opt/xensource/packages/iso/`) or from XenServer's installation CD: it is inside the `xenserver-pv-tools` RPM that most good archiver tools are able to extract.
 
 ***
