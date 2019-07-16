@@ -2,6 +2,8 @@ This page details how to keep your XCP-ng system updated (bug fixes and security
 
 Note: if you are running XCP-ng 7.5 or 7.6, please read the last section carefully.
 
+# General information
+
 ## Support cycle
 We maintain two releases in parallel:
 * The latest release (currently `7.6`).
@@ -22,6 +24,17 @@ In any case, installing extra packages from outside the XCP-ng repositories can 
 * install only packages that are known not to have any adverse effect on XCP-ng (when in doubt, [ask on the forum](https://xcp-ng.org/forum/));
 * check the dependencies pulled by such packages: they must not overwrite existing packages in XCP-ng;
 * know that you are doing it at your own risk and be prepared to fix any issues that would arise, especially unforeseen upgrade issues (we can't test upgrade scenarios where unknown packages are installed on the system).
+
+## Get information about the updates
+
+Every update is first tested and discussed on [this forum thread](https://xcp-ng.org/forum/topic/365/updates-announcements-and-testing), which we highly recommend to subscribe to (activate e-mail notifications in your forum settings if you want to be notified of new messages). You will thus know about coming updates in advance and be able to help us validate them. Sometimes updates are delayed because of lack of feedback there.
+
+Important updates - especially security updates - are announced [on the blog](https://xcp-ng.org/blog/) and the most important ones are also announced through [the newsletter](https://xcp-ng.us13.list-manage.com/subscribe?u=f1ab72021fb8816f4d5e72773&id=4d17393549).
+
+A comprehensive list of updates with the ability to see the RPM changelogs is available on our build system's web interface:
+* [Update for XCP-ng 7.6](https://koji.xcp-ng.org/builds?inherited=0&tagID=19&order=-build_id&latest=1)
+
+# How to apply the updates
 
 ## From command line
 Simply run this on each server, starting with the pool master:
