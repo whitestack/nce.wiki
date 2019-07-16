@@ -70,7 +70,7 @@ See below "When to reboot?".
 ### 1. Check prerequisites and precautions above
 
 ### 2. Install the updates
-Xen Orchestra can install the patches to all the servers in your pools at once.
+Xen Orchestra can install the patches to all the servers in a pool at once.
 [See this blog post](https://xen-orchestra.com/blog/xcp-ng-updates-from-xen-orchestra/#updatesviaxenorchestra).
 
 ### 3. Restart the XAPI toolstack on every host
