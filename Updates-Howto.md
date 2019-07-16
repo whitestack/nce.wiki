@@ -41,30 +41,47 @@ A comprehensive list of updates is available on our build system's web interface
 * Avoid applying updates while XAPI tasks are running (`xe task-list`).
 * Some updates may probe SCSI devices. If your devices are sensitive to that kind of thing, plug them off before updating (see [this unfortunate story](https://github.com/xcp-ng/xcp/issues/232) of dead tape robots).
 * As a precaution, it may be a good idea to disconnect passed-through devices before applying the update.
+* If a reboot is required and you want to avoid downtime, you will probably move your VMs from host to host. One common mistake (favoured by the default values in some VM templates) is to give a VM a very low dynamic minimum for RAM. XCP-ng will reduce the available RAM to that minimum during the live migration. If the limit is too low, this may lead to killed processes or even a dead system inside the VM due to the memory pressure, thus requiring a reboot.
 
 # How to apply the updates
 
 ## From command line
-Simply run this on each server, starting with the pool master:
+
+### Install the updates
+Run this on each server, starting with the pool master:
 ```
 yum update
 ```
-
-Then either reboot the host or restart the XAPI toolstack (see below "When to reboot?").
-
 /!\ Do not run this from an interactive shell directly started from the XCP-ng console (XSConsole). If the updates include an updated `xsconsole` package, the console will be automatically restarted, thus killing the `yum` process in the middle of the update and [leaving the RPM database in an inconsistent state](https://github.com/xenserver/xsconsole/issues/12). Better run it from an ssh session.
 
+### Restart the XAPI toolstack on every host
+```
+xe-toolstack-restart
+```
+This way some changes are taken into account without even rebooting. Even if you plan to reboot, it's good to do this first to avoid live migration issues that could happen in some cases during the update process. Start with the pool master. Check that no task is currently running (`xe task-list`) before restarting the toolstack. Any running task would be interrupted and cancelled.
+
+### Consider rebooting the hosts, starting with the pool master
+See below "When to reboot?".
+
 ## From Xen Orchestra
+
+### Install the updates
 Xen Orchestra can install the patches to all the servers in your pools at once.
 [See this blog post](https://xen-orchestra.com/blog/xcp-ng-updates-from-xen-orchestra/#updatesviaxenorchestra).
+
+### Restart the XAPI toolstack on every host
+As explained above in the *From command line* section.
+
+### Consider rebooting the hosts, starting with the pool master
+As a precaution, Xen Orchestra will current always tell you that a reboot is required. See below "When to reboot?" to decide whether you want to obey it or not.
 
 ## When to reboot?
 There is currently no way for XCP-ng to automatically tell you if a reboot is required.
 
 The safest way is to reboot everytime an update is installed (*pool master* **first**).
 
-Else base your decision on an educated guess. Look at the list of the updated packages (`yum update` always tells you) and then decide:
-* Was there a kernel update? If so, reboot. Those are usually security fixes that require a reboot.
+Else base your decision on an educated guess. Look at the list of the updated packages (`yum update` always tells you. If you missed it, see `/var/log/yum.log`) and then decide:
+* Was there a kernel update? Reboot. Those are usually security fixes that require a reboot.
 * Were `xen-hypervisor` and/or other `xen-*` packages updated? Reboot too.
 * Other low-level packages may require a reboot too, for example `glibc`.
 * If you don't reboot, check that no task is currently running and restart the XAPI toolstack (`xe-toolstack-restart`).
