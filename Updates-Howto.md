@@ -31,7 +31,7 @@ Every update is first tested and discussed on [this forum thread](https://xcp-ng
 
 Important updates - especially security updates - are announced [on the blog](https://xcp-ng.org/blog/) and the most important ones are also announced through [the newsletter](https://xcp-ng.us13.list-manage.com/subscribe?u=f1ab72021fb8816f4d5e72773&id=4d17393549).
 
-A comprehensive list of updates is available on our build system's web interface. Click the package names for details.
+A comprehensive list of updates is available on our build system's web interface. Click the package names for details:
 
 #### Updates for XCP-ng 7.6
 * [Official updates](https://koji.xcp-ng.org/builds?inherited=0&tagID=19&order=-build_id&latest=1)
