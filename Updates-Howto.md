@@ -33,9 +33,9 @@ Important updates - especially security updates - are announced [on the blog](ht
 
 A comprehensive list of updates with the ability to see the RPM changelogs is available on our build system's web interface:
 
-* XCP-ng 7.6
-  * [Official updates](https://koji.xcp-ng.org/builds?inherited=0&tagID=19&order=-build_id&latest=1)
-  * [Update candidates and other testing packages](https://koji.xcp-ng.org/builds?inherited=0&tagID=7&order=-build_id&latest=1)
+#### Updates for XCP-ng 7.6
+* [Official updates](https://koji.xcp-ng.org/builds?inherited=0&tagID=19&order=-build_id&latest=1)
+* [Update candidates and other testing packages](https://koji.xcp-ng.org/builds?inherited=0&tagID=7&order=-build_id&latest=1)
 
 # How to apply the updates
 
