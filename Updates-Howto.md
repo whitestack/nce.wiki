@@ -41,7 +41,7 @@ A comprehensive list of updates is available on our build system's web interface
 * Avoid applying updates while XAPI tasks are running (`xe task-list`).
 * Some updates may probe SCSI devices. If your devices are sensitive to that kind of thing, plug them off before updating (see [this unfortunate story](https://github.com/xcp-ng/xcp/issues/232) of dead tape robots).
 * As a precaution, it may be a good idea to disconnect passed-through devices before applying the update.
-* If a reboot is required and you want to avoid downtime, you will probably move your VMs from host to host. One common mistake (favoured by the default values in some VM templates) is to give a VM a very low dynamic minimum for RAM. XCP-ng will reduce the available RAM to that minimum during the live migration. If the limit is too low, this may lead to killed processes or even a dead system inside the VM due to the memory pressure, thus requiring a reboot.
+* If a reboot is required and you want to avoid downtime, you will probably move your VMs from host to host. One common mistake (favoured by the default values in some VM templates) is to give a VM a very low dynamic minimum for RAM. XCP-ng will reduce the VM's total RAM to that dynamic minimum during the live migration. If the limit is too low, this may lead to killed processes or even a dead system inside the VM due to the memory pressure, thus requiring a reboot of the VM.
 
 # How to apply the updates
 
