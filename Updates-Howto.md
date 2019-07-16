@@ -37,7 +37,10 @@ A comprehensive list of updates is available on our build system's web interface
 * [Official updates](https://koji.xcp-ng.org/builds?inherited=0&tagID=19&order=-build_id&latest=1)
 * [Update candidates and other testing packages](https://koji.xcp-ng.org/builds?inherited=0&tagID=7&order=-build_id&latest=1)
 
-
+## Precautions
+* Do not apply updates while XAPI tasks are running (`xe task-list`).
+* Some updates may probe SCSI devices. If your devices are sensitive to that kind of thing, plug them off before updating (see the unfortunate story of those dead tape robots at #232).
+* As a precaution, it may be a good idea to disconnect passed-through devices before applying the update.
 
 # How to apply the updates
 
@@ -46,6 +49,8 @@ Simply run this on each server, starting with the pool master:
 ```
 yum update
 ```
+
+Then either reboot the host or restart the XAPI toolstack (see below "When to reboot?").
 
 /!\ Do not run this from an interactive shell directly started from the XCP-ng console (XSConsole). If the updates include an updated `xsconsole` package, the console will be automatically restarted, thus killing the `yum` process in the middle of the update and [leaving the RPM database in an inconsistent state](https://github.com/xenserver/xsconsole/issues/12). Better run it from an ssh session.
 
@@ -62,6 +67,7 @@ Else base your decision on an educated guess. Look at the list of the updated pa
 * Was there a kernel update? If so, reboot. Those are usually security fixes that require a reboot.
 * Were `xen-hypervisor` and/or other `xen-*` packages updated? Reboot too.
 * Other low-level packages may require a reboot too, for example `glibc`.
+* If you don't reboot, check that no task is currently running and restart the XAPI toolstack (`xe-toolstack-restart`).
 
 All updates are announced on https://xcp-ng.org/forum/topic/365/updates-announcements-and-testing along with information about what steps are required after installing the update (reboot, toolstack restart, service restart...).
 
