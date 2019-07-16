@@ -77,7 +77,7 @@ Xen Orchestra can install the patches to all the servers in a pool at once.
 As explained above in the *From command line* section.
 
 ### 4. Consider rebooting the hosts, starting with the pool master
-As a precaution, Xen Orchestra will current always tell you that a reboot is required. See below "When to reboot?" to decide whether you want to obey it or not.
+As a precaution, Xen Orchestra will always tell you that a reboot is required after an update. See below "When to reboot?" to decide whether you want to obey it or not.
 
 ## When to reboot?
 There is currently no way for XCP-ng to automatically tell you if a reboot is required.
