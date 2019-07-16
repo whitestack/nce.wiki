@@ -38,7 +38,7 @@ A comprehensive list of updates is available on our build system's web interface
 * [Update candidates and other testing packages](https://koji.xcp-ng.org/builds?inherited=0&tagID=7&order=-build_id&latest=1)
 
 ## Precautions
-* Do not apply updates while XAPI tasks are running (`xe task-list`).
+* Avoid applying updates while XAPI tasks are running (`xe task-list`).
 * Some updates may probe SCSI devices. If your devices are sensitive to that kind of thing, plug them off before updating (see the unfortunate story of those dead tape robots at #232).
 * As a precaution, it may be a good idea to disconnect passed-through devices before applying the update.
 
