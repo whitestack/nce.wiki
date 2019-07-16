@@ -1,4 +1,4 @@
-This page details how to keep your XCP-ng system updated (bug fixes and security fixes) between major upgrades.
+This page details how to keep your XCP-ng system updated (bug fixes and security fixes) between [upgrades](https://github.com/xcp-ng/xcp/wiki/Upgrade-Howto).
 
 Note: if you are running XCP-ng 7.5 or 7.6, please read the last section carefully.
 
