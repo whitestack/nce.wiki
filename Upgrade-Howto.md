@@ -59,6 +59,11 @@ In any case, installing extra packages from outside the XCP-ng repositories can 
 * check the dependencies pulled by such packages: they must not overwrite existing packages in XCP-ng;
 * know that you are doing it at your own risk and be prepared to fix any issues that would arise, especially unforeseen upgrade issues (we can't test upgrade scenarios where unknown packages are installed on the system).
 
+### Precautions
+The [precautions that apply to regular updates](https://github.com/xcp-ng/xcp/wiki/Updates-Howto#precautions) also apply to the upgrade process.
+
+Check them carefully.
+
 ### Upgrade instructions
 
 Let's start: open a terminal to your XCP-ng server, as root.
