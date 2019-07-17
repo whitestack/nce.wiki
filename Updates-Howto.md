@@ -54,7 +54,7 @@ Run this on each server, starting with the pool master:
 ```
 yum update
 ```
-/!\ Do not run this from an interactive shell directly started from the XCP-ng console (XSConsole). If the updates include an updated `xsconsole` package, the console will be automatically restarted, thus killing the `yum` process in the middle of the update and [leaving the RPM database in an inconsistent state](https://github.com/xenserver/xsconsole/issues/12). Better run it from an ssh session.
+/!\ Do not run this from an interactive shell directly started from the XCP-ng console (`xsconsole`). If the updates include an updated `xsconsole` package, the console will be automatically restarted, thus killing the `yum` process in the middle of the update and [leaving the RPM database in an inconsistent state](https://github.com/xenserver/xsconsole/issues/12). Better run it from an ssh session.
 
 ### 3. Restart the XAPI toolstack on every host
 ```
