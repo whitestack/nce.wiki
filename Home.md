@@ -74,7 +74,7 @@ This is a community-contributed wiki that anyone with a github account can modif
 * [[High Availability]]
 * [[VM Auto-Start|VM-Auto-Power-On]] - do NOT use on pools with enabled HA!
 * [[Temperatures, etc: lm-sensors|lm_sensors]]
-* [[Partners, sponsors and XCP-ng ecosystem]]
+* [Partners, sponsors and XCP-ng ecosystem](https://xcp-ng.com/about.html)
 
 ## Development
 ### Organisational
