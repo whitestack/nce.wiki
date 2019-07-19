@@ -251,4 +251,5 @@ primitive p_iscsi_lun_1 iSCSILogicalUnit \
 # XenStore related issues
 
 See the [Xen doc](https://wiki.xenproject.org/wiki/Debugging_Xen#Debugging_Xenstore_Problems).
+
 The `XENSTORED_TRACE` being enabled might give usefull information.
