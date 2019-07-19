@@ -28,7 +28,7 @@ Packages installed from our repositories are:
 * tested
 * maintained (security/bugfix updates)
 
-**Anything installed from outside XCP-ng repositories is at your own risk**
+***Anything installed from outside XCP-ng repositories is at your own risk***
 
 ### 3. Do not overwrite existing packages from the system
 
@@ -48,12 +48,62 @@ If you have [pro support](https://xcp-ng.com), ask there. As part of the support
 
 ## How to install
 
-TODO
+Before doing any change, start keeping track somewhere of any change you bring to the system. This will help for:
+* support
+* knowing what packages you need to update regularly for security fixes or bugfixes
+* reinstalling them after a system upgrade via the installation ISO
 
-## How to keep up to date
+### From XCP-ng repositories
 
-TODO
+`yum install name_of_package`
+
+### From CentOS repositories
+
+The CentOS repos are already installed but are disabled, on purpose. Install from them with:
+```
+yum install name_of_package --enablerepo=base,updates
+```
+
+Make sure it will not try to overwrite system packages with updates from CentOS. XCP-ng uses fixed or modified versions of some CentOS packages whereas the CentOS repos point at the latest.
+
+### From EPEL repositories
+
+On XCP-ng 8.0, the EPEL repos are already installed but are disabled, on purpose. Install from them with:
+```
+yum install name_of_package --enablerepo=epel
+```
+
+Sometimes you'll need extra dependencies from CentOS. Replace the command with:
+```
+yum install name_of_package --enablerepo=epel,base,updates
+```
+
+And as above make sure no package from the system will get overwritten in the process.
+
+On XCP-ng 7.6:
+* `yum install epel-release --enablerepo=extras`
+* then edit `/etc/yum.repos.d/epel.repo` and set `enabled=0`
+* then `yum install name_of_package --enablerepo=epel`
+
+### From other third party repositories
+
+1. Avoid that if possible
+2. Be extra cautious
+3. After installing the repository, disable it right away (`enabled=0` in repo file)
+4. install packages with: `yum install name_of_package --enablerepo=name_of_repo`
+
+And as usual make sure it won't overwrite existing packages...
+
+## How to keep the additional packages up to date
+
+If you installed from XCP-ng repositories, [[they will be updated like the rest of the XCP-ng system|Updates Howto]].
+
+If you installed from any other repository, including CentOS and EPEL, you need to update them (and their dependencies) manually
 
 ## Will I keep my additional packages upon system upgrade?
 
-TODO
+See [[Upgrade Howto]] for a discussion of the differences between "Installer upgrade" and "`yum`-style upgrade".
+
+Installer upgrade will reinstall the system from scratch and just keep your configuration related to XCP-ng (network, VMs, SRs, etc.). Anything else will have to be re-done.
+
+`yum-style` upgrade will try to update or keep the packages that you installed. Packages installed from XCP-ng repositories should get updated seamlessly. Packages from other repositories will not get updated: they may be left in place (then you'll have to update them yourselves if needed), removed (due to package conflicts or because they are obsoleted by packages from the updated XCP-ng) or even make the upgrade fail until they are manually removed.
