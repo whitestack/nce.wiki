@@ -6,7 +6,7 @@ You can report issues [here](https://github.com/xcp-ng/xcp/issues).
 
 # In XCP-ng 8.0
 
-No experimental kernel available for now.
+Incoming...
 
 # In XCP-ng 7.6
 
