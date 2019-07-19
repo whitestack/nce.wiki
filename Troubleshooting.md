@@ -26,6 +26,7 @@ If you have subscribed to [Pro support](https://xcp-ng.com/), well, don't hesita
 * [Windows Management Agent / Windows PV-Tools](#windows-management-agent--windows-pv-tools)
 * [After Upgrade](#after-upgrade)
 * [iSCSI Troubleshooting](#iscsi-troubleshooting)
+* [XenStore related issues](#xenstore-related-issues)
 # Common Problems
 
 
@@ -246,3 +247,8 @@ primitive p_iscsi_lun_1 iSCSILogicalUnit \
 ```
 
 ***
+
+# XenStore related issues
+
+See the [Xen doc](https://wiki.xenproject.org/wiki/Debugging_Xen#Debugging_Xenstore_Problems).
+The `XENSTORED_TRACE` being enabled might give usefull information.
