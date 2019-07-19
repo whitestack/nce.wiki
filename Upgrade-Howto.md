@@ -68,21 +68,11 @@ Check them carefully.
 
 ### Upgrade instructions
 
-Let's start: open a terminal to your XCP-ng server, as root.
+If for some reason you want to upgrade to XCP-ng 7.6 from an earlier release although 8.0 or more is available, see [[Yum Upgrade towards XCP ng 7.6]].
 
-#### 1. Import the public key if needed *(only if current installed version < 7.6)*
+Else let's start: open a terminal to your XCP-ng server, as root.
 
-Since XCP-ng 7.6, your system needs to know our public key to be able to verify the authenticity of repository metadata and RPMs. If your system's version is currently lower than 7.6, you need to import the key first:
-
-* Follow the steps at [[How-to-check-the-authenticity-of-files-downloaded-from-XCP-mirrors#import-the-public-key]]
-* Also copy the downloaded key to /etc/pki/rpm-gpg/RPM-GPG-KEY-xcpng, that's where yum will expect to find it
-  ```
-  cp RPM-GPG-KEY-xcpng /etc/pki/rpm-gpg/RPM-GPG-KEY-xcpng
-  ```
-
-Done? Good. You won't have to do it again.
-
-#### 2. Download and verify the yum `.repo` file
+#### 1. Download and verify the yum `.repo` file
 We will download the repository file that will tell yum where to download the packages from, and we will verify its authenticity and its integrity.
 
 * Define the target version, replacing X and Y as appropriate:
@@ -92,7 +82,7 @@ We will download the repository file that will tell yum where to download the pa
   
   Example:
   ```
-  export VER=7.6
+  export VER=8.1
   ```
   
 In the commands below your shell will automatically replace `$VER` with the value that you defined.
@@ -111,23 +101,14 @@ In the commands below your shell will automatically replace `$VER` with the valu
   yum clean metadata 
   ```
 
-#### 3. Upgrade the system's packages
+#### 2. Upgrade the system's packages
 ```
 yum update
 ```
 
 /!\ Do not run this from an interactive shell directly started from the XCP-ng console (XSConsole). If the updates include an updated `xsconsole` package, the console will be automatically restarted, thus killing the `yum` process in the middle of the update and [leaving the RPM database in an inconsistent state](https://github.com/xenserver/xsconsole/issues/12). Better run it from an ssh session.
 
-Note: if your current installed version is 7.5 or lower, you will have to accept the use of the GPG key we installed in step 1, several times. Say yes. Alternatively `yum update -y` will automatically answer 'yes' to all questions, but you'll miss a chance to check the list of upgraded packages before they are actually installed.
-
-#### 4. Workaround an upgrade bug in XCP-ng 7.4.0 *(only if current installed version = 7.4.0)*
-Skip this step if your current installed version is >= 7.4.1.
-```
-# workaround a bug in old xcp-featured
-yum reinstall xcp-featured
-```
-
-#### 5. Reboot the host
+#### 3. Reboot the host
 **ALWAYS REBOOT THE POOL MASTER FIRST.**
 
 ## Upgrade from XenServer
