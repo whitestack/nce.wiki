@@ -57,7 +57,7 @@ Drivers built by the XCP-ng community.
 
 | Windows                                                                | PV-Drivers | Management Agent | VSS-Driver | Comment                                | Tested by / at |
 | :---                                                                   |   :---:    |   :---:          |   :---:    | :---                                   | :---
-| Windows 10 Pro x64<br>(1803, Build 17134.112, German locale)         | Working    | Working          | ? | | [borzel](https://github.com/borzel), 27.06.2019 |
+| Windows 10 Pro x64<br>(1803, Build 17134.112, German locale)         | Working    | Working          | ? | **Install the latest Windows Updates before installing the Guest Tools!** (https://xcp-ng.org/forum/topic/1690/windows-10-1803-crash-with-installed-guest-tools)| [borzel](https://github.com/borzel), 19.07.2019 |
 | Windows 10 Pro x64<br>(1903, Build 18362.207, German locale)         | Working    | Working          | ? | | [borzel](https://github.com/borzel), 30.06.2019 |
 | Windows Server 2016 Standard (Desktop)<br>(1607, Build 14393.1884, German locale)| Working    | Working          | ? | | [borzel](https://github.com/borzel), 30.06.2019 |
 | Windows Server 2019 Standard (Core)<br>(1903, Build 18362.175, German locale)| Working    | Working          | ? | | [borzel](https://github.com/borzel), 30.06.2019 |
