@@ -2,10 +2,6 @@ The controller domain (dom0) is a privileged linux VM, based on CentOS.
 
 It is useful to add more packages to it, with precaution. The XCP-ng project offers some in its repositories, and other packages can be installed from CentOS, EPEL, or even third party repositories.
 
-## XCP-ng packages vs Third party packages
-
-We offer additional packages, not installed by default, in our repositories. Those are safe to install and will even get security or bugfix updates if needed.
-
 ## Rules
 
 ### 1. Never enable additional repositories
