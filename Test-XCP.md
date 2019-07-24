@@ -64,7 +64,7 @@ and
 
 and
 
-* migration withing a pool
+* migration within a pool
 * cross-pool migration, same versions
 * migration from earlier releases, during pool upgrade (see below)
 * migration from earlier releases, cross-pool (see below)
@@ -115,7 +115,7 @@ and
 
 and
 
-* migration withing a pool
+* migration within a pool
 * cross-pool migration, same versions
 * migration from earlier releases, cross-pool
 
