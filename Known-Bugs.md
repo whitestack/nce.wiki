@@ -48,3 +48,10 @@ sd 0:1:0:0: [sda] Assuming drive cache: write through
 Stall is caused by a faulty `ntpdate.service`. If this bothers you too much, you can speed up the boot process by running `systemctl disable ntpdate.service` (`ntpd.service` is still enabled which should handle clock syncing).
 
 Reference: https://github.com/xcp-ng/xcp/issues/216
+
+## Some people report difficulties booting Windows XP VMs
+Others report success instead.
+
+https://xcp-ng.org/forum/topic/1361/windows-xp-guest-wont-boot-after-upgrade-von-xenserver-6-5-to-xcp-ng-7-6
+
+Not exactly a bug since XP is not officially supported as a guest OS, but some people still need those VMs for legacy lock-in software and/or hardware.
