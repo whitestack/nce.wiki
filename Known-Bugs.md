@@ -49,6 +49,8 @@ Stall is caused by a faulty `ntpdate.service`. If this bothers you too much, you
 
 Reference: https://github.com/xcp-ng/xcp/issues/216
 
+This is fixed in XCP-ng 8.0
+
 ## Some people report difficulties booting Windows XP VMs
 Others report success instead.
 
