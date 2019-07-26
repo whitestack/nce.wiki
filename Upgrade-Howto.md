@@ -14,7 +14,7 @@ For updates that don't change the version numbers (bugfixes, security fixes), se
 * When upgrading from *XCP-ng 7.5 or lower* or from *XenServer*, **it is very important to make sure clustering is not enabled on your pool**. It's a functionality that relies on proprietary software and that is not available in XCP-ng, and having it enabled before the upgrade will lead to XAPI being unable to start due to unexpected data in the database. If it is enabled or you already upgraded, see [this comment](https://github.com/xcp-ng/xcp/issues/94#issuecomment-437838544).
 * If you are upgrading to XCP-ng 7.6 using the installation ISO, make sure to [[update|Updates Howto]] each host just after the upgrade and then reboot again to get the latest fixes. This will fix an issue with **live migration** that has been fixed **after** the release of XCP-ng 7.6: https://github.com/xcp-ng/xcp/issues/72.
 * XenServer (and XCP-ng) 7.6 has a regression that makes live migration with storage motion crash guests that are based on the "Other installation media" template when the source host has a version lower than 7.6 ([reported here to Citrix](https://bugs.xenserver.org/browse/XSO-924)). **This bug has been fixed in latest XCP-ng 7.6 updates**.
-* [Some Windows XP VMs reported to not boot anymore in XCP-ng 8.0](https://xcp-ng.org/forum/topic/1361/windows-xp-guest-wont-boot-after-upgrade-von-xenserver-6-5-to-xcp-ng-7-6) 
+* [Some people have difficulties booting Windows XP VMs](https://xcp-ng.org/forum/topic/1361/windows-xp-guest-wont-boot-after-upgrade-von-xenserver-6-5-to-xcp-ng-7-6) 
 
 ## Using the installation ISO (recommended)
 This is the standard XCP-ng way.
