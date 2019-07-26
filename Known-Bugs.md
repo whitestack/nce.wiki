@@ -53,5 +53,6 @@ Reference: https://github.com/xcp-ng/xcp/issues/216
 Others report success instead.
 
 https://xcp-ng.org/forum/topic/1361/windows-xp-guest-wont-boot-after-upgrade-von-xenserver-6-5-to-xcp-ng-7-6
+https://github.com/xcp-ng/xcp/issues/247
 
 Not exactly a bug since XP is not officially supported as a guest OS, but some people still need those VMs for legacy lock-in software and/or hardware.
