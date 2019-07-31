@@ -1,5 +1,15 @@
 TODO: list the features of XCP-ng as complete virtualization solution.
 
+## ZFS support
+Features:
+*Pooled storage
+*Copy-on-write
+*Snapshots
+*Data integrity verification and automatic repair
+*RAID-Z
+*Maximum 16 Exabyte file size
+*Maximum 256 Quadrillion Zettabytes storage
+
 ## UEFI support for guests
 This feature is still experimental, use with caution
 
