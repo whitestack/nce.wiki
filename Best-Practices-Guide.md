@@ -43,5 +43,22 @@ Build a pool:
     * Same or feature compatible CPU's. The pool uses only the CPU features that are present on all CPU's for live migration purposes. If you have a very old CPU in one of the pool members, all the other pool members will only use it's reduced featureset.
 
 # HVM or PV?
+** Hardware Virtual Machine (HVM) **
+
+A Hardware Virtual Machine allows the Host OS to not be aware of the existence of the Virtual Client. The Virtual Client will require no modification to run on the Host OS.
+
+In the past, speed to network and storage had lower performance since the hardware access was being emulated. The case is no longer true and HVM is equal, if not better than PV.
+
+HVM requires a CPU which supports virtualization, either Intel VT-x or AMD-V.
+
+** Paravirtualization (PV) **
+
+The VC or Guest requires modifications to run properly. The modifications are meant to allow hardware access at near native speed as if the Guest were the Host OS.
+
+Each Linux kernel used in PV are specifically designed to be used for PV. The kernel is not a typical kernel but modified.
+
+PV does not require the use of a CPU which supports virtualization. The OS itself must support PV.
+
+Other differences exist, but these are the main ones you need to be aware of when deciding between the two.
 
 TODO
