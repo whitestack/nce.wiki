@@ -1,5 +1,12 @@
 TODO: list the features of XCP-ng as complete virtualization solution.
 
+## UEFI support for guests
+This feature is still experimental, use with caution
+
+## Xen Orchestra quick deploy
+
+It's now possible to deploy Xen Orchestra directly from the host welcome page in a very easy way. 
+
 ## Software RAID support
 Software RAID is now supported during XCP-ng install. Behind the scenes, it uses mdadm, which is the default software RAID system in Linux. It's well supported and very mature. We only exposed RAID1, because for a root partition, this is the most widespread use case. And the safest one too!
 
