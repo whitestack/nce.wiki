@@ -46,7 +46,7 @@ Build a pool:
 
 * **Hardware Virtual Machine (HVM)**
 
-A Hardware Virtual Machine allows the Host OS to not be aware of the existence of the Virtual Client. The Virtual Client will require no modification to run on the Host OS.
+A Hardware Virtual Machine allows the Host OS to not be aware of the existence of the Guest OS. The Guest OS will require no modification to run on the Host OS.
 
 In the past, speed to network and storage had lower performance since the hardware access was being emulated. The case is no longer true and HVM is equal, if not better than PV.
 
@@ -54,12 +54,12 @@ HVM requires a CPU which supports virtualization, either Intel VT-x or AMD-V.
 
 * **Paravirtualization (PV)**
 
-The VC or Guest requires modifications to run properly. The modifications are meant to allow hardware access at near native speed as if the Guest were the Host OS.
+The Guest OS requires modifications to run properly. The modifications are meant to allow hardware access at near native speed as if the Guest were the Host OS.
 
 Each Linux kernel used in PV are specifically designed to be used for PV. The kernel is not a typical kernel but modified.
 
 PV does not require the use of a CPU which supports virtualization. The OS itself must support PV.
 
-Other differences exist, but these are the main ones you need to be aware of when deciding between the two.
+Other differences exist, but these are the main ones.
 
 TODO
