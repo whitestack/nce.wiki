@@ -1,4 +1,5 @@
 # Hyperv:
+* Remove Hyperv tools from every VM if installed.
 * Install NFS Server on a Windows Server.
 * Create an NFS share on that server.
 * Mount NFS share as a Storage Repository in XenCenter.
