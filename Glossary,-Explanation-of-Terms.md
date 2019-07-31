@@ -1,4 +1,5 @@
 * HVM - Hardware Virtual Machine
+* PV - ParaVirtualization
 * PBD - Physical Block Device
 * PIF - Physical Interface
 * SR - Storage Repository
