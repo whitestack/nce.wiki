@@ -46,7 +46,7 @@ Build a pool:
 
 * **Hardware Virtual Machine (HVM)**
 
-A Hardware Virtual Machine allows the Host OS to not be aware of the existence of the Guest OS. The Guest OS will require no modification to run on the Host OS.
+Hardware-assisted virtual machine (HVM) is a Xen specific phrase to describe a platform virtualization approach that enables full virtualization. Full virtualization is used to simulate a hardware environment or virtual machine where a guest server executes instructions in complete isolation. Each guest server is unaware of and runs independently of the other guest servers on the physical machine. This means each guest server can run on its own OS, so you can have one guest running on Linux and another one on Windows. The Guest OS will require no modification to run on the Host OS.
 
 In the past, speed to network and storage had lower performance since the hardware access was being emulated. The case is no longer true and HVM is equal, if not better than PV.
 
@@ -54,8 +54,8 @@ HVM requires a CPU which supports virtualization, either Intel VT-x or AMD-V.
 
 * **Paravirtualization (PV)**
 
+With paravirtualization (PV), the guest servers are aware of the hypervisor and their guest status. 
 The Guest OS requires modifications to run properly. The modifications are meant to allow hardware access at near native speed as if the Guest were the Host OS.
-
 Each Linux kernel used in PV are specifically designed to be used for PV. The kernel is not a typical kernel but modified.
 
 PV does not require the use of a CPU which supports virtualization. The OS itself must support PV.
