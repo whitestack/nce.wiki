@@ -2,19 +2,30 @@ This is a draft/generic roadmap so far, things aren't sorted in any way, and the
 
 ## In progress
 
-* Full SMAPIv1 SR stack ZFS support (import/export left)
+* Cross/multi pools private network in GRE/VxLAN
 * Full Ceph support
-* VDI export with compression (including `zstd`)
-* Netdata listening on mgmt, in XCP-ng with [Xen metrics](https://github.com/netdata/netdata/pull/5660) (2019)
+* SMAPIv3 qcow2 export/import
+* SMAPIv3 new drivers
+* Netdata dedicated RPM
+* Soft RAID status/alerting (via XAPI plugin)
+* new RPM tracking in CentOS (Anitya)
 
 ## Design/spec
 
+* VDI export with compression (including `zstd`)
+* IPSEC private networks (in GRE)
+* Xen live patching
+
 ## Done
 
+* Citrix DVSC replacement by XO plugin (2019)
+* Full SMAPIv1 SR stack ZFS support, done with ZoL 0.8.1 (2019)
 * Netinstaller checking GPG (2019)
+* Netdata in XCP-ng with [Xen metrics](https://github.com/netdata/netdata/pull/5660) (2019)
 * `zstd` support for VM export/import (2019)
 * `xfs` local SR support SMAPIv1 (2019)
 * `ext4` local SR support SMAPIv1 (2019)
+* Terraform support (2019)
 * More recent (4.9) kernel usage in dom0 (2018)
 * Signed Windows PV tools (2018)
 * Cloudstack compatibility (2018)
@@ -28,6 +39,7 @@ This is a draft/generic roadmap so far, things aren't sorted in any way, and the
 * Faster Xen Motion (compression in `xenops`?)
 * VM migration improvement [#145](https://github.com/xcp-ng/xcp/issues/145)
 * more recent Xen in alternate repo
+* MxGPU integration out-of-the-box
 
 ### Storage
 
@@ -41,9 +53,6 @@ This is a draft/generic roadmap so far, things aren't sorted in any way, and the
 
 ### Network
 
-* DVSC appliance replacement (OpenFlow directly in the dom0, exposed in XAPI) [#175](https://github.com/xcp-ng/xcp/issues/175)
-* VXLAN support
-* GRE/VXLAN with IPSEC support (passphrase then certs)
 * DPDK support
 
 ### API
@@ -58,4 +67,5 @@ This is a draft/generic roadmap so far, things aren't sorted in any way, and the
 * Installer using `ext4` for dom0
 * Installer allow join pool directly during install
 * Expose repo URL/modification from XAPI (possibility to use XOA with `apt-cacher-ng`)
-* Soft RAID status/alerting (via XAPI plugin?)
+* Improved provisioning support (Ansible…)
+* Automated tests
