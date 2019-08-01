@@ -3,7 +3,6 @@ This is a draft/generic roadmap so far, things aren't sorted in any way, and the
 ## In progress
 
 * Cross/multi pools private network in GRE/VxLAN
-* Full Ceph support
 * SMAPIv3 qcow2 export/import
 * SMAPIv3 new drivers
 * Netdata dedicated RPM
@@ -15,6 +14,8 @@ This is a draft/generic roadmap so far, things aren't sorted in any way, and the
 * VDI export with compression (including `zstd`)
 * IPSEC private networks (in GRE)
 * Xen live patching
+* Full Ceph support
+* LinStor integration
 
 ## Done
 
