@@ -6,7 +6,9 @@ You can report issues [here](https://github.com/xcp-ng/xcp/issues).
 
 # In XCP-ng 8.0
 
-The package is named as `kernel-alt` (another long term kernel) for XCP-NG 8.
+The package is named as `kernel-alt` ("alternate" or "another long term" kernel) for XCP-NG 8.
+
+It is kernel 4.19, as the main kernel, but with all updates from the linux 4.19 branch applied.
 
 ## Installation
 You can install it using
