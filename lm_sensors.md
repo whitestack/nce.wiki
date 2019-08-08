@@ -11,7 +11,7 @@ To do this, type the following command, and follow the on screen guide:
 
 `sensors-detect`
 
-Be careful if you have devices that are sensitive to probing and could be harmed by that. The `sensors-detect` will ask you to confirm for each type of device.
+Be careful if you have devices that are sensitive to probing and could be harmed by that. The `sensors-detect` command will ask you to confirm for each type of device.
 
 ## Display temperatures
 
