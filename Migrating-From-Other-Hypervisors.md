@@ -7,7 +7,7 @@ The fix for this is installing some xen drivers *before* exporting the VM from V
 
 `dracut --add-drivers "xen-blkfront xen-netfront" --force`
 
-[See here](https://unix.stackexchange.com/questions/278385/boot-problem-in-linux/496037#496037) for more details.
+[See here](https://unix.stackexchange.com/questions/278385/boot-problem-in-linux/496037#496037) for more details. Once the imported VM is properly booted, remove any VMware related tooling and be sure to install [https://github.com/xcp-ng/xcp/wiki/Guest-Tools](Xen guest tools.)
 
 
 # HyperV:
