@@ -42,7 +42,7 @@ This is a community-contributed wiki that anyone with a github account can modif
 * After Installation:
     * [[Backup!! Metadata Backup!!|Backup]]
     * [[Create an ISO Repository]] (A place for ISO-Images)
-    * Migrate from another hypervisor (VMware, HyperV...): [[Migrating From Other Hypervisors]]
+    * [[Migrating From Other Hypervisors]]
     * [[Additional packages]]
     * [[Best Practices Guide]]
 * [[Glossary, Explanation of Terms|Glossary,-Explanation-of-Terms]]
