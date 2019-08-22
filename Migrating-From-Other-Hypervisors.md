@@ -1,3 +1,11 @@
+# VMware / VirtualBox:  
+Importing a VMware linux VM, you may encounter an error similar to this on boot:  
+`dracut-initqueue[227]: Warning: /dev/mapper/ol-root does not exist`  
+The fix for this is installing some xen drivers *before* exporting the VM from VMware:  
+`dracut --add-drivers "xen-blkfront xen-netfront" --force`
+[See here](https://unix.stackexchange.com/questions/278385/boot-problem-in-linux/496037#496037) for more details.
+
+
 # HyperV:
 * Remove HyperV tools from every VM if installed.
 * Install an NFS Server somewhere.
