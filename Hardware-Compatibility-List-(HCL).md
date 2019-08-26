@@ -9,9 +9,10 @@ The same as Citrix (R) XenServer (R) at http://hcl.xenserver.org/, with exceptio
 Hardware outside the HCL may or may not work, depending on how well the drivers are supported by the linux kernel included in XCP-ng. This section is a community-enriched list of pieces of hardware that do not belong to the HCL, along with information about how well they work (or not), workarounds, etc.
 
 ### Supermicro / AMD EPYC CPU
+
 Reference: https://xcp-ng.org/forum/topic/350/amd-epyc-compatible
 
-As far as I know, the EPYC CPU is in the Citrix HCL. However, my servers were randomly rebooting. Turning off the C-state control solved the issue:
+EPYC are working well on XCP-ng, but people with SuperMicro motherboard saw random reboot sometimes. Turning off the C-state control solved the issue:
 
 In BIOS:
  - Advanced -> CPU Configuration -> Global C-state Control: Disabled
