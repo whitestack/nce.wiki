@@ -81,7 +81,7 @@ Once your host's network is set up, we'll look at configuring the XCP-ng virtual
 
    * You can then create a virtual machine and test how it works (network especially).
 
-### Configuration under VMware Workstation Pro 14
+### Configuration under VMware Workstation Pro 14/15
 
    * Create a XCP-ng virtual machine like in ESXi.
    * Check the following CPU setting : **Virtualize Intel VT-x/EPT or AMD-V/RVI**
