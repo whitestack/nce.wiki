@@ -36,6 +36,11 @@ pub  2048R/3FD3AC9E 2018-10-03 XCP-ng Key (XCP-ng Official Signing Key) <securit
 sub  2048R/2EB0DF19 2018-10-03
 ```
 
+If your version of gpg doesn't display fingerprints anymore, try:
+```
+gpg --import --import-options show-only RPM-GPG-KEY-xcpng
+```
+
 Note: if you fear that someone altered this document as part of a sophisticated attack,
 you can also check that the fingerprint stored in our github repository is the same:
 https://github.com/xcp-ng/xcp-ng-release/blob/master/RPM-GPG-KEY-xcpng-info.txt
