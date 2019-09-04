@@ -36,9 +36,16 @@ pub  2048R/3FD3AC9E 2018-10-03 XCP-ng Key (XCP-ng Official Signing Key) <securit
 sub  2048R/2EB0DF19 2018-10-03
 ```
 
-If your version of gpg doesn't display fingerprints anymore, try:
+If your version of gpg doesn't display fingerprints anymore, try instead:
 ```
 gpg --import --import-options show-only RPM-GPG-KEY-xcpng
+```
+with expected output:
+```
+pub   rsa2048 2018-10-03 [SC]
+      34AC2EB68248FED6D076838ACD75783A3FD3AC9E
+uid                      XCP-ng Key (XCP-ng Official Signing Key) <security@xcp-ng.org>
+sub   rsa2048 2018-10-03 [E]
 ```
 
 Note: if you fear that someone altered this document as part of a sophisticated attack,
