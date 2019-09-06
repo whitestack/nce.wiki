@@ -18,7 +18,7 @@ This is experimental, use at your own risks!
 
 Consider to assign more RAM to Dom0 because ZFS (in standard configuration) uses half the RAM as cache!
 * How Much Ram:  This topic is debatable, but you should increase.  See here:  https://serverfault.com/questions/569354/freenas-do-i-need-1gb-per-tb-of-usable-storage-or-1gb-of-memory-per-tb-of-phys
-* How to Change:  https://github.com/xcp-ng/xcp/wiki/Best-Practices-Guide#ram-size-of-dom0--control-domain
+* How to Change:  [[Best-Practices-Guide#ram-size-of-dom0--control-domain]]
 
 ## Installation
 To make it work on XCP-ng 7.6, you need to modify `/etc/sparse_dd.conf`. Locate the following section:
