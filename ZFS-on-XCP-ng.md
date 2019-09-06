@@ -4,20 +4,21 @@ We introduced experimental ZFS support in XCP-ng 7.5. This page documents how to
 
 This is experimental, use at your own risks!
 
-## Limitations (only until XCP-ng 7.6 / ZoL v0.7)
-It is not yet possible to import, migrate or export a VDI to/from a ZFS SR.
-
-But there is also a [Workaround of the Limitations](#workaround-of-the-limitations).
+## Limitations (only until XCP-ng 7.6 / ZoL v0.7) (XCP-ng 8.0 / ZoL v0.8 is good!)
+* It is not yet possible to import, migrate or export a VDI to/from a ZFS SR.  But there is also a [Workaround of the Limitations](#workaround-of-the-limitations).
+* Boot disk cannot be ZFS (but mdadm integrated into installer)
 
 ## ZFS Knowledge
 
 * Wikipedia: https://en.wikipedia.org/wiki/ZFS
-* OpenZFS Basisc: https://www.youtube.com/watch?v=MsY-BafQgj4
-* Blog full of usefull information: http://www.zfsbuild.com
+* OpenZFS Basics: https://www.youtube.com/watch?v=MsY-BafQgj4
+* Blog full of useful information: http://www.zfsbuild.com
 
 ## Planning
 
 Consider to assign more RAM to Dom0 because ZFS (in standard configuration) uses half the RAM as cache!
+* How Much Ram:  This topic is debatable, but you should increase.  See here:  https://serverfault.com/questions/569354/freenas-do-i-need-1gb-per-tb-of-usable-storage-or-1gb-of-memory-per-tb-of-phys
+* How to Change:  https://github.com/xcp-ng/xcp/wiki/Best-Practices-Guide#ram-size-of-dom0--control-domain
 
 ## Installation
 To make it work on XCP-ng 7.6, you need to modify `/etc/sparse_dd.conf`. Locate the following section:
