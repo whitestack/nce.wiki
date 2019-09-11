@@ -35,6 +35,10 @@ Important updates - especially security updates - are announced [on the blog](ht
 
 A comprehensive list of updates is available on our build system's web interface. Click the package names for details:
 
+#### Updates for XCP-ng 8.0
+* [List of official **updates**](https://koji.xcp-ng.org/builds?inherited=0&tagID=27&order=-build_id&latest=1)
+* [List of **update candidates** and other **testing** packages](https://koji.xcp-ng.org/builds?inherited=0&tagID=28&order=-build_id&latest=1)
+
 #### Updates for XCP-ng 7.6
 * [List of official **updates**](https://koji.xcp-ng.org/builds?inherited=0&tagID=19&order=-build_id&latest=1)
 * [List of **update candidates** and other **testing** packages](https://koji.xcp-ng.org/builds?inherited=0&tagID=7&order=-build_id&latest=1)
