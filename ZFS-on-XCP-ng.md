@@ -174,3 +174,6 @@ Permanent:
 * zfs_txg_timeout
     * Flush dirty data to disk at least every N seconds (maximum txg duration)
     * Default value: 5.
+## To Document
+* scrub script
+* possible smart script
