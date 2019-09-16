@@ -76,5 +76,5 @@ Now SSH to each dom0 and try if you can ping all 3 IP addresses. If you can, you
 This setup will save you costs of 2 network switches you would otherwise have to purchase and use instead to achieve HA connectivity.
 
 # References
-* Forum post: https://xcp-ng.org/forum/topic/1897/mesh-network/5
+* Forum post: https://xcp-ng.org/forum/topic/1897/mesh-network
 * Proxmox wiki: https://pve.proxmox.com/wiki/Full_Mesh_Network_for_Ceph_Server
