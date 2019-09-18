@@ -1,15 +1,10 @@
-> **Warning**: in XCP-ng 7.6, no modified version of qemu-dp is provided yet, due to the discussion at https://github.com/xcp-ng-rpms/qemu-dp/issues/5 not being resolved in the RBD on QEMU connection. However work is in progress to understand and build on the storage stack. Help welcome.
-
-***
-
-For the full discussion about Ceph in XCP-ng, see this forum thread: https://xcp-ng.org/forum/topic/4/ceph-on-xcp-ng
-
-***
-
 Following some working setup and installation guide.
 
-Install EPEL repo
-=================
+# Installation of CEPH on dom0 (optional)
+**IMPORTANT:** these steps are only needed in case you wish to use native ceph client on dom0, in case you want to use iSCSI gateway, you don't need to install anything to your dom0.
+
+## Install EPEL repo
+
 In order to install the needed package we'll need to add extra repos.
 The first one is EPEL:
 ```
@@ -18,8 +13,8 @@ yum install epel-release -y --enablerepo=extras
 > **WARNING**: Remember to disable EPEL (which is automatically turned on after installation).
 > Because EPEL will conflict with XCP upgrade scripts.
 
-Install Ceph Release Repo
-=========================
+## Install Ceph Release Repo
+
 We need to had the repository of the Ceph Version we decided to use.
 This can be done by installing the release package `centos-release-ceph-{version}`.
 Of course you must install only one version of these repository:
@@ -29,8 +24,8 @@ Of course you must install only one version of these repository:
 # yum install centos-release-ceph-luminous --enablerepo=extras
 ```
 
-Install the Ceph Packages
-=========================
+## Install the Ceph Packages
+
 Install the yum-plugin-priority:
 ```
 yum install yum-plugin-priorities --enablerepo='base'
@@ -45,11 +40,9 @@ yum install ceph-common --enablerepo='base,extras,epel'
 
 **Note from stormi, still**: make sure this doesn't overwrite existing libs or packages from original dom0.
 
-Choose your connection mode Ceph
-================================
-> Warning: Ceph is not yet supported at it's best.
-Currently there are many concurrent solution in order to plugin.
-No one of theme are fully tested.
+# Choose your connection mode
+> Warning: Ceph is not yet fully supported, currently there are many concurrent solution in order to plugin.
+Not a single one of these is fully tested.
 
 ## CephFS with Kernel
 CephFS is not the best way to connect but it's probably the most easy way to setup.
@@ -68,6 +61,7 @@ yum install ceph-fuse --enablerepo='base,extras,epel,centos-release-ceph-nautilu
 ```
 
 ## RBD on QEMU
+> **Warning**: in XCP-ng 7.6, no modified version of qemu-dp is provided yet, due to the discussion at https://github.com/xcp-ng-rpms/qemu-dp/issues/5 not being resolved in the RBD on QEMU connection. However work is in progress to understand and build on the storage stack. Help welcome.
 This implementation is currently working on XCP7.5, but broken on XCP7.6 due to the lack of a driver which is not opensource anymore. In order to use Ceph on XCP 7.5 you'll need to install the patched QEMU package:
 Install qemu-dp from the `extras_testing` repository: 
 ```
@@ -88,3 +82,6 @@ This is at this moment the only "officialy" supported way to connect CEPH as it 
 For some reason the chap authentication between gwcli and Xen doesn't seem to be working, so it's recommended to disable it (in case you use no authentication a dedicated network for storage should be used to ensure some security).
 
 **IMPORTANT:** I had many weird glitches with iSCSI connection via ceph gateway in my lab setup (3 gateways and 3 paths on each host) after several days of using it, so please keep in mind that this setup is experimental and unstable
+
+# Links
+For the full discussion about Ceph in XCP-ng, see this forum thread: https://xcp-ng.org/forum/topic/4/ceph-on-xcp-ng
