@@ -81,3 +81,10 @@ To go back to the base version of qemu-dp: `yum downgrade qemu-dp`
 Then install the RBD plugin from this repo: https://github.com/rposudnevskiy/RBDSR
 
 You can follow this discussion about build an open driver for XCP 7.6 here: https://github.com/xcp-ng-rpms/qemu-dp/issues/5
+
+## iSCSI gateway
+This is at this moment the only "officialy" supported way to connect CEPH as it requires no modifications of dom0, it's possible to create multiple CEPH iSCSI gateways following this: https://docs.ceph.com/docs/master/rbd/iscsi-target-cli/
+
+For some reason the chap authentication between gwcli and Xen doesn't seem to be working, so it's recommended to disable it (in case you use no authentication a dedicated network for storage should be used to ensure some security).
+
+**IMPORTANT:** I had many weird glitches with iSCSI connection via ceph gateway in my lab setup (3 gateways and 3 paths on each host) after several days of using it, so please keep in mind that this setup is experimental and unstable
