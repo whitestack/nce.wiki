@@ -83,5 +83,24 @@ For some reason the chap authentication between gwcli and Xen doesn't seem to be
 
 **IMPORTANT:** I had many weird glitches with iSCSI connection via ceph gateway in my lab setup (3 gateways and 3 paths on each host) after several days of using it, so please keep in mind that this setup is experimental and unstable
 
+## LVM on RBD
+This seems to work pretty well so far, just create a block device on ceph with --image-feature option, example:
+
+```
+rbd create --size 300G --image-feature layering xen1
+
+# Map it to all xen hosts in your pool
+rbd map xen1
+
+# edit /etc/lvm/lvm.conf and /etc/lvm/master/lvm.conf on all nodes and add this option
+# otherwise LVM will ignore the rbd block device
+types = [ "rbd", 1024 ]
+
+# create a shared LVM
+xe sr-create name-label='CEPH' shared=true device-config:device=/dev/rbd/rbd/xen1 type=lvm content-type=user
+```
+
+You will probably want to configure ceph further so that the block device is mapped on reboot
+
 # Links
 For the full discussion about Ceph in XCP-ng, see this forum thread: https://xcp-ng.org/forum/topic/4/ceph-on-xcp-ng
