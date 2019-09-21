@@ -6,5 +6,5 @@ It seems that for safety reasons to avoid people using lvmetad in clustered envi
 
 To enable lvmetad:
 * rename it in all locations from lvmetad_ to lvmetad (`which lvmetad_`)
-* enable the system service (`service lvm2-lvmetad start && chkconfig lvm2-lvmetad on`)
 * change configuration files /etc/lvm/lvm.conf and /etc/lvm/master/lvm.conf (`use_lvmetad = 1`)
+* enable the system service (`service lvm2-lvmetad start && chkconfig lvm2-lvmetad on`)
