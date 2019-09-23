@@ -2,6 +2,8 @@
 
 :exclamation: Do NOT use this feature on pools with enabled HA :exclamation: 
 
+TO-DO: explain why? ^^^
+
 ### Using Xen Orchestra
 
 Go into "Advanced" tab of the VM view and enable "Auto power on".
