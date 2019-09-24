@@ -84,6 +84,8 @@ For some reason the chap authentication between gwcli and Xen doesn't seem to be
 **IMPORTANT:** I had many weird glitches with iSCSI connection via ceph gateway in my lab setup (3 gateways and 3 paths on each host) after several days of using it, so please keep in mind that this setup is experimental and unstable
 
 ## LVM on RBD
+**Known issues:** this SR is not allowed to be used for HA state metadata due to LVM backend restrictions within XAPI drivers, so if you want to use HA, you will need to create another type of storage for HA metadata
+
 This seems to work pretty well so far, just create a block device on ceph with --image-feature option, example:
 
 ```
