@@ -22,19 +22,19 @@ _This method works best for finding the device ID by class. The example below th
 
 ## 2. Tell XCP-ng not to use this device ID for Dom0
 
-Add the **`xen-pciback.hide`** parameter to the first `module2` on the first boot entry in `/boot/grub/grub.cfg`
-
-_Before_
-
-`module2 /boot/vmlinuz-4.4-xen [...] plymouth.ignore-serial-consoles`
-
-_After_
-
-`module2 /boot/vmlinuz-4.4-xen [...] plymouth.ignore-serial-consoles`**`xen-pciback.hide=(04:01.0)`**
+Add the **`xen-pciback.hide`** parameter to the kernel boot parameters:
+```bash
+/opt/xensource/libexec/xen-cmdline --set-dom0 xen-pciback.hide=(04:01.0)
+```
 
 > You can hide multiple devices. If you wanted to add another device at `00:19.0` just append it to the parameter.
 > 
-> `module2 /boot/vmlinuz-4.4-xen [...] plymouth.ignore-serial-consoles`**`xen-pciback.hide=(04:01.0)(00:19.0)`**
+> `/opt/xensource/libexec/xen-cmdline --set-dom0 xen-pciback.hide=(04:01.0)(00:19.0)**`
+
+To remove any passthrough devices from dom0:
+```bash
+/opt/xensource/libexec/xen-cmdline --delete-dom0 xen-pciback.hide
+```
 
 ## 3. Reboot the XCP-ng host
 
