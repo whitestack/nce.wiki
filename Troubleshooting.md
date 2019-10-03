@@ -58,6 +58,20 @@ The XAPI database think's that the VM is On / Off. But this are fake news ;-)
 #### Solution
 Restart toolstack on CLI with the command `xe-toolstack-restart`. This just restarts the management services, all running VMs are untouched.
 
+### Rebooting hangs the server
+
+#### Cause
+Unknown, possibly related to the kernel, or BIOS.
+This has been known to occur on a Dell Poweredge T20.
+
+### Solution
+
+Try these steps:
+
+1. Turn off C-States and Intel SpeedStep in the BIOS.
+2. Flash any update(s) to the BIOS firmware.
+3. Append `reboot=pci` to kernel boot parameters. This can be done in `/etc/grub.cfg` or `/etc/grub-efi.cfg`.
+
 # Network Performance
 
 ### I'm getting TCP Offload checksum errors 
