@@ -41,8 +41,8 @@ Remove the grub entry:
 menuentry 'XCP-ng alt' {
         search --label --set root root-bdtixc
         multiboot2 /boot/xen.gz com1=115200,8n1 dom0_mem=1232M,max:1232M watchdog ucode=scan dom0_max_vcpus=1-4 crashkernel=256M,below=4G console=com1,vga vga=mode-0x0311 nmi=ignore
-        module2 /boot/vmlinuz-4.19.58-xen root=LABEL=root-bdtixc ro nolvm hpet=disable xencons=hvc console=hvc0 console=tty0 vga=785 plymouth.ignore-serial-consoles nmi=ignore
-        module2 /boot/initrd-4.19.58-xen.img
+        module2 /boot/vmlinuz-4.19.68-xen root=LABEL=root-bdtixc ro nolvm hpet=disable xencons=hvc console=hvc0 console=tty0 vga=785 plymouth.ignore-serial-consoles nmi=ignore
+        module2 /boot/initrd-4.19.68-xen.img
 }
 ```
 
