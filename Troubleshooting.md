@@ -58,6 +58,8 @@ The XAPI database think's that the VM is On / Off. But this are fake news ;-)
 #### Solution
 Restart toolstack on CLI with the command `xe-toolstack-restart`. This just restarts the management services, all running VMs are untouched.
 
+***
+
 ### Rebooting hangs the server
 
 #### Cause
@@ -71,6 +73,19 @@ Try these steps:
 1. Turn off C-States and Intel SpeedStep in the BIOS.
 2. Flash any update(s) to the BIOS firmware.
 3. Append `reboot=pci` to kernel boot parameters. This can be done in `/etc/grub.cfg` or `/etc/grub-efi.cfg`.
+
+***
+
+### Server loses time on 14th gen Dell hardware
+
+#### Cause
+Unknown, the system keeps listening to the hardware clock instead of trusting NTP
+
+### Solution
+```
+echo "xen" > /sys/devices/system/clocksource/clocksource0/current_clocksource
+  printf '%s\n\t%s\n%s\n' 'if test -f /sys/devices/system/clocksource/clocksource0/current_clocksource; then' 'echo xen > /sys/devices/system/clocksource/clocksource0/current_clocksource' 'fi' >> /etc/rc.local
+```
 
 # Network Performance
 
