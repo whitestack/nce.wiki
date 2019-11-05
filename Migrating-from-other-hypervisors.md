@@ -11,13 +11,16 @@ The fix for this is installing some xen drivers *before* exporting the VM from V
 
 # Microsoft Hyper-V:
 * Remove HyperV tools from every VM if installed.
-* Install an NFS Server somewhere.
+* Install an NFS Server somewhere. (You can also use Win-scp directly from Hyper-V and copy "$uuidger -r".vhd directly to storage and rescan after that)
 * Create an NFS share on that server.
 * Mount the NFS share as a Storage Repository in XenCenter or XOA.
+* Make sure the hyper-v virtual disk is not fixed type, use hyper-v mgmt to convert to dynamic vhd if needed.
 * Copy the VHD file you want to import to the NFS share.
+   -use **uuidgen -r** to generate uuid and use it to rename vhd file. 
 * Create a new VM in xcp-ng with no disks.
 * Attach the VHD from the NFS share to your new VM.
-* Install Xenserver Tools.  
+* Install Xenserver Tools.
+* If everything work well move virtual disk using XCP-ng center from temporary storage to dedicated storage on the fly, VM can be turned on and disk can be online.
 
 # KVM (Libvirt)
 
