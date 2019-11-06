@@ -21,7 +21,8 @@ The fix for this is installing some xen drivers *before* exporting the VM from V
 * Attach the VHD from the NFS share to your new VM.
 * Install Xenserver Tools.
 * If everything work well move virtual disk using XCP-ng center from temporary storage to dedicated storage on the fly, VM can be turned on and disk can be online.
-NOTE: If You lost ability to extend migrated volume (opening journal failed: -2) You need to move disk to another storage, VM should be ON during moving process.
+
+NOTE: If You lost ability to extend migrated volume (opening journal failed: -2) You need to move disk to another storage, VM should be ON during moving process. This issue can occur when vhd files was directly copied to storage folder.
 
 # KVM (Libvirt)
 
