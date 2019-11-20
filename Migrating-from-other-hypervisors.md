@@ -1,3 +1,6 @@
+#Before You start
+Collect info about network cards used in windows VM (ipconfig /all) use same mac address(es) when creating interfaces in xcp-ng this step will help You skip windows activation if system was activated already.
+
 # VMware / VirtualBox:  
 Importing a VMware linux VM, you may encounter an error similar to this on boot:  
 
