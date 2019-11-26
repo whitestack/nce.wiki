@@ -36,6 +36,8 @@ To remove any passthrough devices from dom0:
 ```
 
 ## 2.a) **Known issue** (@borzel 26.11.2019)
+(https://github.com/xcp-ng/xcp/issues/279#issuecomment-557756877)
+
 > [18:17 localhost ~]# /opt/xensource/libexec/xen-cmdline --set-dom0 xen-pciback.hide=(05:00.0)
 > -bash: syntax error near unexpected token `(
 
