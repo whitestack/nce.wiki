@@ -53,7 +53,7 @@ module2 /boot/vmlinuz-4.4-xen [...] plymouth.ignore-serial-consoles
 
 **After**
 ```
-module2 /boot/vmlinuz-4.4-xen [...] plymouth.ignore-serial-consolesxen-pciback.hide=(04:01.0)
+module2 /boot/vmlinuz-4.4-xen [...] plymouth.ignore-serial-consoles xen-pciback.hide=(04:01.0)
 ```
 
 
