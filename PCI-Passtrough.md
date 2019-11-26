@@ -26,7 +26,6 @@ Add the **`xen-pciback.hide`** parameter to the kernel boot parameters:
 ```bash
 /opt/xensource/libexec/xen-cmdline --set-dom0 xen-pciback.hide=(04:01.0)
 ```
-
 > You can hide multiple devices. If you wanted to add another device at `00:19.0` just append it to the parameter.
 > 
 > `/opt/xensource/libexec/xen-cmdline --set-dom0 xen-pciback.hide=(04:01.0)(00:19.0)**`
@@ -35,6 +34,31 @@ To remove any passthrough devices from dom0:
 ```bash
 /opt/xensource/libexec/xen-cmdline --delete-dom0 xen-pciback.hide
 ```
+
+## 2.a) **Known issue** (@borzel 26.11.2019)
+> [18:17 localhost ~]# /opt/xensource/libexec/xen-cmdline --set-dom0 xen-pciback.hide=(05:00.0)
+> -bash: syntax error near unexpected token `(
+
+### Workaround
+Edit /boot/grub/grub.cfg by hand
+
+--> Add the `xen-pciback.hide` parameter to the first `module2` on the first boot entry in `/boot/grub/grub.cfg`
+
+**Before**
+```
+module2 /boot/vmlinuz-4.4-xen [...] plymouth.ignore-serial-consoles
+```
+
+**After**
+```
+module2 /boot/vmlinuz-4.4-xen [...] plymouth.ignore-serial-consolesxen-pciback.hide=(04:01.0)
+```
+
+
+
+
+
+
 
 ## 3. Reboot the XCP-ng host
 
