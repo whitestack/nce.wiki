@@ -111,7 +111,7 @@ yum update
 /!\ Do not run this from an interactive shell directly started from the XCP-ng console (XSConsole). If the updates include an updated `xsconsole` package, the console will be automatically restarted, thus killing the `yum` process in the middle of the update and [leaving the RPM database in an inconsistent state](https://github.com/xenserver/xsconsole/issues/12). Better run it from an ssh session.
 
 #### 3. Check the configuration files
-When `rpm` needs to update configuration files that you had modified previously, there's a conflict of changes. There exists two stragegies, depending on how the RPM was defined:
+When `rpm` needs to update configuration files that you had modified previously, there's a conflict of changes. There exists two strategies, depending on how the RPM was defined:
 * either keep your file and write the new configuration file as `yourfile.rpmnew`.
 * or overwrite your file with the new one and save it as `yourfile.rpmsave`.
 
