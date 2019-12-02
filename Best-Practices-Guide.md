@@ -34,7 +34,7 @@ Reboot to apply.
 # Should I build a pool or use separate hosts?
 
 Build a pool:
-* If you want to live migrate VMs without copying the virtual disks.
+* If you want to live migrate VMs without copying the virtual disks. (Shared storage is mandatory!)
 * If you want to group a large amount of hosts together.
 * **You need**
     * Hosts with the same amount of network cards, the network setup has to be the same on all pool members.
