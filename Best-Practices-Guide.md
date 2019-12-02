@@ -40,7 +40,8 @@ Build a pool:
     * Hosts with the same amount of network cards, the network setup has to be the same on all pool members.
 * **You should use**
     * Shared Storage (NFS, iSCSI or some other sort of non-local storage)
-    * Same or feature compatible CPU's. The pool uses only the CPU features that are present on all CPU's for live migration purposes. If you have a very old CPU in one of the pool members, all the other pool members will only use it's reduced featureset.
+    * Same or feature compatible CPU's: Pools need to be vendor homogeneous - Intel OR AMD, mixing is not possible due to partly different instruction sets)
+The pool uses only the CPU features that are present on all CPU's for live migration purposes. If you have a very old CPU in one of the pool members, all the other pool members will only use it's reduced featureset.
 
 # HVM or PV?
 
