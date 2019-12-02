@@ -51,6 +51,8 @@ For Windows guests, you can either use the guest drivers and tools build by the 
 ## XCP-ng Windows Guest Tools
 Drivers built by the XCP-ng community.
 
+If you choose to use those, make sure to uncheck "Windows Update tools" in the Advanced tab of your VM in Xen Orchestra. Else you may end-up with both our tools and the Citrix ones, which is not good.
+
 **Download**: https://github.com/xcp-ng/win-pv-drivers/releases
 
 ### State of 8.2.2.200-RC1 (and 8.2.2-beta)
