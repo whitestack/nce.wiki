@@ -11,6 +11,8 @@ We maintain two releases in parallel:
 
 If your version is lower than `7.6`, it will not receive updates anymore. To keep benefiting from bugfixes and security fixes you need to [[upgrade|Upgrade Howto]].
 
+See also: [[Releaseplan]]
+
 ## Prerequisites
 #### Access to the repository (obviously)
 Your dom0 system must either have access to the internet, or to a local mirror. In the second case, make sure to update the `baseurl` values in `/etc/yum.repos.d/xcp-ng.repo` to make them point at the local mirror, and keep the mirror regularly synced.
