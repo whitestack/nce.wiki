@@ -36,7 +36,7 @@ If you can't boot from the ISO, there's an alternate method documented at the bo
 Once installed, **keep the system regularly updated** (see [[Updates Howto]]).
 
 ## From command line
-**/!\ Supported across minor releases (e.g. from 7.4 to 7.6), but not supported across major releases (e.g. from 7.6 to 8.0).**
+:warning: **Supported across minor releases (e.g. from 7.4 to 7.6), but not supported across major releases (e.g. from 7.6 to 8.0).** :warning: 
 
 Though it's been successfully tested by numerous people, this method is still considered *slightly riskier* than using the installation ISO, for a few reasons:
 - this upgrade method **does not create a backup of your system**, unlike an upgrade via the installation ISO, so there's no possible return to the previous version (unless reinstalling it from scratch and reconfiguring it).
