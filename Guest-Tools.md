@@ -43,6 +43,9 @@ bash /mnt/Linux/install.sh -d rhel -m 7
 
 The likeliness for the installation to work correctly will depend on how far those distros differ from their "parent".
 
+## Misc
+* [[Installing the xe guest utilities in FreeNAS]]
+
 # Windows guest tools
 **(Do not modify this title: it is used in the guest tools ISO's README)**
 
