@@ -3,6 +3,7 @@ This page details how to upgrade to the latest version of XCP-ng from a previous
 For updates that don't change the version numbers (bugfixes, security fixes), see [[Updates Howto]]
 
 ## Warnings
+
 * Always upgrade and reboot the pool master **FIRST**
     * DON'T use the `Maintenance Mode` in XCP-ng Center. It moves the poolmaster to another host, which has to be avoided in the upgrading procedure.
 * If HA (High Availability) is enabled, disable it before upgrading.
@@ -11,6 +12,7 @@ For updates that don't change the version numbers (bugfixes, security fixes), se
 * [[Install the latest updates|Updates Howto]] **after** upgrading.
 
 ## Known issues that can affect upgrades
+
 * When upgrading from *XCP-ng 7.5 or lower* or from *XenServer*, **it is very important to make sure clustering is not enabled on your pool**. It's a functionality that relies on proprietary software and that is not available in XCP-ng, and having it enabled before the upgrade will lead to XAPI being unable to start due to unexpected data in the database. If it is enabled or you already upgraded, see [this comment](https://github.com/xcp-ng/xcp/issues/94#issuecomment-437838544).
 * If you are upgrading to XCP-ng 7.6 using the installation ISO, make sure to [[update|Updates Howto]] each host just after the upgrade and then reboot again to get the latest fixes. This will fix an issue with **live migration** that has been fixed **after** the release of XCP-ng 7.6: https://github.com/xcp-ng/xcp/issues/72.
 * XenServer (and XCP-ng) 7.6 has a regression that makes live migration with storage motion crash guests that are based on the "Other installation media" template when the source host has a version lower than 7.6 ([reported here to Citrix](https://bugs.xenserver.org/browse/XSO-924)). **This bug has been fixed in latest XCP-ng 7.6 updates**.
@@ -36,6 +38,7 @@ If you can't boot from the ISO, there's an alternate method documented at the bo
 Once installed, **keep the system regularly updated** (see [[Updates Howto]]).
 
 ## From command line
+
 :warning: **Supported across minor releases (e.g. from 7.4 to 7.6), but not supported across major releases (e.g. from 7.6 to 8.0).** :warning: 
 
 Though it's been successfully tested by numerous people, this method is still considered *slightly riskier* than using the installation ISO, for a few reasons:
@@ -48,10 +51,13 @@ On the plus side, it's a lot *faster* provided you have a decent internet connec
 Once upgraded, **keep your system regularly updated** (see [[Updates Howto]]) until the next upgrade.
 
 ### Prerequisites
+
 #### Access to the repository (obviously)
+
 Your dom0 system must either have access to updates.xcp-ng.org, or to a local mirror. In the second case, make sure to update the `baseurl` values in `/etc/yum.repos.d/xcp-ng.repo` to make them point at the local mirror, and keep the mirror up to date, of course.
 
 #### Be cautious with third party repositories and packages
+
 If you have enabled third party repositories (CentOS, EPEL...) in the past, make sure to **disable** them before updating. Otherwise, core packages from your dom0 system can be overwritten with versions of packages that have not been tested in the context of XCP-ng, or lack specific patches. 
 
 Set `enabled=0` in the relevant files in `/etc/yum.repos.d/`. Warning: when added, the EPEL repository is automatically enabled. Make sure to disable it right away and use this syntax instead to install anything from it: `yum install packagename --enablerepo='epel'`.
@@ -64,6 +70,7 @@ In any case, installing extra packages from outside the XCP-ng repositories can 
 More at [[Additional packages]].
 
 ### Precautions
+
 The [precautions that apply to regular updates](https://github.com/xcp-ng/xcp/wiki/Updates-Howto#precautions) also apply to the upgrade process.
 
 Check them carefully.
@@ -104,6 +111,7 @@ In the commands below your shell will automatically replace `$VER` with the valu
   ```
 
 #### 2. Upgrade the system's packages
+
 ```
 yum update
 ```
@@ -122,7 +130,7 @@ If you haven't modified configuration files that `rpm` wants to update, there wi
 /!\ There is an exception: always ignore the `/etc/cron.d/logrotate.cron.rpmsave` file. Citrix team named that file this way so that it is ignored by cron. It is used only with legacy partitioning, where no `/var/log` partition exists, and triggers a very aggressive log rotation. Leave it alone.
 
 #### 4. Reboot the host
-**ALWAYS REBOOT THE POOL MASTER FIRST.**
+:warning: **ALWAYS REBOOT THE POOL MASTER FIRST.** :warning:
 
 ## Upgrade from XenServer
 
