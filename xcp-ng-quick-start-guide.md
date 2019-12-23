@@ -2,10 +2,10 @@ Hi,
 
 this is a guide to quick install and pepare XCP-ng for a production environement.
 
-In this example we will using thin (ext3) local storage. Later on I'll provide mor information about using SAN-storage.
+In this example we will be using thin (ext3) local storage. Later on I'll provide more information about using SAN-storage.
 
 1. Install XCP-ng from available iso image
-2. During install unselect all available storage options. I've discovered a bug in xenserver setup - even if You select option to create thin storage during xcp-ng or xenserver setup it will not work (Note from borzel: where is the link to that?)
+2. During install unselect all available storage options. I've discovered a bug in xenserver setup - even if You select the option to create thin storage during xcp-ng or xenserver setup it will not work (Note from borzel: where is the link to that?)
 
 # Creating SRs
 * Create THIN-sr (default ext3)
