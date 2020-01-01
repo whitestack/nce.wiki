@@ -185,6 +185,7 @@ The configuration of the virtual machine will use mostly emulated components for
 The VM settings :
 
 * **CPU configuration** : host-model or host-passthrough (mandatory, prefer host-passthrough)
+* **Boot loader**: use BIOS rather than UEFI. The installation may complete successfully but it may not boot up.
 * **Memory** : 4GB minimum / 8GB recommended
 * **Disk Controller** : LSI Logic SCSI
 * **Disk**: at least 50GiB
