@@ -174,7 +174,9 @@ Like VMware, you must first enable the nested virtualization feature on your hos
 
     `options kvm_intel nested=1`
 
-_Note from the author : I do not have machines using AMD CPUs, so I can not provide any informations and testing any steps on this topic for AMD. Contributions are welcome._
+### Configure KVM nested virtualization (AMD)
+
+On recent kernels, when enabling AMD virtualization in the BIOS, it should enable nested virtualization without any further configuration. Verify that `cat /sys/module/kvm_amd/parameters/nested` returns `1`.
 
 ### XCP-ng virtual machine settings
 
@@ -185,6 +187,7 @@ The VM settings :
 * **CPU configuration** : host-model or host-passthrough (mandatory, prefer host-passthrough)
 * **Memory** : 4GB minimum / 8GB recommended
 * **Disk Controller** : LSI Logic SCSI
+* **Disk**: at least 50GiB
 * **Network** : E1000
 
 Finally, install/use XCP-ng !
