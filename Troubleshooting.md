@@ -26,6 +26,7 @@ If you have subscribed to [Pro support](https://xcp-ng.com/), well, don't hesita
 * [Windows Management Agent / Windows PV-Tools](#windows-management-agent--windows-pv-tools)
 * [After Upgrade](#after-upgrade)
 * [iSCSI Troubleshooting](#iscsi-troubleshooting)
+* [Reset root password](#reset-root-password)
 * [XenStore related issues](#xenstore-related-issues)
 # Common Problems
 
@@ -282,7 +283,7 @@ primitive p_iscsi_lun_1 iSCSILogicalUnit \
 Hi, this is a small trick I had to use once [(original article)](https://linuxconfig.org/how-to-reset-an-administrative-root-password-on-xenserver-7-linux) 
 
 * Reboot your XenServer into Grub boot menu.
-* Use arrows to locate an appropriate XenServer boot menu entry and press '**e**' key to edit boot options.
+* Use arrows keys to locate an appropriate XenServer boot menu entry and press > '**e**' key to edit boot options.
 * Locate read-only parameter **ro** and replace it with **rw**. Furthermore, locate keyword **splash** and replace it with **init=/bin/bash**.
 * **Hit F10** to boot into single mode
 * Once in single mode use **passwd** command to reset your XenServer's root password
