@@ -278,20 +278,16 @@ primitive p_iscsi_lun_1 iSCSILogicalUnit \
 ***
 
 # Reset root password
-First, reboot your XenServer into Grub boot menu. Use arrows to locate an appropriate XenServer boot menu entry and press 'e' key to edit boot options.
-While in the editing mode locate read-only parameter ro and replace it with rw. Furthermore, locate keyword splash and replace it with init=/bin/bash.
-Once you changed the boot meny entry, hit F10 thus you will boot into a single mode
-Once you enter into a single mode use passwd command to reset your XenServer's root password: 
 
-reboot xenserver
-New root password
-If everyting went well you should now be able to login with your new XenServer password:
-xenserver started after reboot
-test your new reset xenserver root password
-If everyting went well you should now be able to login with your new XenServer password
-See the [Xen doc](https://wiki.xenproject.org/wiki/Debugging_Xen#Debugging_Xenstore_Problems).
+Hi, this is a small trick I had to use once [(original article)](https://linuxconfig.org/how-to-reset-an-administrative-root-password-on-xenserver-7-linux) 
 
-The `XENSTORED_TRACE` being enabled might give usefull information.
+* Reboot your XenServer into Grub boot menu.
+* Use arrows to locate an appropriate XenServer boot menu entry and press '**e**' key to edit boot options.
+* Locate read-only parameter **ro** and replace it with **rw**. Furthermore, locate keyword **splash** and replace it with **init=/bin/bash**.
+* **Hit F10** to boot into single mode
+* Once in single mode use **passwd** command to reset your XenServer's root password
+* Reboot xenserver by entering the command **exec /usr/sbin/init**
+* If everyting went well you should now be able to login with your new XenServer password.
 
 # XenStore related issues
 
