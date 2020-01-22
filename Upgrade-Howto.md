@@ -98,9 +98,9 @@ In the commands below your shell will automatically replace `$VER` with the valu
 
 * Download the files
   ```
-  wget https://updates.xcp-ng.org/7/xcp-ng-$VER.repo -O xcp-ng-$VER.repo
-  wget https://updates.xcp-ng.org/7/SHA256SUMS -O SHA256SUMS
-  wget https://updates.xcp-ng.org/7/SHA256SUMS.asc -O SHA256SUMS.asc
+  wget https://updates.xcp-ng.org/8/xcp-ng-$VER.repo -O xcp-ng-$VER.repo
+  wget https://updates.xcp-ng.org/8/SHA256SUMS -O SHA256SUMS
+  wget https://updates.xcp-ng.org/8/SHA256SUMS.asc -O SHA256SUMS.asc
   ```
 * Follow the steps at [[How-to-check-the-authenticity-of-files-downloaded-from-XCP-mirrors#check-a-repository-repo-file]]
 * Install the verified repository file so that yum uses it.
