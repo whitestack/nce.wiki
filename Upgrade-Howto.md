@@ -37,7 +37,34 @@ If you can't boot from the ISO, there's an alternate method documented at the bo
 
 Once installed, **keep the system regularly updated** (see [[Updates Howto]]).
 
+## Using the installation when you can't boot from it: remote upgrade
+
+This is an alternate method if you can't boot from the installation ISO.
+
+If you do not have access to your server or remote KVM in order to upgrade using the interactive ISO installer, you can initiate an automatic reboot and upgrade process using the following procedure:
+
+* Unpack/extract the XCP-NG ISO to a folder on an HTTP server. Make sure not to miss the hidden .treeinfo file (common mistake if you `cp` the files with `*`). 
+* Get the UUID of your host by running the below command:
+  ```
+  xe host-list
+  ```
+* Using that host UUID, as well as the URL to the folder hosting the unpacked XCP-NG ISO, run the following command to test access:
+  ```
+  xe host-call-plugin plugin=prepare_host_upgrade.py host-uuid=750d9176-6468-4a08-8647-77a64c09093e fn=testUrl args:url=http://<ip-address>/xcp-ng/unpackedexample/
+```
+  The returned output must be true to continue.
+* Now tell the host to automatically boot to the ISO and upgrade itself on next reboot (using the UUID and URL from before):
+  ```
+  xe host-call-plugin plugin=prepare_host_upgrade.py host-uuid=750d9176-6468-4a08-8647-77a64c09093e fn=main args:url=http://<ip-address>/xcp-ng/unpackedexample/
+  ```
+  The output should also be true. It has created a temporary entry in the grub bootloader which will automatically load the upgrade ISO on the next boot. It then automatically runs the XCP-NG upgrade with no user intervention required. It will also backup your existing XenServer dom0 install to the secondary backup partition, just like the normal upgrade.
+* To start the process, just tell the host to reboot. It is best to watch the progress by using KVM if it's available, but if not, it should proceed fine and boot into upgraded XCP-NG in 10 to 20 minutes.
+
+Note: it has been brought to our attention that [a DHCP server may be necessary during the upgrade](https://xcp-ng.org/forum/topic/2480/unattended-upgrade-requires-dhcp).
+
 ## From command line
+
+A.k.a. yum-style upgrade.
 
 :warning: **Supported across minor releases (e.g. from 7.4 to 7.6), but not supported across major releases (e.g. from 7.6 to 8.0).** :warning: 
 
