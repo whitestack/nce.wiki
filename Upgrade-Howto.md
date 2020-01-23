@@ -37,11 +37,12 @@ Steps:
 * [[Check the authenticity and the integrity of the downloaded ISO|How-to-check-the-authenticity-of-files-downloaded-from-XCP-mirrors#check-an-iso-image]].
 * Follow the installation procedure on the [download page](https://xcp-ng.org/download/).
 * When offered the choice, choose to upgrade your existing XCP-ng installation.
-* After the upgrade completed, reboot your host and then [[install the updates|Updates Howto]] that have been released after the installation ISO was created, and reboot. They can fix bugs and/or security issues.
-
-If you can't boot from the ISO, there's an alternate method documented at the bottom of https://xcp-ng.org/blog/2018/06/11/migrate-from-xenserver-to-xcp-ng/.
+* After the upgrade completed, reboot your host.
+* Then [[install the updates|Updates Howto]] that have been released after the installation ISO was created, and reboot. They can fix bugs and/or security issues.
 
 Once installed, **keep the system regularly updated** (see [[Updates Howto]]).
+
+If you can't boot from the ISO, see the next section.
 
 ## Using the installation when you can't boot from it: remote upgrade
 
@@ -49,12 +50,12 @@ This is an alternate method if you can't boot from the installation ISO.
 
 If you do not have access to your server or remote KVM in order to upgrade using the interactive ISO installer, you can initiate an automatic reboot and upgrade process using the following procedure:
 
-* Unpack/extract the XCP-NG ISO to a folder on an HTTP server. Make sure not to miss the hidden .treeinfo file (common mistake if you `cp` the files with `*`). 
+* Unpack/extract the XCP-ng ISO to a folder on an HTTP server. Make sure not to miss the hidden .treeinfo file (common mistake if you `cp` the files with `*`). 
 * Get the UUID of your host by running the below command:
   ```
   xe host-list
   ```
-* Using that host UUID, as well as the URL to the folder hosting the unpacked XCP-NG ISO, run the following command to test access:
+* Using that host UUID, as well as the URL to the folder hosting the unpacked XCP-ng ISO, run the following command to test access:
   ```
   xe host-call-plugin plugin=prepare_host_upgrade.py host-uuid=750d9176-6468-4a08-8647-77a64c09093e fn=testUrl args:url=http://<ip-address>/xcp-ng/unpackedexample/
   ```
@@ -63,10 +64,13 @@ If you do not have access to your server or remote KVM in order to upgrade using
   ```
   xe host-call-plugin plugin=prepare_host_upgrade.py host-uuid=750d9176-6468-4a08-8647-77a64c09093e fn=main args:url=http://<ip-address>/xcp-ng/unpackedexample/
   ```
-  The output should also be true. It has created a temporary entry in the grub bootloader which will automatically load the upgrade ISO on the next boot. It then automatically runs the XCP-NG upgrade with no user intervention required. It will also backup your existing XenServer dom0 install to the secondary backup partition, just like the normal upgrade.
-* To start the process, just tell the host to reboot. It is best to watch the progress by using KVM if it's available, but if not, it should proceed fine and boot into upgraded XCP-NG in 10 to 20 minutes.
+  The output should also be true. It has created a temporary entry in the grub bootloader which will automatically load the upgrade ISO on the next boot. It then automatically runs the XCP-ng upgrade with no user intervention required. It will also backup your existing XenServer dom0 install to the secondary backup partition, just like the normal upgrade.
+* To start the process, just tell the host to reboot. It is best to watch the progress by using KVM if it's available, but if not, it should proceed fine and boot into upgraded XCP-ng in 10 to 20 minutes.
+* Then [[install the updates|Updates Howto]] that have been released after the installation ISO was created, and reboot. They can fix bugs and/or security issues.
 
 Note: it has been brought to our attention that [a DHCP server may be necessary during the upgrade](https://xcp-ng.org/forum/topic/2480/unattended-upgrade-requires-dhcp).
+
+Once upgraded, **keep the system regularly updated** (see [[Updates Howto]]).
 
 ## From command line
 
