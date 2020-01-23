@@ -142,9 +142,9 @@ See the [dedicated Wiki section](https://github.com/xcp-ng/xcp/wiki/Upgrade-from
 
 Live migration **should work** from any older XenServer/XCP-ng toward the latest release. However, there's some cases where it doesn't. For example, XenServer (and XCP-ng) 7.6 has a regression that makes live migration with storage motion crash guests that are based on the "Other installation media" template when the source host has a version lower than 7.6 ([reported here to Citrix](https://bugs.xenserver.org/browse/XSO-924)). But **this bug has been fixed in latest XCP-ng 7.6 updates**.
 
-### Alternatrive migration solutions
+### Alternative VM migration solutions
 
 * clone/copy your VM before trying to live migrate. In case it fails, you won't have any surprise
-* offline migration has a 100% success rate if you can afford VM downtime
+* offline migration is the safest if you can afford VM downtime
 * an hybrid solution is to use Xen Orchestra continous replication to avoid downtime
 * restore Xen Orchestra backup on latest XCP-ng version will also work
