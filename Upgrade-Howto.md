@@ -17,6 +17,12 @@ For updates that don't change the version numbers (bugfixes, security fixes), se
 * If you are upgrading to XCP-ng 7.6 using the installation ISO, make sure to [[update|Updates Howto]] each host just after the upgrade and then reboot again to get the latest fixes. This will fix an issue with **live migration** that has been fixed **after** the release of XCP-ng 7.6: https://github.com/xcp-ng/xcp/issues/72.
 * XenServer (and XCP-ng) 7.6 has a regression that makes live migration with storage motion crash guests that are based on the "Other installation media" template when the source host has a version lower than 7.6 ([reported here to Citrix](https://bugs.xenserver.org/browse/XSO-924)). **This bug has been fixed in latest XCP-ng 7.6 updates**.
 
+## Available upgrade methods
+
+There exist 3 upgrade methods, detailed below:
+* Using the installation ISO (recommended).
+* Using the installation when you can't boot from it: remote upgrade.
+* From command line a.k.a. yum-style upgrade. Only for point version upgrades.
 
 ## Using the installation ISO (recommended)
 
@@ -51,7 +57,7 @@ If you do not have access to your server or remote KVM in order to upgrade using
 * Using that host UUID, as well as the URL to the folder hosting the unpacked XCP-NG ISO, run the following command to test access:
   ```
   xe host-call-plugin plugin=prepare_host_upgrade.py host-uuid=750d9176-6468-4a08-8647-77a64c09093e fn=testUrl args:url=http://<ip-address>/xcp-ng/unpackedexample/
-```
+  ```
   The returned output must be true to continue.
 * Now tell the host to automatically boot to the ISO and upgrade itself on next reboot (using the UUID and URL from before):
   ```
@@ -68,10 +74,10 @@ A.k.a. yum-style upgrade.
 
 :warning: **Supported across minor releases (e.g. from 7.4 to 7.6), but not supported across major releases (e.g. from 7.6 to 8.0).** :warning: 
 
-Though it's been successfully tested by numerous people, this method is still considered *slightly riskier* than using the installation ISO, for a few reasons:
+Though it's been successfully tested by numerous people, this method is still considered *riskier* than using the installation ISO:
 - this upgrade method **does not create a backup of your system**, unlike an upgrade via the installation ISO, so there's no possible return to the previous version (unless reinstalling it from scratch and reconfiguring it).
 - there are more things that can go wrong when you upgrade lots of packages one by one than when you reinstall from scratch (which is what the installation ISO does, without losing your data of course).
-- additional packages installed on the system from CentOS, EPEL or third party repositories can sometimes make the upgrade fail.
+- additional packages installed by the user on the system from CentOS, EPEL or third party repositories can sometimes make the upgrade fail.
 
 On the plus side, it's a lot *faster* provided you have a decent internet connection or a local mirror, and changes you have made to the host are retained.
 
