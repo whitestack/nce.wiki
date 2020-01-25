@@ -4,7 +4,7 @@ You only use the space your VM has filled with data.
 
 **Thick Provisioned**
 
-You use the space your VM disks size.
+You use the space of your VMs disk(s) size.
 
 
 <table>
