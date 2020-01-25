@@ -1,3 +1,9 @@
+**Thin Provisioned**
+You only use the space your VM has filled with data.
+
+**Thick Provisioned**
+You use the space your VM disks size.
+
 <table>
   <tr>
     <th>Type of Storage Repository</th>
