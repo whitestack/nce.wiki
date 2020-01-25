@@ -2,8 +2,8 @@
   <tr>
     <th>Type of Storage Repository</th>
     <th>Name</th>
-    <th>Thin</th>
-    <th>Thick</th>
+    <th>Thin Provisioned</th>
+    <th>Thick Provisioned</th>
   </tr>
   <tr>
     <td rowspan="4">file based</td>
