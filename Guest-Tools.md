@@ -1,6 +1,6 @@
 # Linux Guest Tools
 
-* should work like in Citrix :registered: XenServer :registered:
+* Works the same as Citrix :registered: XenServer :registered: - use XCP-ng Center or XOA to mount the guest-tools.iso to the VM, then follow the below.
 
 ## Debian, Ubuntu (deb based)
 For a Debian VM, it's pretty simple, as root:
