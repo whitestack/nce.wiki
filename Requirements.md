@@ -34,5 +34,8 @@ XCP-ng requires an IPv4 network for management and storage traffic.
 ## Misc
 
 * Ensure that the time setting in the BIOS of your server is set to the current time in UTC.
+
+* Ensure that that server power plan isn't configured to use a BIOS-managed profile. Depending on the workload, it may cause a big performance penalty due to aggressive down clock and higher latencies in frequency scaling. If power consumption and heat are concerns, set "OS/Hypervisor-managed". For maximum performance (and no energy savings), set "Performance". The profile names vary from server vendors.
+
 * In some support cases, serial console access is required for debug purposes. When setting up the XCP-ng configuration, we recommend that you configure serial console access. For hosts that do not have physical serial port or where suitable physical infrastructure is not available, investigate whether you can configure an embedded management device. For example, Dell DRAC or HP iLO.
 
