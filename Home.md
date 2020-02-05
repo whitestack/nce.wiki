@@ -67,6 +67,9 @@ This is a community-contributed wiki that anyone with a github account can modif
 * [[VLAN Trunking in a VM]]
 * [[Add extra route to a network]]
 
+## Compute
+* [[NUMA Affinity]]
+
 ## Miscellaneous
 * [[Docker in XCP-ng]]
 * [[USB Pass-Through]]
