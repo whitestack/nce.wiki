@@ -4,6 +4,54 @@
 
 You can report issues [here](https://github.com/xcp-ng/xcp/issues).
 
+# In XCP-ng 8.1
+
+The package is named as `kernel-alt` ("alternate" or "another long term" kernel) for XCP-NG 8.
+
+It is kernel 4.19, as the main kernel, but with all updates from the linux 4.19 branch applied.
+
+## Installation
+You can install it using
+
+```
+yum install kernel-alt --enablerepo=xcp-ng-testing
+```
+
+### Boot
+Create grub entry at 0 (`/boot/grub/grub.cfg`) and adapt the values to your system:
+
+```
+menuentry 'XCP-ng alt' {
+        search --label --set root root-bdtixc
+        multiboot2 /boot/xen.gz com1=115200,8n1 dom0_mem=1232M,max:1232M watchdog ucode=scan dom0_max_vcpus=1-4 crashkernel=256M,below=4G console=com1,vga vga=mode-0x0311 nmi=ignore
+        module2 /boot/vmlinuz-4.19.102-xen root=LABEL=root-bdtixc ro nolvm hpet=disable xencons=hvc console=hvc0 console=tty0 vga=785 plymouth.ignore-serial-consoles nmi=ignore
+        module2 /boot/initrd-4.19.102-xen.img
+}
+```
+
+Pay special attention to "--set root **root-bdtixc**" and "root=LABEL=**root-bdtixc**" to match it with your root label.
+
+Reboot and you are set!
+
+## Uninstall
+
+Remove the grub entry:
+
+```
+menuentry 'XCP-ng alt' {
+        search --label --set root root-bdtixc
+        multiboot2 /boot/xen.gz com1=115200,8n1 dom0_mem=1232M,max:1232M watchdog ucode=scan dom0_max_vcpus=1-4 crashkernel=256M,below=4G console=com1,vga vga=mode-0x0311 nmi=ignore
+        module2 /boot/vmlinuz-4.19.102-xen root=LABEL=root-bdtixc ro nolvm hpet=disable xencons=hvc console=hvc0 console=tty0 vga=785 plymouth.ignore-serial-consoles nmi=ignore
+        module2 /boot/initrd-4.19.102-xen.img
+}
+```
+
+Then reboot. If you want to remove it completely:
+
+```
+yum remove kernel-alt
+```
+
 # In XCP-ng 8.0
 
 The package is named as `kernel-alt` ("alternate" or "another long term" kernel) for XCP-NG 8.
