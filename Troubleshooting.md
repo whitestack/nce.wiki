@@ -87,6 +87,20 @@ Unknown, the system keeps listening to the hardware clock instead of trusting NT
 echo "xen" > /sys/devices/system/clocksource/clocksource0/current_clocksource
   printf '%s\n\t%s\n%s\n' 'if test -f /sys/devices/system/clocksource/clocksource0/current_clocksource; then' 'echo xen > /sys/devices/system/clocksource/clocksource0/current_clocksource' 'fi' >> /etc/rc.local
 ```
+----
+### Async Tasks/Commands Hang or Execute Extremely Slowly
+
+#### Cause
+This symptom can be caused by a variety of issues including Raid degradation, aging HDD's, slow network storage, and external hard drives/usbs. While extremely unintuitive, even a single slow storage device physically connected (attached or unattached to a VM) can cause your entire host to hang during operation.
+
+#### Solution
+1. Begin by unplugging any external USB hubs, hard drives, and USBs.
+2. Run a command such as starting a VM to see if the issue remains.
+3. If the command still hangs, physically check to see if your HDDs/SSDs are all functioning normally and any raid arrays you are using are in a clean non-degraded state.
+4. If these measures fail, login to your host and run `cat /var/log/kern.log | grep hung`. If this returns `"echo 0 > /proc/sys/kernel/hung_task_timeout_secs" disables this message.` your lvm layer may be hanging during storage scans. This could be caused by a drive that is starting to fail but has not hard failed yet. 
+5. If all these measures fail, collect the logs and make your way to the forum for help. 
+
+----
 
 # Network Performance
 
@@ -125,7 +139,7 @@ The PIF UUID can be found by executing:
 ### I got the error message "Windows Management Agent failed to install" directly after installing it
 
 #### Cause
-There was a issue with the installing of the drivers certificate, so the drivers did not load silently.
+There was an issue with the installing of the drivers certificate, so the drivers did not load silently.
 
 #### Solution
 Resolved with version 8.2.2.200-RC1 and newer.
@@ -144,7 +158,7 @@ Resolved with version 8.2.2.200-RC1 and newer.
 2. remove any leftover `XenServer` devices from device manager, also display hidden `XenServer` devices and remove them!
     * To show hidden devices in Device Manager: `View -> Show Hidden Devices`
 
-##### Cause b) There was a issue with the installing of the drivers certificate, so the drivers did not load silently
+##### Cause b) There was an issue with the installing of the drivers certificate, so the drivers did not load silently
 
 Resolved with version 8.2.2.200-RC1 and newer.
 
@@ -154,7 +168,7 @@ Resolved with version 8.2.2.200-RC1 and newer.
 
 #### Cause and solution: 
 
-There was a issue with the installing of the drivers certificate, so the drivers did not load silently. 
+There was an issue with the installing of the drivers certificate, so the drivers did not load silently. 
 
 Resolved with version 8.2.2.200-RC1 and newer.
 
@@ -164,7 +178,7 @@ Resolved with version 8.2.2.200-RC1 and newer.
 
 ##### Cause
 
-There was a issue with the installing of the drivers certificate, so the drivers did not load silently. 
+There was an issue with the installing of the drivers certificate, so the drivers did not load silently. 
 
 #### Possible Solutions
 
@@ -181,12 +195,12 @@ There was a issue with the installing of the drivers certificate, so the drivers
 ### The Server stays in Maintenance Mode
 
 #### Causes and Solutions
-* You enabled the maintanance mode and forgot about it.
+* You enabled the maintenance mode and forgot about it.
     * No big deal, just exit maintenance mode :-)
 * The server is still booting.
     * Take your time and let him boot up :-) this takes sometimes some time, but typically not longer than some minutes.
 * A Storage Repository (SR) could not be attached.
-    * Check the coressponding disk(s), network(s) and setting(s). Follow the [3-Step-Guide](#general).
+    * Check the corresponding disk(s), network(s) and setting(s). Follow the [3-Step-Guide](#general).
 * There is a serious problem.
     * Follow the [3-Step-Guide](#general). 
 
@@ -195,7 +209,7 @@ There was a issue with the installing of the drivers certificate, so the drivers
 ### Some of my VMs do not start. Error: "This operation cannot be performed because the specified virtual disk could not be found."
 
 #### Cause
-It's mostly releated to an inserted iso that is no longer accessible.
+It's mostly related to an inserted iso that is no longer accessible.
 
 #### Solution
 Eject the iso on those VM's.
@@ -248,7 +262,7 @@ SR_BACKEND_FAILURE_47(, The SR is not available [opterr=Error reporting error, u
 
 ```
 
-* possible and missleading error message on storage servers
+* possible and misleading error message on storage servers
 
 ```
 kernel: [11219.445255] rx_data returned 0, expecting 48.
@@ -285,13 +299,13 @@ Hi, this is a small trick I had to use once [(original article)](https://linuxco
 * Reboot your XenServer into Grub boot menu.
 * Use arrows keys to locate an appropriate XenServer boot menu entry and press **e** key to edit boot options.
 * Locate read-only parameter **ro** and replace it with **rw**. Furthermore, locate keyword **splash** and replace it with **init=/bin/bash**.
-* **Hit F10** to boot into single mode
-* Once in single mode use **passwd** command to reset your XenServer's root password
+* **Hit F10** to boot into single-mode
+* Once in single-mode use **passwd** command to reset your XenServer's root password
 * Reboot xenserver by entering the command **exec /usr/sbin/init**
-* If everyting went well you should now be able to login with your new XenServer password.
+* If everything went well you should now be able to login with your new XenServer password.
 
 # XenStore related issues
 
 See the [Xen doc](https://wiki.xenproject.org/wiki/Debugging_Xen#Debugging_Xenstore_Problems).
 
-The `XENSTORED_TRACE` being enabled might give usefull information.
+The `XENSTORED_TRACE` being enabled might give useful information.
