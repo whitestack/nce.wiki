@@ -34,7 +34,7 @@ To make it work on XCP-ng 7.6, you need to modify `/etc/sparse_dd.conf`. Locate 
 unbuffered = false
 ```
 
-Also install ZFS packages built for XCP-ng:
+Also install ZFS packages built for XCP-ng (In 8.0 there's no xcp-ng-extras. I think even in 7.6 you don't need it. Just install zfs from the default repositories with yum install.):
 ```
 yum install --enablerepo="xcp-ng-extras" kmod-spl-4.4.0+10 kmod-zfs-4.4.0+10 spl zfs
 ```
@@ -101,7 +101,7 @@ zpool iostat -v 1
 Restore the original `sparse_dd.conf`.
 
 ## Updates
-Run the above `yum install` commands again after every [[system update|Updates howto]] if they involve a kernel with a newer version number. It's also a good idea to regularly check what packages would `yum update --enablerepo='xcp-ng-extras'` update, then decide which ones you need.
+Run the above `yum install` commands again after every [[system update|Updates howto]] if they involve a kernel with a newer version number. It's also a good idea to regularly check what packages would `yum update --enablerepo='xcp-ng-extras'` update, then decide which ones you need.  (In 8.0 there's no xcp-ng-extras. I think even in 7.6 you don't need it. Just install zfs from the default repositories with yum install.)
 
 ## System upgrades
 [[System upgrades|Upgrade Howto]] through the installation ISO image will not retain the changes made on the system.
