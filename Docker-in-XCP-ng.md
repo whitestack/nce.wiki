@@ -6,10 +6,10 @@ To install the XCP-ng plugin to communicate with Docker VMs, just `yum install x
 
 ## Configuration
 
-There is two ways to use the newest exposed Docker features:
+There are two ways to use the newest exposed Docker features:
 
-* install a CoreOS VM
-* transform an existing VM in supported Docker VM
+* Install a CoreOS VM
+* Transform an existing VM in supported Docker VM
 
 ### CoreOS
 
