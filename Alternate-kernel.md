@@ -2,7 +2,7 @@ We provide an alternate kernel on XCP-ng 8.0 and above, named `kernel-alt`. It i
 
 This kernel is mainly targeted at:
 * Testing whether kernel.org fixes improve situations where the main kernel and drivers have issues on specific hardware.
-* Allowing a system to work temporarily until we fix the main kernel. **For this to happen, you need to tell us if you are in a situation where the main kernel doesn't work whereas the alternate kernel does!**
+* Allowing a system to work temporarily when the main kernel has an issue regarding your specific hardware, until we can fix the main kernel. **For this to happen, you need to tell us if you are in a situation where the main kernel doesn't work whereas the alternate kernel does!**
 
 Report issues [here](https://github.com/xcp-ng/xcp/issues).
 
