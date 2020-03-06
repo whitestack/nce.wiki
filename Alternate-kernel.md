@@ -6,8 +6,6 @@ This kernel is mainly targeted at:
 
 Report issues [here](https://github.com/xcp-ng/xcp/issues).
 
-# How to install our experimental alternate kernel package
-
 ## In XCP-ng 8.1
 
 ### During system installation
