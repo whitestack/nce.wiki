@@ -118,6 +118,10 @@ If for some reason you want to upgrade to XCP-ng 7.6 from an earlier release alt
 
 Else let's start: open a terminal to your XCP-ng server, as root.
 
+:warning: **ALWAYS START WITH THE POOL MASTER.** :warning:
+
+#### 0. Migrate the VMs to another host or shutdown or suspend them
+
 #### 1. Download and verify the yum `.repo` file
 We will download the repository file that will tell yum where to download the packages from, and we will verify its authenticity and its integrity.
 
@@ -155,8 +159,6 @@ In the commands below your shell will automatically replace `$VER` with the valu
 yum update
 ```
 
-/!\ Do not run this from an interactive shell directly started from the XCP-ng console (XSConsole). If the updates include an updated `xsconsole` package, the console will be automatically restarted, thus killing the `yum` process in the middle of the update and [leaving the RPM database in an inconsistent state](https://github.com/xenserver/xsconsole/issues/12). Better run it from an ssh session.
-
 #### 3. Check the configuration files
 When `rpm` needs to update configuration files that you had modified previously, there's a conflict of changes. There exists two strategies:
 * either keep your file and write the new configuration file as `yourfile.rpmnew`.
@@ -169,7 +171,7 @@ If you haven't modified configuration files that `rpm` wants to update, there wi
 /!\ There is an exception: always ignore the `/etc/cron.d/logrotate.cron.rpmsave` file. Citrix team named that file this way so that it is ignored by cron. It is used only with legacy partitioning, where no `/var/log` partition exists, and triggers a very aggressive log rotation. Leave it alone.
 
 #### 4. Reboot the host
-:warning: **ALWAYS REBOOT THE POOL MASTER FIRST.** :warning:
+
 
 ## Upgrade from XenServer
 
