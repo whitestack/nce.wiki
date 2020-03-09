@@ -135,7 +135,9 @@ In the commands below your shell will automatically replace `$VER` with the valu
 
 * Download the files
   ```
+  # the repository file
   wget https://updates.xcp-ng.org/8/xcp-ng-$VER.repo -O xcp-ng-$VER.repo
+  # sums and signatures to verify it
   wget https://updates.xcp-ng.org/8/SHA256SUMS -O SHA256SUMS
   wget https://updates.xcp-ng.org/8/SHA256SUMS.asc -O SHA256SUMS.asc
   ```
