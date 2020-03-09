@@ -116,9 +116,11 @@ Check them carefully.
 
 If for some reason you want to upgrade to XCP-ng 7.6 from an earlier release although 8.0 or more is available, see [[Yum Upgrade towards XCP ng 7.6]].
 
-Else let's start: open a terminal to your XCP-ng server, as root.
+:warning: **Proceed one host at a time. Do not `yum update` all hosts at once to "save time".** :warning:
 
 :warning: **ALWAYS START WITH THE POOL MASTER.** :warning:
+
+Let's start: open a terminal to your XCP-ng server, as root.
 
 #### 0. Migrate the VMs to another host or shutdown or suspend them
 
