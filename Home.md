@@ -92,7 +92,7 @@ This is a community-contributed wiki that anyone with a github account can modif
 * [[Custom kernel driver Howto]]
 * [[Client Tools Development]]
 * [[Concepts (Development Ideas)]]
-* [[Alternate kernel (experimental)|Alternate kernel]]
+* [[Alternate kernel|Alternate kernel]]
 * [[Serial Console for nested XCP NG]]
 * [[Modifying the installer]]
 * [[Creating legacy storage drivers]]
