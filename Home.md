@@ -96,4 +96,4 @@ This is a community-contributed wiki that anyone with a github account can modif
 * [[Serial Console for nested XCP NG]]
 * [[Modifying the installer]]
 * [[Creating legacy storage drivers]]
-* [[Building the XAPI]]
+* [[Building locally the XAPI]]
