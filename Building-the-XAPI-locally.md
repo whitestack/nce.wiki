@@ -14,4 +14,5 @@ Here are the steps:
 - Build the XAPI:
     - Go to the dir where your `xen-api` code base is.
     - Run `opam install . --deps-only -t`, this installs the dependecies the build needs.
+    - Run `./configure`
     - Now you can run `make`, `make install` or `make test`
