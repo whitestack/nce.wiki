@@ -1,11 +1,19 @@
-Sometimes you need to add route to a XCP-ng network. It can be done manually with a `ip route add 10.88.0.0/14 via 10.88.113.193` (for example). But it won't be persistent after reboot.
+Sometimes you need to add route to an XCP-ng host. It can be done manually with an `ip route add 10.88.0.0/14 via 10.88.113.193` (for example). But it won't persist after a reboot.
 
-To do this, first create your network as usual. If you already have this network created previously, just get its UUID with a `xe network-list`. Then edit this network to add a `static-routes` key with a value of `<network>/<netmask>/gateway IP>`. For example, our previous `ip route add 10.88.0.0/14 via 10.88.113.193` will be translated into:
+To properly create persistent static routes, first create your network as usual. If you already have this network created previously, just get its UUID with an `xe network-list`. You're looking for the interface you have a management IP on typically, something like `xapi0` or `xapi1` for example. If you're not sure which one it is, you can run `ifconfig` and find the interface name that has the IP address this static route traffic will be exiting. Then get that interfaces UUID using the previous `xe network-list` command.
+
+Now insert the UUID in the below example command. Also change the IPs to what you need, using the following format: <network>/<netmask>/gateway IP>`. For example, our previous `ip route add 10.88.0.0/14 via 10.88.113.193` will be translated into:
 
 ```
 xe network-param-set uuid=<network UUID> other-config:static-routes=10.88.0.0/14/10.88.113.193
 ```
 
-A XAPI restart is needed.
+**Note:** You **must** restart the toolstack on the host for the new route to be added!
 
 You can check the result with a `route -n` after a reboot and see the route is now present.
+
+To **remove** static routes you have added, stick the same network UUID from before in the below command:
+```
+xe network-param-remove uuid=289ebdac-855a-4b49-46ce-02a4f12ff698 param-key=static-routes param-name=other-config
+```
+A toolstack restart is needed as before. Note: XAPI might not remove the already-installed route until the host is rebooted. If you need to remove it ASAP,  you can use `ip route del 10.88.0.0/14 via 10.88.113.193`. Check that it's gone with `route -n`.
