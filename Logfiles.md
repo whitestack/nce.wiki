@@ -27,6 +27,9 @@ All kernel logs since last boot: type `dmesg`.
 
 The main log file is `/var/log/installer/install-log`
 
+### Kernel crash logs
+In case of a host crash, if it is kernel-related, you should find logs in `/var/crash`
+
 ## Produce a status report
 
 To help someone else identify an issue or reproduce a bug, you can generate a full status report containing all log files, details about your configuration and more.
