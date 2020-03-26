@@ -1,7 +1,7 @@
 We provide an alternate kernel on XCP-ng 8.0 and above, named `kernel-alt`. It is kernel 4.19, as the main kernel, but with all updates from the linux 4.19 branch applied. By construction, it should thus be stable. However it **receives less testing** so we cannot fully guarantee against regressions (any detected regression we'd work on a fix quickly, of course). We also backport security fixes from the main kernel to the alternate kernel when needed.
 
 This kernel is mainly targeted at:
-* Testing whether kernel.org fixes improve situations where the main kernel and drivers have issues on specific hardware.
+* Testing whether kernel.org fixes situations where the main kernel and drivers have issues on specific hardware.
 * Allowing a system to work temporarily when the main kernel has an issue regarding your specific hardware, until we can fix the main kernel. **For this to happen, you need to tell us if you are in a situation where the main kernel doesn't work whereas the alternate kernel does!**
 
 Report issues [here](https://github.com/xcp-ng/xcp/issues).
