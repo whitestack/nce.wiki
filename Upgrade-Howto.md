@@ -172,6 +172,11 @@ If you haven't modified configuration files that `rpm` wants to update, there wi
 
 /!\ There is an exception: always ignore the `/etc/cron.d/logrotate.cron.rpmsave` file. Citrix team named that file this way so that it is ignored by cron. It is used only with legacy partitioning, where no `/var/log` partition exists, and triggers a very aggressive log rotation. Leave it alone.
 
+```
+# Find conflicting configuration files, excluding logrotate.cron.rpmsave
+find /etc \( -name "*.rpmnew" -or -name "*.rpmsave" ! -name "logrotate.cron.rpmsave" \)
+```
+
 #### 4. Reboot the host
 
 
