@@ -2,8 +2,8 @@ This page details how to upgrade to the latest version of XCP-ng from a previous
 
 For updates that don't change the version numbers (bugfixes, security fixes), see [[Updates Howto]]
 
-## Release notes
-Read the [[Release Notes]] for every version that is higher than your current version. They may provide additional instructions for specific situations.
+## Release Notes, Known Issues
+Read the [[Release Notes and Known Issues]] for every version that is higher than your current version. They may provide additional instructions for specific situations.
 
 ## Warnings
 
