@@ -8,7 +8,7 @@ Our former experimental `ext4` storage driver is deprecated, because the officia
 
 It is highly recommended to convert any existing storage repository that uses the `ext4` experimental storage driver. This is done by moving the VMs out of the SR, destroying it and recreating it with the `ext` type.
 
-See below at "Destroy and re-create a local SR".
+See "Destroy and re-create a local SR" below.
 
 ## Convert an existing EXT3 storage repository to EXT4
 
