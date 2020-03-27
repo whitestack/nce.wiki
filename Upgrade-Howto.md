@@ -2,10 +2,13 @@ This page details how to upgrade to the latest version of XCP-ng from a previous
 
 For updates that don't change the version numbers (bugfixes, security fixes), see [[Updates Howto]]
 
+## Release notes
+Read the [[Release Notes]] for every version that is higher than your current version. They may provide additional instructions for specific situations.
+
 ## Warnings
 
 * Always upgrade and reboot the pool master **FIRST**
-    * DON'T use the `Maintenance Mode` in XCP-ng Center. It moves the poolmaster to another host, which has to be avoided in the upgrading procedure.
+    * DON'T use the `Maintenance Mode` in XCP-ng Center. It moves the pool master to another host, which has to be avoided in the upgrading procedure.
 * If HA (High Availability) is enabled, disable it before upgrading.
 * Eject CDs from your VMs before upgrading [to avoid issues](https://xcp-ng.org/forum/topic/174/upgrade-from-xenserver-7-1-did-not-work): `xe vm-cd-eject --multiple`.
 * [[Update your pool with the latest updates|Updates Howto]] **before** upgrading, and reboot or restart the toolstack, depending on the nature of the installed updates.
