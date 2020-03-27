@@ -1,4 +1,4 @@
-XCP-ng can be installed from ISO burnt on a DVD, via network (PXE) and maybe at some stage via RPMs.
+XCP-ng can be installed from ISO burnt on a DVD or USB stick, or via network (PXE)
 
 ## Manual installation
 
