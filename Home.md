@@ -28,6 +28,7 @@ This is a community-contributed wiki that anyone with a github account can modif
 * [[Guest System Support]]
     * [[Guest tools]]
 * [[Licenses]]
+* [[Release Notes and Known Issues]]
 * [[Releaseplan]]
 * [[How to check the authenticity of files downloaded from XCP mirrors]]
 * Installation:
