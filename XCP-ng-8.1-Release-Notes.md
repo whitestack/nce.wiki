@@ -12,7 +12,9 @@ See "Destroy and re-create a local SR" below.
 
 ## Convert an existing EXT3 storage repository to EXT4
 
-The safest option to convert an EXT3 local storage repository to EXT4 is to move the VMs out, destroy the SR and re-create it with the `ext` type. 
+The safest option to convert an EXT3 local storage repository to EXT4 is to move the VMs out, destroy the SR and re-create it with the `ext` type.
+
+See "Destroy and re-create a local SR" below.
 
 ## Destroy and re-create a local SR
 
