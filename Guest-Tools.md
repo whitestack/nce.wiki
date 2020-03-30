@@ -81,7 +81,9 @@ Drivers built by the XCP-ng community.
 
 Stability and testing status: [[Windows guest tools community testing]].
 
-### How to know if tools are already installed and which ones?
+### How to know if tools are already installed and working
+
+The VM needs to be running for this test.
 
 #### From Xen Orchestra
 * Management agent + device drivers: XO displays "Hardware virtualization with paravirtualization drivers enabled (PVHVM)"
@@ -94,7 +96,7 @@ Stability and testing status: [[Windows guest tools community testing]].
 #### From command line
 For VMs created in the recent years:
 * Device drivers: `xe vm-param-get param-name=PV-drivers-detected uuid={VM-UUID}`
-* Management agent: not trivial. TODO.
+* Management agent: `xe vm-param-get param-name=PV-drivers-version uuid={VM-UUID}` (ok if not empty)
 
 ### Installing on fresh installed Windows
 
