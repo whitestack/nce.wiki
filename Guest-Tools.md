@@ -1,33 +1,32 @@
+XCP-ng needs guest tools to be installed in the VMs in order to communicate with the guest operating system. This brings better performance and is required for various features.
+
+In short: *always install the guest tools to your VMs*.
+
+The tools are made of two main components:
+* kernel drivers for the OS
+* a management agent
+
+
 # Linux Guest Tools
 
-* Works the same as Citrix :registered: XenServer :registered: - use XCP-ng Center or XOA to mount the guest-tools.iso to the VM, then follow the below.
+Xen guest drivers have been built-in in the linux kernel for many years. All currently supported linux flavours include them.
 
-## Debian, Ubuntu (deb based)
-For a Debian VM, it's pretty simple, as root:
+So all we need it to install the management agent.
 
+## Supported distros
+
+Here's the procedure for supported distros (Debian, Ubuntu, CentOS, RHEL, SLES...).
+
+* Attach the guest tools ISO to the guest from Xen Orchestra, XCP-ng Center or using `xe`.
+* Then inside the VM, as root:
 ```
 mount /dev/cdrom /mnt
-
 bash /mnt/Linux/install.sh
-
 umount /dev/cdrom
 ```
+* Eject the guest tools ISO
 
-As soon the .deb is installed, tools will report their info: no need to reboot!
-
-
-## CentOS, RHEL (rpm based)
-Same principle, almost same procedure than on a Deb based distro:
-
-```
-mount /dev/cdrom /mnt/
-
-bash /mnt/Linux/install.sh
-
-umount /dev/cdrom
-```
-
-Nope, rebooting is not mandatory.
+If a message asks you to reboot the VM, ignore it. That's an old message from back when it was needed to install a kernel module in addition to the management agent. We'll get rid of it at some point.
 
 ## Install the Linux Guest Tools on an "unsupported" distro
 
