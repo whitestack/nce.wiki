@@ -12,7 +12,7 @@ Xen guest drivers have been built-in in the linux kernel for many years. All cur
 
 So all we need is to install the management agent.
 
-## Supported distros
+## Install the Linux Guest Tools on a supported distro
 
 Here's the procedure for supported distros (Debian, Ubuntu, CentOS, RHEL, SLES...).
 
