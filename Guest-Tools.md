@@ -78,12 +78,39 @@ Drivers built by the XCP-ng community.
 
 **Download**: https://github.com/xcp-ng/win-pv-drivers/releases
 
-[[Windows guest tools community testing]]
+Stability and testing status: [[Windows guest tools community testing]].
+
+### How to know if tools are already installed and which ones?
+
+#### From Xen Orchestra
+* Management agent + device drivers: XO displays "Hardware virtualization with paravirtualization drivers enabled (PVHVM)"
+* Device drivers alone: Xen Orchestra is currently unable to detect if the device drivers are installed if the management agent is not installed either. See https://github.com/vatesfr/xen-orchestra/issues/4783.
+
+#### From XCP-ng Center
+#### From command line
 
 ### Installing on fresh installed Windows
 
-Make sure to uncheck "Windows Update tools" in the Advanced tab of your VM in Xen Orchestra. Else you may end-up with both our tools and the Citrix ones, which is not good.
+#### Prerequisite: Disable "Windows Update tools"
+The first step, before the VM creation and first start, is to make sure than Windows Update is not going to install Citrix tools automatically at first boot. This behaviour is governed by the "Windows Update tools" parameter in a VM's advanced view. It must be off.
 
+Before creating the VM:
+* Make sure you are not creating it from a custom template than has the "Windows Update tools enabled.
+* :warning: Do not create it from XCP-ng Center. XCP-ng Center automatically enables that option when the license allows it (and in XCP-ng the license always allows it...). This behaviour may be modified in the future.
+
+Before starting the VM:
+* Check the value of "Windows Update tools" in the Advanced tab of your VM in Xen Orchestra.
+
+If you already started the VM with the option on, then the Citrix drivers have been installed automatically. Restart from scratch or see below how to remove them.
+
+Tip: you can also check the value of the parameter from the command line.
+```
+xe vm-param-get param-name=has-vendor-device uuid={VM-UUID}
+```
+
+`True` means that it's active, `False` that it isn't. It needs to be `False`.
+
+#### Install the XCP-ng drivers
 1. unpack the ZIP file
 2. start setup.exe
 3. follow the install wizard
@@ -92,7 +119,7 @@ Make sure to uncheck "Windows Update tools" in the Advanced tab of your VM in Xe
 
 4. after restart one of two messages should pop up
     * request for restart <- just restart!
-    * Management Agent installed successfull <- enjoy :-)
+    * Management Agent installed successfully <- enjoy :-)
 
 ### Upgrade from Citrix :registered: XenServer :registered: client tools
 
