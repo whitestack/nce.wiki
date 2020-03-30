@@ -8,9 +8,9 @@ The tools are made of two main components:
 
 # Linux Guest Tools
 
-Xen guest drivers have been built-in in the linux kernel for many years. All currently supported linux flavours include them.
+Xen guest drivers have been built-in in the linux kernel for many years. All currently supported linux distributions include them.
 
-So all we need it to install the management agent.
+So all we need is to install the management agent.
 
 ## Supported distros
 
