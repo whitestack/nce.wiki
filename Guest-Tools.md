@@ -91,7 +91,7 @@ The VM needs to be running for this test.
 
 #### From XCP-ng Center
 * Device drivers: the mention "I/O optimized" will be visible in VM details
-* Management Agent: the mention "Management Agent" will be visible in VM details.
+* Management agent: the mention "Management Agent" will be visible in VM details.
 
 #### From command line
 * Device drivers: `xe vm-param-get param-name=PV-drivers-detected uuid={VM-UUID}`
