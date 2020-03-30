@@ -53,7 +53,7 @@ The `install.sh` script doesn't support those systems, but there are ways to ins
 # Windows guest tools
 **(Do not modify this title: it is used in the guest tools ISO's README)**
 
-Windows guests need both the device drivers and the management agent. The device drivers are the most important part, for performance mainly. The management agent brings more manageability of the VM from XCP-ng.
+Windows guests need both the device drivers and the management agent. The device drivers bring optimized I/O performances. The management agent brings more manageability of the VM from XCP-ng.
 
 ## Citrix tools vs XCP-ng tools
 
@@ -72,6 +72,7 @@ XCP-ng tools:
 * :heavy_minus_sign: Maintained by one overloaded community member until Vates finds a developer to hire or contract with in order to maintain them more efficiently.
 * :heavy_minus_sign: Won't transparently replace existing Citrix tools. You need to remove Citrix tools first if they are present, in order to install XCP-ng tools.
 
+It's now up to you to choose.
 
 ## XCP-ng Windows Guest Tools
 Drivers built by the XCP-ng community.
@@ -84,14 +85,16 @@ Stability and testing status: [[Windows guest tools community testing]].
 
 #### From Xen Orchestra
 * Management agent + device drivers: XO displays "Hardware virtualization with paravirtualization drivers enabled (PVHVM)"
-* Device drivers alone: Xen Orchestra is currently unable to detect if the device drivers are installed if the management agent is not installed either. See https://github.com/vatesfr/xen-orchestra/issues/4783. If it displays "No tools detected", it is still possible that the device drivers are present.
+* Device drivers alone: Xen Orchestra is currently (2020-03-30) unable to detect if the device drivers are installed if the management agent is not installed either. See https://github.com/vatesfr/xen-orchestra/issues/4783. If it displays "No tools detected", it is still possible that the device drivers are present.
 
 #### From XCP-ng Center
-The VM overview displays separate informations about detected "Optimized drivers" (those are the device drivers) and Management Agent.
+* Device drivers: the mention "I/O optimized" will be visible in VM details
+* Management Agent: the mention "Management Agent" will be visible in VM details.
 
 #### From command line
-* Device drivers: ``
-* Management agent: ``
+For VMs created in the recent years:
+* Device drivers: `xe vm-param-get param-name=PV-drivers-detected uuid={VM-UUID}`
+* Management agent: not trivial. TODO.
 
 ### Installing on fresh installed Windows
 
