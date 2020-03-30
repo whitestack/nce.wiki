@@ -39,7 +39,7 @@ If you have an "unsupported" distro based on Fedora or RHEL/CentOS (like FreePBX
 bash /mnt/Linux/install.sh -d rhel -m 7
 ```
 
-The likeliness for the installation to work correctly will depend on how far those distros differ from their "parent".
+The likeliness for the installation to work correctly will depend on how much those distros differ from their "parent".
 
 # FreeBSD / OpenBSD guest tools
 
