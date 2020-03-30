@@ -41,7 +41,7 @@ bash /mnt/Linux/install.sh -d rhel -m 7
 
 The likeliness for the installation to work correctly will depend on how far those distros differ from their "parent".
 
-# FreeBSD / OpenBSD
+# FreeBSD / OpenBSD guest tools
 
 On FreeBSD / OpenBSD, the xen drivers are also already part of the kernel.
 
@@ -53,7 +53,7 @@ The `install.sh` script doesn't support those systems, but there are ways to ins
 # Windows guest tools
 **(Do not modify this title: it is used in the guest tools ISO's README)**
 
-Windows guests needs both the device drivers and the management agent. The device drivers are the most important part, for performance mainly. The management agent brings more manageability of the VM from XCP-ng.
+Windows guests need both the device drivers and the management agent. The device drivers are the most important part, for performance mainly. The management agent brings more manageability of the VM from XCP-ng.
 
 ## Citrix tools vs XCP-ng tools
 
@@ -84,7 +84,7 @@ Stability and testing status: [[Windows guest tools community testing]].
 
 #### From Xen Orchestra
 * Management agent + device drivers: XO displays "Hardware virtualization with paravirtualization drivers enabled (PVHVM)"
-* Device drivers alone: Xen Orchestra is currently unable to detect if the device drivers are installed if the management agent is not installed either. See https://github.com/vatesfr/xen-orchestra/issues/4783.
+* Device drivers alone: Xen Orchestra is currently unable to detect if the device drivers are installed if the management agent is not installed either. See https://github.com/vatesfr/xen-orchestra/issues/4783. If it displays "No tools detected", it is still possible that the device drivers are present.
 
 #### From XCP-ng Center
 The VM overview displays separate informations about detected "Optimized drivers" (those are the device drivers) and Management Agent.
