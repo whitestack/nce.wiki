@@ -78,6 +78,8 @@ Drivers built by the XCP-ng community.
 
 **Download**: https://github.com/xcp-ng/win-pv-drivers/releases
 
+[[Windows guest tools community testing]]
+
 ### State of 8.2.2.200-RC1 (and 8.2.2-beta)
 
 | Windows                                                                | PV-Drivers | Management Agent | VSS-Driver | Comment                                | Tested by / at |
