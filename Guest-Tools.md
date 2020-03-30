@@ -94,7 +94,6 @@ The VM needs to be running for this test.
 * Management Agent: the mention "Management Agent" will be visible in VM details.
 
 #### From command line
-For VMs created in the recent years:
 * Device drivers: `xe vm-param-get param-name=PV-drivers-detected uuid={VM-UUID}`
 * Management agent: `xe vm-param-get param-name=PV-drivers-version uuid={VM-UUID}` (ok if not empty)
 
@@ -108,7 +107,7 @@ Before creating the VM:
 * :warning: Do not create it from XCP-ng Center. XCP-ng Center automatically enables that option when the license allows it (and in XCP-ng the license always allows it...). This behaviour may be modified in the future.
 
 Before starting the VM:
-* Check the value of "Windows Update tools" in the Advanced tab of your VM in Xen Orchestra.
+* Check the value of "Windows Update tools" in the Advanced tab of your VM in Xen Orchestra. Must be off.
 
 If you already started the VM with the option on, then the Citrix drivers have been installed automatically. Restart from scratch or see below how to remove them.
 
@@ -116,15 +115,15 @@ Tip: you can also check the value of the parameter from the command line.
 ```
 xe vm-param-get param-name=has-vendor-device uuid={VM-UUID}
 ```
-
 `True` means that it's active, `False` that it isn't. It needs to be `False`.
 
 #### Install the XCP-ng drivers
+0. snapshot before just in case
 1. unpack the ZIP file
 2. start setup.exe
 3. follow the install wizard
 
-**Note**: Restart can take a while if your windows is currently updating! Restart only occurs after windows has the updates finished.
+**Note**: Restart can take a while if your windows is currently updating. Restart only occurs after windows has the updates finished.
 
 4. after restart one of two messages should pop up
     * request for restart <- just restart!
@@ -132,34 +131,66 @@ xe vm-param-get param-name=has-vendor-device uuid={VM-UUID}
 
 ### Upgrade from Citrix :registered: XenServer :registered: client tools
 
-0. Make a snapshot so you can Rollback! Windows can get unstable/unbootable!
-1. Uninstall Citrix :registered: XenServer :registered: Clienttools
+Our installer is not able currently to cleanly uninstall Citrix tools. Citrix tools' uninstaller itself isn't either: it leaves various things behind. 
+
+So we need to perform a complete manual clean-up of the tools:
+* either entirely manually
+* or using the experimental PowerShell script contributed by one of our users at https://github.com/siodor/win-tools-cleanup
+
+:warning: In any case, first disable "Windows Update tools" for the VM (Xen Orchestra, advanced tab) and reboot it. 
+
+Following is the manual process.
+
+#### The confident option
+
+You can try a simple process first with some chances of success.
+
+0. Make a snapshot so you can rollback. Windows can get unstable/unbootable if things go wrong.
+1. Uninstall Citrix :registered: XenServer :registered: Client Tools
 2. Reboot
 3. Uninstall `XenServer PV`-Drivers in Device Manager in following order (reboots may be needed):
     * `XenServer PV Network Device` (one ore more Devices)
     * `XenServer PV Storage Host Adapter`
     * `XenServer PV Network Class`
     * `XenServer Interface`
-    * `XenServer PV Bus (c000)`
+    * `XenServer PV Bus (c000)` (if present)
     * `XenServer PV Bus (0002)` or `XenServer PV Bus (0001)`
 4. Reboot
-5. Check that you see these two unknown device in Device Manager:
+5. Check that you see this unknown device in Device Manager:
     * `SCSI-Controller` - PCI-Device ID `5853:0002`
-    * `Base System Device` - PCI-Device ID `5853:c000`
-7. Unpack ZIP file
-8. Start setup.exe
-9. Follow the install wizard
+6. Unpack ZIP file
+7. Start setup.exe
+8. Follow the install wizard
 
-**Note**: Restart can take a while if your windows is currently updating! Restart only occurs after windows has the updates finished.
+**Note**: Restart can take a while if your windows is currently updating. Restart only occurs after windows has the updates finished.
 
-**Note2**: Also have a look at our [Troubleshooting Guide - Windows PV-Tools](https://github.com/xcp-ng/xcp/wiki/Troubleshooting#windows-management-agent--windows-pv-tools)!
+## The nuclear option
+
+If the *confident option* above didn't yield the expected results, then we switch to a more aggressive attitude towards the old tools.
+
+* Follow the steps 0 to 4 of the "confident option" above if not done yet.
+* Follow this (ignore steps 6 and 7, do not try to install the tools yet) https://support.citrix.com/article/CTX215427
+* Now open regedit and go to HKLM\SYSTEM\CurrentControlSet\Services and delete entries for all xen* services.
+* In regedit, also go to HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\DIFx\DriverStore and remove ONLY xennet* xenvif*
+* Go to C:\Windows\System32 and remove: (you may not have all these)
+  * xenbus_coinst*.dll
+  * xenvbd_coinst*.dll
+  * liteagent.exe
+* Now go to C:\Windows\System32\drivers and remove any files named xen*
+* Go to C:\Windows\system32\DriverStore\FileRepository and remove xennet* and Xenvif* directories.
+* Open the Device Manager and Click View --> Show Hidden Devices. Select Other Devices and Right click on XENBUS VIF and select uninstall. If it asks to delete the driver, check yes. Do this for any xen related thing you see in device manager. Also do the same for any unknown devices.
+* Lastly, reboot the VM. You should now hopefully be able to install xen tools regularly.
+
+**Note**: Also have a look at our [Troubleshooting Guide - Windows PV-Tools](https://github.com/xcp-ng/xcp/wiki/Troubleshooting#windows-management-agent--windows-pv-tools)!
 
 ## Using the Windows guest tools from Citrix
 
 Those are not included in the guest tools ISO distributed with XCP-ng for legal reasons.
 
-If you are using Xen Orchestra, you can switch the "Windows Update tools" advanced parameter on from the "Advanced" tab of the VM view. This will allow you to install the tools directly from Windows Updates. Currently only works with Windows systems whose locale is `en_US` (see this [upstream bug report](https://bugs.xenserver.org/browse/XSO-951)).
+If you are using Xen Orchestra, you can switch the "Windows Update tools" advanced parameter on from the "Advanced" tab of the VM view. This will allow you to install the tools directly from Windows Updates.
 
-You can also extract the guest tools ISO from an existing XenServer host (in `/opt/xensource/packages/iso/`) or from XenServer's installation CD: it is inside the `xenserver-pv-tools` RPM that most good archiver tools are able to extract.
+:warning: This will only install the device drivers for optimized I/O. If you need the management agent, you still need to install it, for example from Citrix Hypervisor's installation ISOs where it resides in the `client_install` directory.
 
-***
+You can also simply *not* enable that Windows Update feature and fetch the installer from the `client_install` directory of Citrix Hypervisor's installation ISO.
+
+If your VM already has XCP-ng tools and you wish to switch to Citrix tools, then you need to do the same kind of clean-up as described higher in this document for the opposite situation.
