@@ -60,16 +60,16 @@ Windows guests needs both the device drivers and the management agent. The devic
 There exists two different set of tools that you can use on your VMs: the official tools from Citrix Hypervisor, or the fully open-source tools from XCP-ng. Both work well. The important point is **not to mix them in the same VM**.
 
 Citrix tools:
-* :heavy_plus_sign: Benefit from all the testing by Citrix QA team
-* :heavy_plus_sign: The drivers can be updated through Windows Update
-* :heavy_minus_sign: Proprietary, closed-source
+* :heavy_plus_sign: Benefit from all the testing by Citrix QA team.
+* :heavy_plus_sign: The drivers can be updated through Windows Update.
+* :heavy_minus_sign: Proprietary, closed-source.
 
 XCP-ng tools:
-* :heavy_plus_sign: Fully open-source
-* :heavy_plus_sign: Maintained by the XCP-ng project
+* :heavy_plus_sign: Fully open-source.
+* :heavy_plus_sign: Maintained by the XCP-ng project.
 * :heavy_plus_sign: :heavy_minus_sign: The sources for the drivers are from the Xen project directly, without additional Citrix patches. This is good, but it may be that in some specific situations Citrix drivers behave better (None known at the moment).
 * :heavy_minus_sign: The sources for the management agent are older than that of Citrix (they have stopped updating github a while ago).
-* :heavy_minus_sign: Maintained by the community until Vates finds a developer to hire or contract with in order to maintain them more efficiently
+* :heavy_minus_sign: Maintained by one overloaded community member until Vates finds a developer to hire or contract with in order to maintain them more efficiently.
 * :heavy_minus_sign: Won't transparently replace existing Citrix tools. You need to remove Citrix tools first if they are present, in order to install XCP-ng tools.
 
 
