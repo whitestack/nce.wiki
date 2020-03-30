@@ -87,7 +87,11 @@ Stability and testing status: [[Windows guest tools community testing]].
 * Device drivers alone: Xen Orchestra is currently unable to detect if the device drivers are installed if the management agent is not installed either. See https://github.com/vatesfr/xen-orchestra/issues/4783.
 
 #### From XCP-ng Center
+The VM overview displays separate informations about detected "Optimized drivers" (those are the device drivers) and Management Agent.
+
 #### From command line
+* Device drivers: ``
+* Management agent: ``
 
 ### Installing on fresh installed Windows
 
