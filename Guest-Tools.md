@@ -6,7 +6,6 @@ The tools are made of two main components:
 * kernel drivers for the OS
 * a management agent
 
-
 # Linux Guest Tools
 
 Xen guest drivers have been built-in in the linux kernel for many years. All currently supported linux flavours include them.
@@ -42,18 +41,40 @@ bash /mnt/Linux/install.sh -d rhel -m 7
 
 The likeliness for the installation to work correctly will depend on how far those distros differ from their "parent".
 
-## Misc
-* [[Installing the xe guest utilities in FreeNAS]]
+# FreeBSD / OpenBSD
+
+On FreeBSD / OpenBSD, the xen drivers are also already part of the kernel.
+
+The `install.sh` script doesn't support those systems, but there are ways to install the management agent anyway.
+
+* For FreeNAS: see [[Installing the xe guest utilities in FreeNAS]]
+* For others: search [the forum](https://xcp-ng.org/forum). See for example [this thread](https://xcp-ng.org/forum/topic/2582/guest-tools-for-openbsd). 
 
 # Windows guest tools
 **(Do not modify this title: it is used in the guest tools ISO's README)**
 
-For Windows guests, you can either use the guest drivers and tools build by the XCP-ng community, or [use the official XenServer/Citrix Hypervisor drivers](https://github.com/xcp-ng/xcp/wiki/Guest-Tools#using-the-windows-guest-tools-from-citrix) which are compatible with XCP-ng.
+Windows guests needs both the device drivers and the management agent. The device drivers are the most important part, for performance mainly. The management agent brings more manageability of the VM from XCP-ng.
+
+## Citrix tools vs XCP-ng tools
+
+There exists two different set of tools that you can use on your VMs: the official tools from Citrix Hypervisor, or the fully open-source tools from XCP-ng. Both work well. The important point is **not to mix them in the same VM**.
+
+Citrix tools:
+* :heavy_plus_sign: Benefit from all the testing by Citrix QA team
+* :heavy_plus_sign: The drivers can be updated through Windows Update
+* :heavy_minus_sign: Proprietary, closed-source
+
+XCP-ng tools:
+* :heavy_plus_sign: Fully open-source
+* :heavy_plus_sign: Maintained by the XCP-ng project
+* :heavy_plus_sign: :heavy_minus_sign: The sources for the drivers are from the Xen project directly, without additional Citrix patches. This is good, but it may be that in some specific situations Citrix drivers behave better (None known at the moment).
+* :heavy_minus_sign: The sources for the management agent are older than that of Citrix (they have stopped updating github a while ago).
+* :heavy_minus_sign: Maintained by the community until Vates finds a developer to hire or contract with in order to maintain them more efficiently
+* :heavy_minus_sign: Won't transparently replace existing Citrix tools. You need to remove Citrix tools first if they are present, in order to install XCP-ng tools.
+
 
 ## XCP-ng Windows Guest Tools
 Drivers built by the XCP-ng community.
-
-If you choose to use those, make sure to uncheck "Windows Update tools" in the Advanced tab of your VM in Xen Orchestra. Else you may end-up with both our tools and the Citrix ones, which is not good.
 
 **Download**: https://github.com/xcp-ng/win-pv-drivers/releases
 
@@ -79,6 +100,8 @@ If you choose to use those, make sure to uncheck "Windows Update tools" in the A
 
 
 ### Installing on fresh installed Windows
+
+Make sure to uncheck "Windows Update tools" in the Advanced tab of your VM in Xen Orchestra. Else you may end-up with both our tools and the Citrix ones, which is not good.
 
 1. unpack the ZIP file
 2. start setup.exe
