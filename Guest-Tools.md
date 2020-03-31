@@ -53,7 +53,9 @@ The `install.sh` script doesn't support those systems, but there are ways to ins
 # Windows guest tools
 **(Do not modify this title: it is used in the guest tools ISO's README)**
 
-Windows guests need both the device drivers and the management agent. The device drivers bring optimized I/O performances. The management agent brings more manageability of the VM from XCP-ng.
+Windows guests need both the device drivers and the management agent. 
+* The **device drivers** bring optimized I/O performances.
+* The **management agent** brings more manageability of the VM from XCP-ng, and guest metrics reporting to the host.
 
 ## Citrix tools vs XCP-ng tools
 
@@ -185,12 +187,18 @@ If the *confident option* above didn't yield the expected results, then we switc
 
 ## Using the Windows guest tools from Citrix
 
-Those are not included in the guest tools ISO distributed with XCP-ng for legal reasons.
+Tools from Citrix are not included in the guest tools ISO distributed with XCP-ng for legal reasons.
+
+### A reminder
+As written above:
+
+> * The **device drivers** bring optimized I/O performances.
+> * The **management agent** brings more manageability of the VM from XCP-ng, and guest metrics reporting to the host.
 
 ### Management agent + device drivers
-The only way to get the management agent is from Citrix. It is present on Citrix Hypervisor's installation ISO, which can be freely downloaded provided you create an account on their site.
+The only way to get the management agent is from Citrix. It is present on Citrix Hypervisor's installation ISO, which can be freely downloaded provided you create an account on their site. The installer will install both the management agent and the device drivers.
 
-### Device drivers alone
+### Automated installation via Windows Update: device drivers alone
 If you are using Xen Orchestra, you can switch the "Windows Update tools" advanced parameter on from the "Advanced" tab of the VM view. This will install the device drivers automatically at next reboot :warning: **but not the management agent** which still needs to be installed from Citrix tools' installer.
 
 ... So the "Windows Update tools" option is not a complete solution if you need the guest metrics from the management agent. However it may be a convenient way to get future driver updates if you wish so.
