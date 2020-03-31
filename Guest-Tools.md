@@ -187,10 +187,13 @@ If the *confident option* above didn't yield the expected results, then we switc
 
 Those are not included in the guest tools ISO distributed with XCP-ng for legal reasons.
 
-If you are using Xen Orchestra, you can switch the "Windows Update tools" advanced parameter on from the "Advanced" tab of the VM view. This will allow you to install the tools directly from Windows Updates.
+### Management agent + device drivers
+The only way to get the management agent is from Citrix. It is present on Citrix Hypervisor's installation ISO, which can be freely downloaded provided you create an account on their site.
 
-:warning: This will only install the device drivers for optimized I/O. If you need the management agent, you still need to install it, for example from Citrix Hypervisor's installation ISOs where it resides in the `client_install` directory.
+### Device drivers alone
+If you are using Xen Orchestra, you can switch the "Windows Update tools" advanced parameter on from the "Advanced" tab of the VM view. This will install the device drivers automatically at next reboot :warning: **but not the management agent** which still needs to be installed from Citrix tools' installer.
 
-You can also simply *not* enable that Windows Update feature and fetch the installer from the `client_install` directory of Citrix Hypervisor's installation ISO.
+... So the "Windows Update tools" option is not a complete solution if you need the guest metrics from the management agent. However it may be a convenient way to get future driver updates if you wish so.
 
+### Switching from XCP-ng tools to Citrix tools
 If your VM already has XCP-ng tools and you wish to switch to Citrix tools, then you need to do the same kind of clean-up as described higher in this document for the opposite situation.
