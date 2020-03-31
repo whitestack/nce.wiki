@@ -2,8 +2,8 @@
 * Released on 2020-03-31.
 * Based on Citrix Hypervisor 8.1. Read [its release notes](https://docs.citrix.com/en-us/citrix-hypervisor/whats-new.html). 
 * Base version of CentOS in dom0: 7.5
-* Kernel 4.19, with patches. Latest kernel hotfix from CH 8.1 at the date of release included in the release.
 * [Xen 4.13](https://wiki.xenproject.org/wiki/Xen_Project_4.13_Feature_List).
+* Kernel 4.19, with patches. Latest kernel hotfix from CH 8.1 at the date of release included in the release.
 
 ### What changed from XCP-ng 8.0
 * UEFI support for guests is not experimental anymore
