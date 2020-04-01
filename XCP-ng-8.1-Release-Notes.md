@@ -46,8 +46,8 @@ Other changes:
 * VSS and quiesced snapshots support is removed, because it never worked correctly and caused more harm than good. Note that Windows guest tools version 9 (the default for recent versions of Windows if you install Citrix drivers) already removed VSS support, even for older versions of CH / XCP-ng
 * For new local storage repositories using the EXT filesystem, it now defaults to `ext4`. 
   * The transition from our experimental `ext4` storage driver is not automatic.
-  * **Instructions for transitioning written in a specific section below.**
-  * **`sm-additional-drivers` package updated to refuse to create new experimental `ext4` SRs since ext4 is already the default with the `ext` driver.**
+  * Instructions for transitioning written in a specific section below.
+  * `sm-additional-drivers` package updated to refuse to create new experimental `ext4` SRs since ext4 is already the default with the `ext` driver.
 
 ### XCP-ng specific changes
 
