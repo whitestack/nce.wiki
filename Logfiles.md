@@ -35,7 +35,7 @@ In case of a host crash, if it is kernel-related, you should find logs in `/var/
 To help someone else identify an issue or reproduce a bug, you can generate a full status report containing all log files, details about your configuration and more.
 
 ```
-xen-bugtool  --yestoall
+xen-bugtool --yestoall
 ```
 
 Then upload the resulting archive somewhere. It may contain sensitive information about your setup, so it may be better to upload it to a private area and give the link only to those you trust to analyze it.
