@@ -11,5 +11,5 @@ Some exceptions:
 If the ntp server can't be reached, the `chrony-wait` service may stall the boot process for up to 10 minutes before it gives up.
 
 ## Being investigated
-* No connection possible from management clients (note: the title of the thread is not the actual issue): https://xcp-ng.org/forum/topic/2797/xcp-ng-8-1-clean-install-missing-stunnel4
+* No connection possible from management clients (note: the title of the thread is not the actual issue): https://xcp-ng.org/forum/topic/2797/xcp-ng-8-1-clean-install-missing-stunnel4 and https://xcp-ng.org/forum/topic/2805/new-installation-can-t-connect-from-xcp-ng-center-or-xo-no-network-interface
 * Some updated hosts that can't start any VMs (NO_HOST_AVAILABLE, HOST_NOT_LIVE): https://xcp-ng.org/forum/topic/2801/upgrade-from-8-0-to-8-1-failed
