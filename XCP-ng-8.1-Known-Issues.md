@@ -30,3 +30,11 @@ Reported to Citrix: https://bugs.xenserver.org/browse/XSO-981
 **2020-04-03 status: We reduced the delay to 120s in this update: https://xcp-ng.org/forum/post/24618**. 
 
 We must stress that it is important that all your hosts have accurate date and time and so be able to connect an ntp server.
+
+### `yum update` from 8.0 to 8.1 from within a VNC console
+
+`yum update` from 8.0 to 8.1 from within a VNC console kills the console it is running into, and thus kills the update process while it's running and leaves the package database in an unclean state, with duplicates.
+
+Avoid running `yum update` in the host's remote console. Prefer ssh. If you really have no other solution, use `screen` or `tmux`.
+
+See [this forum thread].
