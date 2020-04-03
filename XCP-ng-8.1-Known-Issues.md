@@ -18,6 +18,8 @@ We have reported the issue to its developers at Citrix because it seems to us th
 
 This issue has forced us to add the `gpumon` package to XCP-ng although it's not used for anything but allowing XAPI to start correctly.
 
+We want to thank our community of users who was very helpful in helping us debug and fix this issue very quickly.
+
 **2020-04-03 status: update available (see https://xcp-ng.org/forum/post/24618) and new installation ISOs being built**. 
 
 ### Slow boot times when the ntp server cannot be reached
