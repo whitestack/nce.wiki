@@ -8,7 +8,7 @@ Some exceptions:
 
 ## Other known issues
 ### Host unreachable after upgrade or fresh installation on hosts having an nVIDIA GPU
-*TL;DR:the startup process for hosts that have a nVIDIA GPU stalls and the host is unusable. No data lost. Update available.*
+*TL;DR: the startup process for hosts that have a nVIDIA GPU stalls and the host is unusable. No data lost. Update available.*
 
 Despite active `beta` and `RC` phases, it's only after the official release that several users have started reporting cases of hosts that were unreachable from management clients (Xen Orchestra, XCP-ng Center) and couldn't start any VMs.
 
