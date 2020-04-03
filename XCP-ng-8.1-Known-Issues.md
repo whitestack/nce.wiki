@@ -7,9 +7,25 @@ Some exceptions:
 * Though not mentioned yet in their known issues (as of 2020-03-30), an update of CH 8.0 to CH 8.1 using the update ISO fails at enabling the `chronyd` service. In XCP-ng 8.1, updated from 8.0 using `yum`, we fixed that issue before the release.
 
 ## Other known issues
+### Host unreachable after upgrade or fresh installation on hosts having an nVIDIA GPU
+*TL;DR:the startup process for hosts that have a nVIDIA GPU stalls and the host is unusable. No data lost. Update available.*
+
+Despite active `beta` and `RC` phases, it's only after the official release that several users have started reporting cases of hosts that were unreachable from management clients (Xen Orchestra, XCP-ng Center) and couldn't start any VMs.
+
+It turns out that the XAPI (a core component of XCP-ng) needs `gpumon`, a binary that can only be built using a proprietary (from what I remember. One would need to check the license) nVIDIA developement toolkit. XAPI's start process stalls without an error message if there's an nVIDIA GPU.
+
+We have reported the issue to its developers at Citrix because it seems to us that an open source piece of software, part of a Linux Foundation project, should not have runtime requirements on closed-source software.
+
+This issue has forced us to add the `gpumon` package to XCP-ng although it's not used for anything but allowing XAPI to start correctly.
+
+**2020-04-03 status: update available (see https://xcp-ng.org/forum/post/24618) and new installation ISOs being built**. 
+
 ### Slow boot times when the ntp server cannot be reached
 If the ntp server can't be reached, the `chrony-wait` service may stall the boot process for up to 10 minutes before it gives up.
-Reported to Citrix: https://bugs.xenserver.org/browse/XSO-981
+* Reported to Citrix: https://bugs.xenserver.org/browse/XSO-981
+* **2020-04-03 status: We reduced the delay to 120s in this update: https://xcp-ng.org/forum/post/24618**. 
+
+We must stress that it is important that all your hosts have accurate date and time and so be able to connect an ntp server.
 
 ## Being investigated
 * No connection possible from management clients (note: the title of the thread is not the actual issue): https://xcp-ng.org/forum/topic/2797/xcp-ng-8-1-clean-install-missing-stunnel4 and https://xcp-ng.org/forum/topic/2805/new-installation-can-t-connect-from-xcp-ng-center-or-xo-no-network-interface
