@@ -24,8 +24,10 @@ We want to thank our community of users who was very helpful in helping us ident
 
 ### Slow boot times when the ntp server cannot be reached
 If the ntp server can't be reached, the `chrony-wait` service may stall the boot process for up to 10 minutes before it gives up.
-* Reported to Citrix: https://bugs.xenserver.org/browse/XSO-981
-* **2020-04-03 status: We reduced the delay to 120s in this update: https://xcp-ng.org/forum/post/24618**. 
+
+Reported to Citrix: https://bugs.xenserver.org/browse/XSO-981
+
+**2020-04-03 status: We reduced the delay to 120s in this update: https://xcp-ng.org/forum/post/24618**. 
 
 We must stress that it is important that all your hosts have accurate date and time and so be able to connect an ntp server.
 
