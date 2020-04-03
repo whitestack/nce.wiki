@@ -20,7 +20,7 @@ This issue has forced us to add the `gpumon` package to XCP-ng although it's not
 
 We want to thank our community of users who was very helpful in helping us identify, debug and fix this issue quickly.
 
-***2020-04-03 status: update available (see https://xcp-ng.org/forum/post/24618) and new installation ISOs being built***. 
+***2020-04-03 status: update available (see https://xcp-ng.org/forum/post/24618) and new installation ISOs are being tested***. 
 
 ### Slow boot times when the ntp server cannot be reached
 If the ntp server can't be reached, the `chrony-wait` service may stall the boot process for up to 10 minutes before it gives up.
