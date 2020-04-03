@@ -30,7 +30,3 @@ Reported to Citrix: https://bugs.xenserver.org/browse/XSO-981
 **2020-04-03 status: We reduced the delay to 120s in this update: https://xcp-ng.org/forum/post/24618**. 
 
 We must stress that it is important that all your hosts have accurate date and time and so be able to connect an ntp server.
-
-## Being investigated
-* No connection possible from management clients (note: the title of the thread is not the actual issue): https://xcp-ng.org/forum/topic/2797/xcp-ng-8-1-clean-install-missing-stunnel4 and https://xcp-ng.org/forum/topic/2805/new-installation-can-t-connect-from-xcp-ng-center-or-xo-no-network-interface
-* Some updated hosts that can't start any VMs (NO_HOST_AVAILABLE, HOST_NOT_LIVE): https://xcp-ng.org/forum/topic/2801/upgrade-from-8-0-to-8-1-failed
