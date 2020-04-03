@@ -37,4 +37,4 @@ We must stress that it is important that all your hosts have accurate date and t
 
 Avoid running `yum update` in the host's remote console. Prefer ssh. If you really have no other solution, use `screen` or `tmux`.
 
-See [this forum thread].
+See [this forum thread](https://xcp-ng.org/forum/topic/2822/xcp-ng-8-0-upgrade-to-8-1-via-yum-warning).
