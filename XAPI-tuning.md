@@ -14,7 +14,7 @@ To:
 
 
 ```
-# pending_task_timeout = 172800 # 2 days in seconds
+pending_task_timeout = 172800 # 2 days in seconds
 ```
 
 Don't forget to restart the toolstack after that with a `xe-toolstack-restart`.
