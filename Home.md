@@ -71,6 +71,9 @@ This is a community-contributed wiki that anyone with a github account can modif
 ## Compute
 * [[NUMA Affinity]]
 
+## API
+* [[XAPI tuning]]
+
 ## Miscellaneous
 * [[Docker in XCP-ng]]
 * [[USB Pass-Through]]
