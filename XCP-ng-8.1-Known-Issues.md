@@ -42,7 +42,7 @@ We must stress that it is important that all your hosts have accurate date and t
 
 ### `yum update` from 8.0 to 8.1 from within a VNC console
 
-`yum update` from 8.0 to 8.1 from within a VNC console kills the console it is running into, and thus kills the update process while it's running and leaves the package database in an unclean state, with duplicates.
+`yum update` from 8.0 to 8.1 from within a VNC console kills the console it is running into, and thus kills the upgrade process while it's running and leaves the package database in an unclean state, with duplicates.
 
 Avoid running `yum update` in the host's remote console. Prefer ssh. If you really have no other solution, use `screen` or `tmux`.
 
