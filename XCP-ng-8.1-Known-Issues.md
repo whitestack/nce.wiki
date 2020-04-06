@@ -9,9 +9,7 @@ Some exceptions:
 ## Other known issues
 ### Host unreachable after upgrade or fresh installation on hosts having an nVIDIA GPU
 
-***2020-04-06 status: update available (see https://xcp-ng.org/forum/post/24618), new installation ISO online (`xcp-ng-8.1.0-2.iso`), netinstall repository updated: no new users should be affected. Only users having downloaded or installed before that date and having nVIDIA GPUs have been affected.***
-
-*TL;DR: the startup process for hosts that have a nVIDIA GPU stalls and the host is unusable. No data lost. Update available.*
+*TL;DR: the startup process for hosts that have a nVIDIA GPU stalls and the host is unusable. No data lost. Update available for affected users. Updated installation ISOs and online repositories avoid the issue for anyone downloading after 2020-04-06.*
 
 Despite active `beta` and `RC` phases, it's only after the official release that several users have started reporting cases of hosts that were unreachable from management clients (Xen Orchestra, XCP-ng Center) and couldn't start any VMs.
 
@@ -21,14 +19,24 @@ We have reported the issue to its developers at Citrix because it seems to us th
 
 This issue has forced us to add the `gpumon` package to XCP-ng although it's not used for anything but allowing XAPI to start correctly.
 
-We want to thank our community of users who was very helpful in helping us identify, debug and fix this issue quickly.
+We want to thank our community of users who was very helpful in helping us identify, debug and fix this issue quickly, through an update and new installation ISOs.
+
+**If you are affected:**
+* Did you upgrade using the installation ISO? If yes, the safest is to rollback to the on-disk backup using the installation ISO then download a new, fixed, ISO (`xcp-ng-8.1.0-2`) from [xcp-ng.org](https://xcp-ng.org) and upgrade again.
+* Else, or if reverting to the backup would make you lose important changes to your setup:
+  * [Update your hosts](https://github.com/xcp-ng/xcp/wiki/Updates-Howto) and reboot.
+  * There may be consequences of the failed first boot after an upgrade:
+    * Network issues requiring an emergency network reset
+    * Disconnected Storage Repositories needing manual reconnection
+    * Missing removable media from VMs
+    * Possibly others that haven't been reported yet
 
 ### Slow boot times when the ntp server cannot be reached
-If the ntp server can't be reached, the `chrony-wait` service may stall the boot process for up to 10 minutes before it gives up.
+If the ntp server can't be reached, the `chrony-wait` service may stall the boot process for several minutes before it gives up:
+* up to 10 minutes if you installed with `xcp-ng-8.1.0.iso`, or with yum update before 2020-04-03;
+* up to 2 minutes only if you installed with `xcp-ng-8.1.0-2.iso`, with yum update after 2020-04-03, or have updated your host after 2020-04-03.
 
 Reported to Citrix: https://bugs.xenserver.org/browse/XSO-981
-
-***2020-04-03 status: We reduced the delay to 120s in this update: https://xcp-ng.org/forum/post/24618***. 
 
 We must stress that it is important that all your hosts have accurate date and time and so be able to connect an ntp server.
 
