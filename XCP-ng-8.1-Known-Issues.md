@@ -8,6 +8,9 @@ Some exceptions:
 
 ## Other known issues
 ### Host unreachable after upgrade or fresh installation on hosts having an nVIDIA GPU
+
+***2020-04-06 status: update available (see https://xcp-ng.org/forum/post/24618), new installation ISO online (`xcp-ng-8.1.0-2.iso`), netinstall repository updated: no new users should be affected. Only users having downloaded or installed before that date and having nVIDIA GPUs have been affected.***
+
 *TL;DR: the startup process for hosts that have a nVIDIA GPU stalls and the host is unusable. No data lost. Update available.*
 
 Despite active `beta` and `RC` phases, it's only after the official release that several users have started reporting cases of hosts that were unreachable from management clients (Xen Orchestra, XCP-ng Center) and couldn't start any VMs.
@@ -19,8 +22,6 @@ We have reported the issue to its developers at Citrix because it seems to us th
 This issue has forced us to add the `gpumon` package to XCP-ng although it's not used for anything but allowing XAPI to start correctly.
 
 We want to thank our community of users who was very helpful in helping us identify, debug and fix this issue quickly.
-
-***2020-04-03 status: update available (see https://xcp-ng.org/forum/post/24618) and new installation ISOs are being tested***. 
 
 ### Slow boot times when the ntp server cannot be reached
 If the ntp server can't be reached, the `chrony-wait` service may stall the boot process for up to 10 minutes before it gives up.
