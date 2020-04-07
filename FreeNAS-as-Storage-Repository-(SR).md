@@ -18,7 +18,7 @@ You won't need to Apply Permissions Recursively if this is a new and empty stora
 Sharing > Unix Shares (NFS) > Add
 * Browse for the Path
 * Set a description
-* Check the All dirs option
+* Check the **All dirs** option
 
 This is the bare minimum, you can go ahead and save now or continue with the 4. Step
 
