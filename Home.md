@@ -58,7 +58,7 @@ This is a community-contributed wiki that anyone with a github account can modif
 * Experimental: [[ZFS on XCP ng 7.6 and later|ZFS-on-XCP-ng]]
 * Experimental: [[Ceph on XCP ng 7.5 or later]]
 * [[XOSAN]]
-* [[FreeNAS]]
+* [[FreeNAS|FreeNAS as Storage Repository (SR)]]
 
 ## Networking
 * [[Overview of networking in XCP-ng]]
