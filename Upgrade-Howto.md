@@ -33,7 +33,7 @@ This is the standard XCP-ng way. With this method, note that you can upgrade by 
 
 It will backup your system to the backup partition and reinstall the system from scratch on the system partition. Your XCP-ng configuration (VMs, storage repositories and so on) is retained.
 
-**Any additional changes made by you to the system will be lost, so you will have to make them again.**
+**Any additional changes made by you to the system will be lost, so you will have to make them again. Including: changes to `/etc`, additional users created and their homes, local ISO SRs...**
 
 Steps:
 * Download an installation ISO from the [download page](https://xcp-ng.org/download/). Choose either the standard installer or the network installer.
