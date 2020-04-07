@@ -1,7 +1,9 @@
 # NFS
 
 Below the steps to follow to create an NFS storage repository in FreeNAS that you can use for XCP-ng.
+
 _Note: this documentation is based on a FreeNAS-11.3-U1_
+
 **1. Create a dataset**
 
 In Storage > Pools > Add Dataset (... Button)
