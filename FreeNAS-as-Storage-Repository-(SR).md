@@ -35,7 +35,9 @@ This is certainly recommanded as this mount should not be used by anything outsi
 Below errors encountered with a FreeNAS Setup:
 
 `SR_BACKEND_FAILURE_88(, NFS SR creation error [opterr=remote directory creation error is 13], )`
+
 This indicates access to the NFS was OK, but the permissions didn't allow XCP-ng to create the SR folder (<uuid>). Check point 2 above for the fix
 
 `SR_BACKEND_FAILURE_73(, NFS mount error [opterr=mount failed with return code 32], )`
+
 In one case at least, this was related to the **All dirs** option not being set the creation of the SR will succeed, but since the hosts will try to mount the subdirectory on the NFS share, this option is required.
