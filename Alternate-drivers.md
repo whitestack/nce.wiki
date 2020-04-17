@@ -43,3 +43,5 @@ This list is maintained for the latest release of XCP-ng. Those packages may be 
 
 Packages: 
 * `bnxt_en` driver: `broadcom-bnxt-en-alt`
+
+Update: in 8.1 more are available. List to be updated.
