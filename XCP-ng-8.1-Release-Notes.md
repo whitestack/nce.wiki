@@ -36,9 +36,9 @@ Citrix announces:
 Other changes:
 * Windows drivers delivered through Windows Update should now work well with non-english locales. Source: From https://bugs.xenserver.org/browse/XSO-951.
 * `chrony` replaces `ntp` for time synchronisation
-* Support for PV guests is now deprecated
+* **PV guests are not supported anymore**
   * templates for creating PV guests have been removed
-  * existing guests will still run
+  * existing guests will still run... For now...
   * it is advised to convert them to HVM guests
   * a compatibility layer should be provided in the future for PV guests that really can't be converted. But really anyone who can convert to HVM, should
   * due to how 32-bit PV guests work, keeping them functioning on newer hardware with newer features comes with an increasing performance cost, and the linux kernel is also about to drop support for 32-bit PV guests
