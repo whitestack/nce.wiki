@@ -7,9 +7,9 @@ Note: if you are running XCP-ng 7.5 or 7.6, please read the last section careful
 ## Support cycle
 We maintain two releases in parallel:
 * The latest release (currently `8.1`).
-* The previous release, on a best-effort basis (currently `7.6`).
+* The previous release, on a best-effort basis (currently `8.0`).
 
-If your version is lower than `7.6`, it will not receive updates anymore. To keep benefiting from bugfixes and security fixes you need to [[upgrade|Upgrade Howto]].
+If your version is lower than `8.0`, it will not receive updates anymore. To keep benefiting from bugfixes and security fixes you need to [[upgrade|Upgrade Howto]].
 
 See also: [[Releaseplan]]
 
