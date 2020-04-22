@@ -48,7 +48,51 @@ Avoid running `yum update` in the host's remote console. Prefer ssh. If you real
 
 See [this forum thread](https://xcp-ng.org/forum/topic/2822/xcp-ng-8-0-upgrade-to-8-1-via-yum-warning).
 
-### Software RAID and backup restore
-Under investigation. It seems that restoring a system backup (using the installation ISO) of a system installed with software RAID could fail at the grub installation stage and thus leave the host unbootable until grub configuration is fixed.
+### Backup partition restore from installer fails on UEFI hosts
+Context: the installer creates a backup of the root partition when you upgrade. It also allows to restore that backup when a backup is found.
 
-See https://github.com/xcp-ng/xcp/issues/368
+On UEFI hosts, the backup restore function of the installer fails with the following error message: `setEfiBootEntry() takes exactly 5 arguments (4 given)`. This is [a bug inherited from Citrix Hypervisor 8.1](https://bugs.xenserver.org/browse/XSO-984).
+
+Consequences: although the root filesystem is correctly restored, the system is unbootable.
+
+Workaround:
+* Make a disk backup of the disk that contains the system, just in case.
+* Boot the XCP-ng 8.1 installer, and select the `shell` boot entry.
+* Once you get a shell prompt follow these steps (adapt to your situation regarding partition layout, device names and labels):
+```
+# get information about the disks:
+blkid
+
+# create mount points
+mkdir /mnt/root
+mkdir /mnt/efi
+# mount the / partition in /mnt/root
+mount /dev/sda1 /mnt/root
+# mount the EFI boot partition
+mount /dev/sda4 /mnt/efi
+
+# restore bootloader in EFI partition
+cp -r /mnt/root/boot/efi/EFI /mnt/efi
+umount /mnt/efi
+
+# set the partition labels according to fstab:
+# 1. take note of the partition labels used in fstab,
+#    for example root-abcdef, BOOT-ABCDEF, logs-abcdef and swap-abcdef
+cat /mnt/root/etc/fstab
+umount /mnt/root
+
+# 2. set root partition label
+e2label /dev/sda1 root-abcdef
+
+# 3. set EFI boot partition label
+fatlabel /dev/sda4 BOOT-ABCDEF
+
+# 4. set logs partition label
+e2label /dev/sda5 logs-abcdef
+
+# 5. set swap partition label
+swaplabel -L swap-abcdef /dev/sda6
+```
+* remove installation media then reboot
+
+Forum thread: https://xcp-ng.org/forum/topic/2849/post-8-1-upgrade-boot-fails-and-restore-fails 
