@@ -81,16 +81,16 @@ umount /mnt/efi
 cat /mnt/root/etc/fstab
 umount /mnt/root
 
-# 2. set root partition label
+# 2. set root partition label (adapt device name and label)
 e2label /dev/sda1 root-abcdef
 
-# 3. set EFI boot partition label
+# 3. set EFI boot partition label (adapt device name and label)
 fatlabel /dev/sda4 BOOT-ABCDEF
 
-# 4. set logs partition label
+# 4. set logs partition label (adapt device name and label)
 e2label /dev/sda5 logs-abcdef
 
-# 5. set swap partition label
+# 5. set swap partition label (adapt device name and label)
 swaplabel -L swap-abcdef /dev/sda6
 ```
 * remove installation media then reboot
