@@ -1,5 +1,5 @@
-Method 1: At the Physical Machine (GUI)
-=======================================
+Method 1: At the Physical Machine (`xsconsole`)
+===============================================
 
 Manual Backups
 --------------
