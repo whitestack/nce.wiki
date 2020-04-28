@@ -30,12 +30,8 @@ The wiki here can be used for user-contributed tips and howtos, which may then b
 * [[Licenses]]
 * [[Releaseplan]]
 * [[Create an ISO Repository]] (A place for ISO-Images)
+* [[Best Practices Guide]]
 
-## General Documentation
-* After Installation:
-    * [[Migrating From Other Hypervisors]]
-    * [[Additional packages]]
-    * [[Best Practices Guide]]
 * [[Glossary, Explanation of Terms|Glossary,-Explanation-of-Terms]]
 
 ## Managing your XCP-ng
