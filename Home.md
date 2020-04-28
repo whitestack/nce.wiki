@@ -49,6 +49,7 @@ The wiki here can be used for user-contributed tips and howtos, which may then b
 * [[Concept:-Publish-own-XCP-ng-PV-Drivers-to-Window-Update]]
 * [[Serial Console for nested XCP NG]]
 * [[Creating legacy storage drivers]]
+* [[lvmetad]]
 
 ## In progress
 * [[USB Pass-Through]]
