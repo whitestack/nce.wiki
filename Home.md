@@ -20,7 +20,6 @@ This is a community-contributed wiki that anyone with a github account can modif
     * [[Logfiles (and where to find them)|Logfiles]]
     * [[Important Systemfiles|Systemfiles]]
 * [[How to report bugs]]
-* [[Known Bugs]]
 
 ## General Documentation
 * [[What's XCP-ng?|What's XCP-ng]]
