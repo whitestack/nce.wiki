@@ -44,14 +44,11 @@ The wiki here can be used for user-contributed tips and howtos, which may then b
 * [[Temperatures, etc: lm-sensors|lm_sensors]]
 * [[Roadmap|https://github.com/xcp-ng/xcp/wiki/Roadmap]]
 * [[GlusterFS]]
-
-## Other
-* [[USB Pass-Through]]
-* [[PCI Passtrough]]
-
-### HowTo / Concepts
 * [[Client Tools Development]]
 * [[Concept:-Publish-own-XCP-ng-PV-Drivers-to-Window-Update]]
 * [[Serial Console for nested XCP NG]]
 * [[Creating legacy storage drivers]]
-* [[Building the XAPI locally]]
+
+## In progress
+* [[USB Pass-Through]]
+* [[PCI Passtrough]]
