@@ -48,10 +48,6 @@ The wiki here can be used for user-contributed tips and howtos, which may then b
 * [[USB Pass-Through]]
 * [[PCI Passtrough]]
 
-
-* [[Development process tour]]
-* [[Git Repositories]]
-* [[Mirrors]]
 ### HowTo / Concepts
 * [[How to (re)build a RPM package]]
 * [[Custom kernel driver Howto]]
