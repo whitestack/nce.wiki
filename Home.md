@@ -33,8 +33,6 @@ The wiki here can be used for user-contributed tips and howtos, which may then b
 * [[Best Practices Guide]]
 * Experimental: [[ZFS on XCP ng 7.6 and later|ZFS-on-XCP-ng]]
 * Experimental: [[Ceph on XCP ng 7.5 or later]]
-
-## Storage
 * [[XOSAN]]
 * [[FreeNAS|FreeNAS as Storage Repository (SR)]]
 
