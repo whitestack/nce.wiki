@@ -31,11 +31,10 @@ The wiki here can be used for user-contributed tips and howtos, which may then b
 * [[Releaseplan]]
 * [[Create an ISO Repository]] (A place for ISO-Images)
 * [[Best Practices Guide]]
-
-## Storage
-* [[Overview of storage in XCP-ng]]
 * Experimental: [[ZFS on XCP ng 7.6 and later|ZFS-on-XCP-ng]]
 * Experimental: [[Ceph on XCP ng 7.5 or later]]
+
+## Storage
 * [[XOSAN]]
 * [[FreeNAS|FreeNAS as Storage Repository (SR)]]
 
