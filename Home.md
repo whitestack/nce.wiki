@@ -27,9 +27,9 @@ The wiki here can be used for user-contributed tips and howtos, which may then b
 * [[What's XCP-ng?|What's XCP-ng]]
 * [[Features]] 
 * [[Guest System Support]]
+* [[Licenses]]
 
 ## General Documentation
-* [[Licenses]]
 * [[Release Notes and Known Issues]]
 * [[Releaseplan]]
 * [[How to check the authenticity of files downloaded from XCP mirrors]]
