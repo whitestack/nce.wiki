@@ -18,10 +18,11 @@ The wiki here can be used for user-contributed tips and howtos, which may then b
 ## Support
 * Forum: https://xcp-ng.org/forum/
 * Pro support: https://xcp-ng.com/
+
+
+## To be reviewed
 * [[FAQ]]
-* [[Troubleshooting]]
-    * [[Logfiles (and where to find them)|Logfiles]]
-    * [[Important Systemfiles|Systemfiles]]
+* [[Important Systemfiles|Systemfiles]]
 * [[How to report bugs]]
 
 ## General Documentation
