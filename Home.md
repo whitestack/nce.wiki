@@ -38,9 +38,6 @@ The wiki here can be used for user-contributed tips and howtos, which may then b
 * [[Link Aggregation / Bonding / Etherchannel / Port Aggregation / Teaming|Link-Aggregation-or-Bonding-or-Etherchannel-or-Port-Aggregation-or-Teaming]]
 * [[SR-IOV]] (Single-root input/output virtualization)
 
-## API
-* [[XAPI tuning]]
-
 ## Miscellaneous
 * [[Docker in XCP-ng]]
 * [[USB Pass-Through]]
