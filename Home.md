@@ -49,8 +49,6 @@ The wiki here can be used for user-contributed tips and howtos, which may then b
 * [[PCI Passtrough]]
 
 ### HowTo / Concepts
-* [[How to (re)build a RPM package]]
-* [[Custom kernel driver Howto]]
 * [[Client Tools Development]]
 * [[Concepts (Development Ideas)]]
 * [[Alternate kernel|Alternate kernel]]
