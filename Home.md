@@ -52,8 +52,6 @@ The wiki here can be used for user-contributed tips and howtos, which may then b
 ### HowTo / Concepts
 * [[Client Tools Development]]
 * [[Concept:-Publish-own-XCP-ng-PV-Drivers-to-Window-Update]]
-* [[Alternate kernel|Alternate kernel]]
 * [[Serial Console for nested XCP NG]]
-* [[Modifying the installer]]
 * [[Creating legacy storage drivers]]
 * [[Building the XAPI locally]]
