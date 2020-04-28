@@ -38,12 +38,6 @@ The wiki here can be used for user-contributed tips and howtos, which may then b
 * [[Link Aggregation / Bonding / Etherchannel / Port Aggregation / Teaming|Link-Aggregation-or-Bonding-or-Etherchannel-or-Port-Aggregation-or-Teaming]]
 * [[SR-IOV]] (Single-root input/output virtualization)
 
-## Networking
-* [[Alternate network drivers|Alternate-drivers#network-drivers]]
-* [[pfSense in a VM]]
-* [[VLAN Trunking in a VM]]
-* [[Add extra route to a network]]
-
 ## Compute
 * [[NUMA Affinity]]
 
