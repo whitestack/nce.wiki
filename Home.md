@@ -51,6 +51,7 @@ The wiki here can be used for user-contributed tips and howtos, which may then b
 * [[Creating legacy storage drivers]]
 * [[lvmetad]]
 * [[Upgrade from XenServer]]
+* [[Windows guest tools community testing]]
 
 ## In progress
 * [[USB Pass-Through]]
