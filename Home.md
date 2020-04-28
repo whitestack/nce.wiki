@@ -29,11 +29,10 @@ The wiki here can be used for user-contributed tips and howtos, which may then b
 * [[Guest System Support]]
 * [[Licenses]]
 * [[Releaseplan]]
+* [[Create an ISO Repository]] (A place for ISO-Images)
 
 ## General Documentation
 * After Installation:
-    * [[Backup!! Metadata Backup!!|Backup]]
-    * [[Create an ISO Repository]] (A place for ISO-Images)
     * [[Migrating From Other Hypervisors]]
     * [[Additional packages]]
     * [[Best Practices Guide]]
