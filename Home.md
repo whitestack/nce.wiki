@@ -35,10 +35,10 @@ The wiki here can be used for user-contributed tips and howtos, which may then b
 * Experimental: [[Ceph on XCP ng 7.5 or later]]
 * [[XOSAN]]
 * [[FreeNAS|FreeNAS as Storage Repository (SR)]]
-
-## Networking
 * [[Link Aggregation / Bonding / Etherchannel / Port Aggregation / Teaming|Link-Aggregation-or-Bonding-or-Etherchannel-or-Port-Aggregation-or-Teaming]]
 * [[SR-IOV]] (Single-root input/output virtualization)
+
+## Networking
 * [[Alternate network drivers|Alternate-drivers#network-drivers]]
 * [[pfSense in a VM]]
 * [[VLAN Trunking in a VM]]
