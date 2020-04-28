@@ -30,7 +30,6 @@ The wiki here can be used for user-contributed tips and howtos, which may then b
 * [[Licenses]]
 
 ## General Documentation
-* [[Release Notes and Known Issues]]
 * [[Releaseplan]]
 * [[How to check the authenticity of files downloaded from XCP mirrors]]
 * Installation:
