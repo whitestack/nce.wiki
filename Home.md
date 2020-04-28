@@ -28,10 +28,9 @@ The wiki here can be used for user-contributed tips and howtos, which may then b
 * [[Features]] 
 * [[Guest System Support]]
 * [[Licenses]]
+* [[Releaseplan]]
 
 ## General Documentation
-* [[Releaseplan]]
-* [[How to check the authenticity of files downloaded from XCP mirrors]]
 * Installation:
   * [[Requirements]]
   * [[Installation Howto]]
