@@ -50,6 +50,7 @@ The wiki here can be used for user-contributed tips and howtos, which may then b
 * [[Serial Console for nested XCP NG]]
 * [[Creating legacy storage drivers]]
 * [[lvmetad]]
+* [[Upgrade from XenServer]]
 
 ## In progress
 * [[USB Pass-Through]]
