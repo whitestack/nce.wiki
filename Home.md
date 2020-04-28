@@ -31,16 +31,6 @@ The wiki here can be used for user-contributed tips and howtos, which may then b
 * [[Releaseplan]]
 
 ## General Documentation
-* Installation:
-  * [[Requirements]]
-  * [[Installation Howto]]
-  * [[Hardware Compatibility List (HCL)]]
-  * [[PXE]]
-  * [[Software RAID]]
-  * [[Testing XCP-ng in Virtual Machine (Nested Virtualization)]]
-* Update/Upgrade:
-    * **Update** an existing system, apply patches: [[Updates Howto]]
-    * **Upgrade** to a newer release of XCP-ng or from XenServer: [[Upgrade Howto]]
 * After Installation:
     * [[Backup!! Metadata Backup!!|Backup]]
     * [[Create an ISO Repository]] (A place for ISO-Images)
