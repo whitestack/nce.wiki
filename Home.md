@@ -20,7 +20,7 @@ The wiki here can be used for user-contributed tips and howtos, which may then b
 * Pro support: https://xcp-ng.com/
 
 
-## To be reviewed
+## To be reviewed and moved to new docs if needed
 * [[FAQ]]
 * [[Important Systemfiles|Systemfiles]]
 * [[How to report bugs]]
@@ -56,3 +56,6 @@ The wiki here can be used for user-contributed tips and howtos, which may then b
 ## In progress
 * [[USB Pass-Through]]
 * [[PCI Passtrough]]
+
+## Kept on this wiki
+Add here pages that should stay on this wiki rather than going to the new docs.
