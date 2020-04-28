@@ -38,16 +38,16 @@ The wiki here can be used for user-contributed tips and howtos, which may then b
 * [[Link Aggregation / Bonding / Etherchannel / Port Aggregation / Teaming|Link-Aggregation-or-Bonding-or-Etherchannel-or-Port-Aggregation-or-Teaming]]
 * [[SR-IOV]] (Single-root input/output virtualization)
 * [[Docker in XCP-ng]]
-
-## Miscellaneous
-* [[USB Pass-Through]]
-* [[PCI Passtrough]]
 * [[MxGPU]]
 * [[High Availability]]
 * [[VM Auto-Start|VM-Auto-Power-On]] - do NOT use on pools with enabled HA!
 * [[Temperatures, etc: lm-sensors|lm_sensors]]
 * [[Installing the xe guest utilities in FreeNAS]]
-* [Partners, sponsors and XCP-ng ecosystem](https://xcp-ng.com/about.html)
+
+## Other
+* [[USB Pass-Through]]
+* [[PCI Passtrough]]
+
 
 ## Development
 ### Organisational
