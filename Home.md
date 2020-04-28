@@ -24,10 +24,10 @@ The wiki here can be used for user-contributed tips and howtos, which may then b
 * [[FAQ]]
 * [[Important Systemfiles|Systemfiles]]
 * [[How to report bugs]]
-
-## General Documentation
 * [[What's XCP-ng?|What's XCP-ng]]
 * [[Features]] 
+
+## General Documentation
 * [[Guest System Support]]
     * [[Guest tools]]
 * [[Licenses]]
