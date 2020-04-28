@@ -32,12 +32,6 @@ The wiki here can be used for user-contributed tips and howtos, which may then b
 * [[Create an ISO Repository]] (A place for ISO-Images)
 * [[Best Practices Guide]]
 
-* [[Glossary, Explanation of Terms|Glossary,-Explanation-of-Terms]]
-
-## Managing your XCP-ng
-* Web management interface: [Xen Orchestra](https://xen-orchestra.com/docs/)
-* Windows management client: [XCP-ng Center](https://github.com/xcp-ng/xenadmin/wiki)
-
 ## Storage
 * [[Overview of storage in XCP-ng]]
 * Experimental: [[ZFS on XCP ng 7.6 and later|ZFS-on-XCP-ng]]
