@@ -26,10 +26,9 @@ The wiki here can be used for user-contributed tips and howtos, which may then b
 * [[How to report bugs]]
 * [[What's XCP-ng?|What's XCP-ng]]
 * [[Features]] 
+* [[Guest System Support]]
 
 ## General Documentation
-* [[Guest System Support]]
-    * [[Guest tools]]
 * [[Licenses]]
 * [[Release Notes and Known Issues]]
 * [[Releaseplan]]
