@@ -37,7 +37,6 @@ The wiki here can be used for user-contributed tips and howtos, which may then b
 * [[FreeNAS|FreeNAS as Storage Repository (SR)]]
 
 ## Networking
-* [[Overview of networking in XCP-ng]]
 * [[Link Aggregation / Bonding / Etherchannel / Port Aggregation / Teaming|Link-Aggregation-or-Bonding-or-Etherchannel-or-Port-Aggregation-or-Teaming]]
 * [[SR-IOV]] (Single-root input/output virtualization)
 * [[Alternate network drivers|Alternate-drivers#network-drivers]]
