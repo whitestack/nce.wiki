@@ -42,16 +42,13 @@ The wiki here can be used for user-contributed tips and howtos, which may then b
 * [[High Availability]]
 * [[VM Auto-Start|VM-Auto-Power-On]] - do NOT use on pools with enabled HA!
 * [[Temperatures, etc: lm-sensors|lm_sensors]]
-* [[Installing the xe guest utilities in FreeNAS]]
+* [[Roadmap|https://github.com/xcp-ng/xcp/wiki/Roadmap]]
 
 ## Other
 * [[USB Pass-Through]]
 * [[PCI Passtrough]]
 
 
-## Development
-### Organisational
-* [[Roadmap|https://github.com/xcp-ng/xcp/wiki/Roadmap]]
 * [[Development process tour]]
 * [[Git Repositories]]
 * [[Mirrors]]
