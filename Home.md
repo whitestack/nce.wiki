@@ -43,6 +43,7 @@ The wiki here can be used for user-contributed tips and howtos, which may then b
 * [[VM Auto-Start|VM-Auto-Power-On]] - do NOT use on pools with enabled HA!
 * [[Temperatures, etc: lm-sensors|lm_sensors]]
 * [[Roadmap|https://github.com/xcp-ng/xcp/wiki/Roadmap]]
+* [[GlusterFS]]
 
 ## Other
 * [[USB Pass-Through]]
