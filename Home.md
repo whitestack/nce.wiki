@@ -1,4 +1,6 @@
-# Welcome to the XCP-ng documentation!
+# Looking for the official docs? See https://xcp-ng.org/docs
+
+# Welcome to the XCP-ng community wiki!
 
 XCP-ng is a high performance enterprise level hypervisor with a rich ecosystem.
 
