@@ -1,14 +1,12 @@
 # Welcome to the XCP-ng community wiki!
 
-## Looking for the official docs? See https://xcp-ng.org/docs
+## Looking for the official docs? See https://xcp-ng.org/docs.
 
 XCP-ng is a high performance enterprise level hypervisor with a rich ecosystem.
 
-**The official documentation has moved to https://xcp-ng.org/docs.**
+It is possible to contribute to the official documentation at https://xcp-ng.org/docs (see contribution link at bottom of each page).
 
-It is possible to contribute to the documentation there (see contribution link at bottom of each page).
-
-The wiki here can be used for user-contributed tips and howtos, which may then be promoted to the official docs. Texts must be your own, or copied from a source with a permissive license (and sourced). If in doubt, ask on the forum or IRC.
+On the other hand, the community wiki can be used for user-contributed tips and howtos, which may then be promoted to the official docs. Texts must be your own, or copied from a source with a permissive license (and sourced). If in doubt, ask on the forum or IRC.
 
 ## Community
 * Communication
@@ -21,8 +19,9 @@ The wiki here can be used for user-contributed tips and howtos, which may then b
 * Forum: https://xcp-ng.org/forum/
 * Pro support: https://xcp-ng.com/
 
-
 ## To be reviewed and moved to new docs if needed
+We are currently in transition between this wiki and the new docs. Here's the list of pages that haven't been moved yet. Their content will either be added to the new docs, or kept on this wiki as community tips and howtos.
+
 * [[FAQ]]
 * [[Important Systemfiles|Systemfiles]]
 * [[How to report bugs]]
