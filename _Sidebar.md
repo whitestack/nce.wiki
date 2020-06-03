@@ -1,1 +1,1 @@
-The documentation has now moved to https://xcp-ng.org/docs
+The documentation has now moved to<br/>https://xcp-ng.org/docs
