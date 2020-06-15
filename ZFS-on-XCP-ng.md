@@ -10,6 +10,9 @@ This is experimental, use at your own risks!
 * It is not yet possible to import, migrate or export a VDI to/from a ZFS SR.  But there is also a [Workaround of the Limitations](#workaround-of-the-limitations).
 * Boot disk cannot be ZFS (but mdadm integrated into installer)
 
+## Known issues
+* The `file` SR type that we are currently using for ZFS is not able to detect cases when the directory is not mounted. As a consequence, when it finds an empty directory it removes all VDI from the XAPI database. When they come back at a later scan, they don't have any labels anymore nor knownledge about the VMs they are associated to. A dedicated SR driver for ZFS will be needed to avoid this: https://github.com/xcp-ng/xcp/issues/401
+
 ## ZFS Knowledge
 
 * Wikipedia: https://en.wikipedia.org/wiki/ZFS
