@@ -1,3 +1,17 @@
+On Console
+
+Connect to XCP via ssh
+Create Folder for ISOs:
+
+mkdir -p /var/opt/xen/ISO_Store
+
+Create SR with local folder:
+
+xe sr-create name-label=LocalISO type=iso device-config:location=/var/opt/xen/ISO_Store device-config:legacy_mode=true content-type=iso
+
+With XOA
+
+
 For this guide you will need [Xen Orchestra](https://xen-orchestra.com/#!/xo-features/webinterface) - You can use the pre-built appliance, or use [XO from sources](https://xen-orchestra.com/docs/from_the_sources.html). Once you have Xen Orchestra running and connected to your pool, select the plus icon on the left and click Storage:
 
 ![storage-01](https://i.imgur.com/usNk8en.png)
