@@ -1,5 +1,5 @@
 ## XCP-ng 8.2
-| Package | XCP-ng 8.2 | XCP-ng `-alt` package | XS 8.2 | XS driver disk |
+| Package | XCP-ng 8.2 | XCP-ng alternate driver | XS 8.2 | XS driver disk |
 | - | - | - | - | - |
 | avago-megaraid-sas | 07.713.01.00+rc1 |  | 07.713.01.00+rc1 |  |
 | avago-mpt3sas | 33.100.00.00 |  | 33.100.00.00 |  |
