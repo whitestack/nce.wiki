@@ -1,4 +1,4 @@
-## XCP-ng 8.2
+## Driver versions
 | Package | XCP-ng 8.2 | XCP-ng alternate driver | XS 8.2 | XS driver disk |
 | - | - | - | - | - |
 | avago-megaraid-sas | 07.713.01.00+rc1 |  | 07.713.01.00+rc1 |  |
