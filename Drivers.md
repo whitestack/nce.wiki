@@ -18,7 +18,7 @@ Last updated: 2020-10-23
 | microsemi-smartpqi  | 1.2.10_025         |                                       | 1.2.10_025         | **1.2.14_016**        |
 | qlogic-fastlinq     | 8.37.30.0          |                                       | 8.37.30.0          | **8.42.10**           |
 | qlogic-netxtreme2   | 7.14.53+patch      | qlogic-netxtreme2-alt 7.14.69         | 7.14.53            | **7.14.71.1**         |
-| qlogic-qla2xxx      | 10.01.00.54.80.0_k |                                       | 10.01.00.54.80.0_k | **10.01.00.64.80.0_k* |
+| qlogic-qla2xxx      | 10.01.00.54.80.0_k |                                       | 10.01.00.54.80.0_k | **10.01.00.64.80.0_k**|
 
 ### Other kernel modules available in XCP-ng 8.2
 | Package             | Version  |
@@ -46,7 +46,7 @@ Last updated: 2020-10-23
 | microsemi-smartpqi  | 1.1.4-130          |                                       | 1.1.4-130          | **1.2.14_016**        |
 | qlogic-fastlinq     | 8.37.30.0          |                                       | 8.37.30.0          | **8.42.10**           |
 | qlogic-netxtreme2   | 7.14.53+patch      | qlogic-netxtreme2-alt 7.14.69         | 7.14.53            | **7.14.71.1**         |
-| qlogic-qla2xxx      | 10.01.00.54.80.0_k |                                       | 10.01.00.54.80.0_k | **10.01.00.64.80.0_k* |
+| qlogic-qla2xxx      | 10.01.00.54.80.0_k |                                       | 10.01.00.54.80.0_k | **10.01.00.64.80.0_k**|
 
 ### Other kernel modules available in XCP-ng 8.1
 | Package             | Version  |
