@@ -54,4 +54,4 @@ We are currently in transition between this wiki and the new docs. Here's the li
 * [[Windows guest tools community testing]]
 
 ## Kept on this wiki
-Add here pages that should stay on this wiki rather than going to the new docs.
+* [[Drivers]]
