@@ -1,22 +1,22 @@
-## Driver versions
-| Package | XCP-ng 8.2 | XCP-ng 8.2 alternate driver | XS 8.2 | XS driver disk |
-| - | - | - | - | - |
-| avago-megaraid-sas | 07.713.01.00+rc1 |  | 07.713.01.00+rc1 |  |
-| avago-mpt3sas | 33.100.00.00 |  | 33.100.00.00 |  |
-| broadcom-bnxt-en | 1.10.0_216.0.119.1 | broadcom-bnxt-en-alt 1.10.0_216.0.119.1 | 1.10.0_216.0.119.1 |  |
-| chelsio-cxgb4 | 1.0.1 |  | 1.0.1 |  |
-| cisco-enic | 3.2.189.0 |  | 3.2.189.0 | **4.0.0.11** |
-| cisco-fnic | 1.6.0.47 |  | 1.6.0.47 | **2.0.0.59** |
-| emulex-lpfc | 12.0.0.10 |  | 12.0.0.10 |  |
-| intel-e1000e | **3.8.4** | intel-e1000e-alt 3.6.0 | 3.4.2.1 |  |
-| intel-fm10k | 0.26.1 |  | 0.26.1 |  |
-| intel-i40e | 2.9.21 |  | 2.9.21 |  |
-| intel-igb | 5.3.5.20 | intel-igb-alt **5.3.5.39** | 5.3.5.20 |  |
-| intel-ixgbe | 5.5.2 |  | 5.5.2 |  |
-| microsemi-smartpqi | 1.2.10_025 |  | 1.2.10_025 | **1.2.14_016** |
-| qlogic-fastlinq | 8.37.30.0 |  | 8.37.30.0 | **8.42.10** |
-| qlogic-netxtreme2 | 7.14.53+patch | qlogic-netxtreme2-alt 7.14.69 | 7.14.53 | **7.14.71.1** |
-| qlogic-qla2xxx | 10.01.00.54.80.0_k |  | 10.01.00.54.80.0_k | **10.01.00.64.80.0_k** |
+## XCP-ng 8.2
+| Package             | XCP-ng 8.2         | XCP-ng 8.2 alternate driver           | XS 8.2             | XS driver disk        |
+| -                   | -                  | -                                     | -                  | -                     |
+| avago-megaraid-sas  | 07.713.01.00+rc1   |                                       | 07.713.01.00+rc1   |                       |
+| avago-mpt3sas       | 33.100.00.00       |                                       | 33.100.00.00       |                       |
+| broadcom-bnxt-en    | 1.10.0_216.0.119.1 | broadcom-bnxt-en-alt 1.10.0_216.0.119 | 1.10.0_216.0.119.1 |                       |
+| chelsio-cxgb4       | 1.0.1              |                                       | 1.0.1              |                       |
+| cisco-enic          | 3.2.189.0          |                                       | 3.2.189.0          | **4.0.0.11**          |
+| cisco-fnic          | 1.6.0.47           |                                       | 1.6.0.47           | **2.0.0.59**          |
+| emulex-lpfc         | 12.0.0.10          |                                       | 12.0.0.10          |                       |
+| intel-e1000e        | **3.8.4**          | intel-e1000e-alt 3.6.0                | 3.4.2.1            |                       |
+| intel-fm10k         | 0.26.1             |                                       | 0.26.1             |                       |
+| intel-i40e          | 2.9.21             |                                       | 2.9.21             |                       |
+| intel-igb           | 5.3.5.20           | intel-igb-alt **5.3.5.39**            | 5.3.5.20           |                       |
+| intel-ixgbe         | 5.5.2              |                                       | 5.5.2              |                       |
+| microsemi-smartpqi  | 1.2.10_025         |                                       | 1.2.10_025         | **1.2.14_016**        |
+| qlogic-fastlinq     | 8.37.30.0          |                                       | 8.37.30.0          | **8.42.10**           |
+| qlogic-netxtreme2   | 7.14.53+patch      | qlogic-netxtreme2-alt 7.14.69         | 7.14.53            | **7.14.71.1**         |
+| qlogic-qla2xxx      | 10.01.00.54.80.0_k |                                       | 10.01.00.54.80.0_k | **10.01.00.64.80.0_k* |
 
 ### Other kernel modules available in XCP-ng
 | Package             | Version  |
