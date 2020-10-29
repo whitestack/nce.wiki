@@ -15,7 +15,7 @@ Last updated: 2020-10-23
 | intel-e1000e        | **3.8.4**          | intel-e1000e-alt 3.6.0                | 3.4.2.1            |                       |
 | intel-fm10k         | 0.26.1             |                                       | 0.26.1             |                       |
 | intel-i40e          | 2.9.21             |                                       | 2.9.21             |                       |
-| intel-igb           | 5.3.5.20           | intel-igb-alt **5.3.5.39**            | 5.3.5.20           |                       |
+| intel-igb           | 5.3.5.20           | intel-igb-alt **5.4.6**               | 5.3.5.20           |                       |
 | intel-ixgbe         | 5.5.2              |                                       | 5.5.2              |                       |
 | microsemi-smartpqi  | 1.2.10_025         |                                       | 1.2.10_025         | **1.2.14_016**        |
 | qlogic-fastlinq     | 8.37.30.0          |                                       | 8.37.30.0          | **8.53.0.3**          |
@@ -43,7 +43,7 @@ Last updated: 2020-10-23
 | intel-e1000e        | **3.8.4**          | intel-e1000e-alt 3.6.0                | 3.4.2.1            |                       |
 | intel-fm10k         | 0.26.1             |                                       | 0.26.1             |                       |
 | intel-i40e          | 2.9.21             |                                       | 2.9.21             |                       |
-| intel-igb           | 5.3.5.20           | intel-igb-alt **5.3.5.39**            | 5.3.5.20           |                       |
+| intel-igb           | 5.3.5.20           | intel-igb-alt **5.4.6**               | 5.3.5.20           |                       |
 | intel-ixgbe         | 5.5.2              |                                       | 5.5.2              |                       |
 | microsemi-smartpqi  | 1.1.4-130          |                                       | 1.1.4-130          | **1.2.14_016**        |
 | qlogic-fastlinq     | 8.37.30.0          |                                       | 8.37.30.0          | **8.53.0.3**          |
