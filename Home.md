@@ -44,7 +44,6 @@ We are currently in transition between this wiki and the new docs. Here's the li
 * [[VM Auto-Start|VM-Auto-Power-On]] - do NOT use on pools with enabled HA!
 * [[Temperatures, etc: lm-sensors|lm_sensors]]
 * [[Roadmap|https://github.com/xcp-ng/xcp/wiki/Roadmap]]
-* [[GlusterFS]]
 * [[Client Tools Development]]
 * [[Concept:-Publish-own-XCP-ng-PV-Drivers-to-Window-Update]]
 * [[Serial Console for nested XCP NG]]
