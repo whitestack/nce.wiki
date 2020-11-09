@@ -33,7 +33,6 @@ We are currently in transition between this wiki and the new docs. Here's the li
 * [[Create an ISO Repository]] (A place for ISO-Images)
 * [[Create a local ISO repository]]
 * [[Best Practices Guide]]
-* Experimental: [[ZFS on XCP ng 7.6 and later|ZFS-on-XCP-ng]]
 * [[XOSAN]]
 * [[FreeNAS|FreeNAS as Storage Repository (SR)]]
 * [[Link Aggregation / Bonding / Etherchannel / Port Aggregation / Teaming|Link-Aggregation-or-Bonding-or-Etherchannel-or-Port-Aggregation-or-Teaming]]
