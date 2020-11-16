@@ -1,6 +1,6 @@
 A page about drivers and kernel modules that are not kernel built-ins.
 
-Last updated: 2020-10-23
+Last updated: 2020-11-16
 
 ## XCP-ng 8.2
 | Package             | XCP-ng 8.2         | XCP-ng 8.2 alternate driver           | XS 8.2             | XS driver disk        |
