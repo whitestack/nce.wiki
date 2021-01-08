@@ -1,6 +1,6 @@
 A page about drivers and kernel modules that are not kernel built-ins.
 
-Last updated: 2020-11-16
+Last updated: see page history
 
 ## XCP-ng 8.2
 | Package              | XCP-ng 8.2         | XCP-ng 8.2 alternate driver           | XS 8.2             | XS driver disk        |
@@ -16,7 +16,7 @@ Last updated: 2020-11-16
 | intel-fm10k          | 0.26.1             |                                       | 0.26.1             |                       |
 | intel-i40e           | 2.9.21             |                                       | 2.9.21             |                       |
 | intel-igb            | 5.3.5.20           | intel-igb-alt **5.4.6**               | 5.3.5.20           |                       |
-| intel-ixgbe          | 5.5.2              |                                       | 5.5.2              |                       |
+| intel-ixgbe          | 5.5.2              | intel-ixgbe-alt **5.9.4**             | 5.5.2              |                       |
 | microsemi-aacraid    | (built-in) 1.2.1[50877]-custom |                           | (built-in) 1.2.1[50877]-custom | **1.2.1.60001** |
 | microsemi-smartpqi   | 1.2.10_025         |                                       | 1.2.10_025         | **1.2.16_040**        |
 | qlogic-fastlinq      | 8.37.30.0          |                                       | 8.37.30.0          | **8.53.0.3**          |
@@ -45,8 +45,8 @@ Last updated: 2020-11-16
 | intel-fm10k         | 0.26.1             |                                       | 0.26.1             |                       |
 | intel-i40e          | 2.9.21             |                                       | 2.9.21             |                       |
 | intel-igb           | 5.3.5.20           | intel-igb-alt **5.4.6**               | 5.3.5.20           |                       |
-| intel-ixgbe         | 5.5.2              |                                       | 5.5.2              |                       |
-| microsemi-aacraid    | (built-in) 1.2.1[50877]-custom |                           | (built-in) 1.2.1[50877]-custom | **1.2.1.60001** |
+| intel-ixgbe         | 5.5.2              | intel-ixgbe-alt **5.9.4**             | 5.5.2              |                       |
+| microsemi-aacraid   | (built-in) 1.2.1[50877]-custom |                           | (built-in) 1.2.1[50877]-custom | **1.2.1.60001** |
 | microsemi-smartpqi  | 1.1.4-130          |                                       | 1.1.4-130          | **1.2.16_040**        |
 | qlogic-fastlinq     | 8.37.30.0          |                                       | 8.37.30.0          | **8.53.0.3**          |
 | qlogic-netxtreme2   | 7.14.53+patch      | qlogic-netxtreme2-alt 7.14.69         | 7.14.53            | **7.14.71.1**         |
