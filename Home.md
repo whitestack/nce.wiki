@@ -2,11 +2,7 @@
 
 ## Looking for the official docs? See https://xcp-ng.org/docs.
 
-XCP-ng is a high performance enterprise level hypervisor with a rich ecosystem.
-
-It is possible to contribute to the official documentation at https://xcp-ng.org/docs (see contribution link at bottom of each page).
-
-On the other hand, the community wiki can be used for user-contributed tips and howtos, which may then be promoted to the official docs. Texts must be your own, or copied from a source with a permissive license (and sourced). If in doubt, ask on the forum or IRC.
+The Wiki is only here for specific pages or initial drafts. Content can be "promoted" in the official doc if it's enough relevant.
 
 ## Community
 * Communication
