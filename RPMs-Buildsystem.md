@@ -1,1 +1,0 @@
-Now described in the [Development Process Tour](https://github.com/xcp-ng/xcp/wiki/Development-process-tour)
