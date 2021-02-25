@@ -1,1 +1,0 @@
-Moved to https://xcp-ng.org/docs/cloud.html#cloudstack
