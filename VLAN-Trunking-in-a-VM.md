@@ -1,1 +1,0 @@
-Moved to https://xcp-ng.org/docs/guides.html#vlan-trunking-in-a-vm
