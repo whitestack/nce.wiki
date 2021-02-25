@@ -1,1 +1,0 @@
-Moved to https://xcp-ng.org/docs/guides.html#test-xcp-ng-in-a-vm
