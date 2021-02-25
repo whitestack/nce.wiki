@@ -1,1 +1,0 @@
-Moved to https://xcp-ng.org/docs/compute.html#usb-passthrough
