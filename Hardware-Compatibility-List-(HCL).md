@@ -1,1 +1,0 @@
-Moved https://xcp-ng.org/docs/hardware.html
