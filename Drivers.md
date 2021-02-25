@@ -20,7 +20,7 @@ Last updated: see page history
 | microsemi-aacraid    | (built-in) 1.2.1[50877]-custom |                           | (built-in) 1.2.1[50877]-custom | **1.2.1.60001** |
 | microsemi-smartpqi   | 1.2.10_025         |                                       | 1.2.10_025         | **2.1.8_035**         |
 | qlogic-fastlinq      | 8.37.30.0          |                                       | 8.37.30.0          | **8.53.0.3**          |
-| qlogic-netxtreme2    | 7.14.53+patch      | qlogic-netxtreme2-alt 7.14.69         | 7.14.53            | **7.14.71.1**         |
+| qlogic-netxtreme2    | 7.14.53+patch      | qlogic-netxtreme2-alt 7.14.76         | 7.14.53            | **7.14.71.1**         |
 | qlogic-qla2xxx       | 10.01.00.54.80.0_k |                                       | 10.01.00.54.80.0_k | **10.01.00.64.80.0_k**|
 | (built-in) `r8169.ko`|4.19.19             | r8169-module-alt **4.19.128**         | 4.19.19            |                       |
 
