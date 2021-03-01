@@ -19,8 +19,7 @@ The Wiki is only here for specific pages or initial drafts. Content can be "prom
 We are currently in transition between this wiki and the new docs. Here's the list of pages that haven't been moved yet. Their content will either be added to the new docs, or kept on this wiki as community tips and howtos.
 
 * [[Docker in XCP-ng]]
-* [[Temperatures, etc: lm-sensors|lm_sensors]]
-* [[Roadmap|https://github.com/xcp-ng/xcp/wiki/Roadmap]]
+* [[lm_sensors]]
 * [[Client Tools Development]]
 * [[Concept:-Publish-own-XCP-ng-PV-Drivers-to-Window-Update]]
 * [[Serial Console for nested XCP NG]]
