@@ -18,21 +18,6 @@ The Wiki is only here for specific pages or initial drafts. Content can be "prom
 ## To be reviewed and moved to new docs if needed
 We are currently in transition between this wiki and the new docs. Here's the list of pages that haven't been moved yet. Their content will either be added to the new docs, or kept on this wiki as community tips and howtos.
 
-* [[FAQ]]
-* [[Important Systemfiles|Systemfiles]]
-* [[How to report bugs]]
-* [[What's XCP-ng?|What's XCP-ng]]
-* [[Features]] 
-* [[Guest System Support]]
-* [[Licenses]]
-* [[Releaseplan]]
-* [[Create an ISO Repository]] (A place for ISO-Images)
-* [[Create a local ISO repository]]
-* [[Best Practices Guide]]
-* [[XOSAN]]
-* [[FreeNAS|FreeNAS as Storage Repository (SR)]]
-* [[Link Aggregation / Bonding / Etherchannel / Port Aggregation / Teaming|Link-Aggregation-or-Bonding-or-Etherchannel-or-Port-Aggregation-or-Teaming]]
-* [[SR-IOV]] (Single-root input/output virtualization)
 * [[Docker in XCP-ng]]
 * [[MxGPU]]
 * [[High Availability]]
