@@ -19,9 +19,6 @@ The Wiki is only here for specific pages or initial drafts. Content can be "prom
 We are currently in transition between this wiki and the new docs. Here's the list of pages that haven't been moved yet. Their content will either be added to the new docs, or kept on this wiki as community tips and howtos.
 
 * [[Docker in XCP-ng]]
-* [[MxGPU]]
-* [[High Availability]]
-* [[VM Auto-Start|VM-Auto-Power-On]] - do NOT use on pools with enabled HA!
 * [[Temperatures, etc: lm-sensors|lm_sensors]]
 * [[Roadmap|https://github.com/xcp-ng/xcp/wiki/Roadmap]]
 * [[Client Tools Development]]
