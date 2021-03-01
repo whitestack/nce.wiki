@@ -24,7 +24,6 @@ We are currently in transition between this wiki and the new docs. Here's the li
 * [[Client Tools Development]]
 * [[Concept:-Publish-own-XCP-ng-PV-Drivers-to-Window-Update]]
 * [[Serial Console for nested XCP NG]]
-* [[Creating legacy storage drivers]]
 * [[lvmetad]]
 * [[Windows guest tools community testing]]
 
