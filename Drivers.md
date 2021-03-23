@@ -18,7 +18,7 @@ Last updated: see page history
 | intel-igb            | 5.3.5.20           | intel-igb-alt **5.4.6**               | 5.3.5.20           |                       |
 | intel-ixgbe          | 5.5.2              | intel-ixgbe-alt **5.9.4**             | 5.5.2              | **5.9.4**             |
 | microsemi-aacraid    | (built-in) 1.2.1[50877]-custom |                           | (built-in) 1.2.1[50877]-custom | **1.2.1.60001** |
-| microsemi-smartpqi   | 1.2.10_025         |                                       | 1.2.10_025         | **2.1.8_035**         |
+| microsemi-smartpqi   | 1.2.10_025         |                                       | 1.2.10_025         | **2.1.8_040**         |
 | qlogic-fastlinq      | 8.37.30.0          |                                       | 8.37.30.0          | **8.53.0.3**          |
 | qlogic-netxtreme2    | 7.14.53+patch      | **qlogic-netxtreme2-alt 7.14.76**     | 7.14.53            | 7.14.71.1             |
 | qlogic-qla2xxx       | 10.01.00.54.80.0_k |                                       | 10.01.00.54.80.0_k | **10.01.00.64.80.0_k**|
@@ -47,7 +47,7 @@ Last updated: see page history
 | intel-igb           | 5.3.5.20           | intel-igb-alt **5.4.6**               | 5.3.5.20           |                       |
 | intel-ixgbe         | 5.5.2              | intel-ixgbe-alt **5.9.4**             | 5.5.2              | **5.9.4**             |
 | microsemi-aacraid   | (built-in) 1.2.1[50877]-custom |                           | (built-in) 1.2.1[50877]-custom | **1.2.1.60001** |
-| microsemi-smartpqi  | 1.1.4-130          |                                       | 1.1.4-130          | **2.1.8_035**         |
+| microsemi-smartpqi  | 1.1.4-130          |                                       | 1.1.4-130          | **2.1.8_040**         |
 | qlogic-fastlinq     | 8.37.30.0          |                                       | 8.37.30.0          | **8.53.0.3**          |
 | qlogic-netxtreme2   | 7.14.53+patch      | qlogic-netxtreme2-alt 7.14.69         | 7.14.53            | **7.14.71.1**         |
 | qlogic-qla2xxx      | 10.01.00.54.80.0_k |                                       | 10.01.00.54.80.0_k | **10.01.00.64.80.0_k**|
