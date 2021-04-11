@@ -1,0 +1,1 @@
+why can i create new pages in xcp-ng wiki ?
