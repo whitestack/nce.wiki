@@ -25,12 +25,12 @@ Last updated: see page history
 | (built-in) `r8169.ko`|4.19.19             | r8169-module-alt **4.19.128**         | 4.19.19            |                       |
 
 ### Other kernel modules available in XCP-ng 8.2
-| Package             | Version   |
-| -                   | -         |
-| aqc111u-module      | 1.3.3.0-1 |
-| coretemp-module-alt | 1.0       |
-| dell-rbu-module     | 4.19.0+1  |
-| r8125-module        | 9.003.05  | 
+| Package             | Version  |
+| -                   | -        |
+| aqc111u-module      | 1.3.3.0  |
+| coretemp-module-alt | 1.0      |
+| dell-rbu-module     | 4.19.0+1 |
+| r8125-module        | 9.003.05 | 
 
 ## XCP-ng 8.1
 | Package             | XCP-ng 8.1         | XCP-ng 8.1 alternate driver           | XS 8.1             | XS driver disk        |
