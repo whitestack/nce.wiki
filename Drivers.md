@@ -6,7 +6,7 @@ Last updated: see page history
 | Package              | XCP-ng 8.2         | XCP-ng 8.2 alternate driver           | XS 8.2             | XS driver disk        |
 | -                    | -                  | -                                     | -                  | -                     |
 | avago-megaraid-sas   | 07.713.01.00+rc1   |                                       | 07.713.01.00+rc1   |                       |
-| avago-mpt3sas        | 33.100.00.00       |                                       | 33.100.00.00       |                       |
+| avago-mpt3sas        | 33.100.00.00       |                                       | 33.100.00.00       | **38.00.00.00**       |
 | broadcom-bnxt-en     | 1.10.0_216.0.119.1 | broadcom-bnxt-en-alt 1.10.0_216.0.119 | 1.10.0_216.0.119.1 | **1.10.1_216.1.123.0**|
 | chelsio-cxgb4        | 1.0.1              |                                       | 1.0.1              |                       |
 | cisco-enic           | 4.0.0.11           |                                       | 3.2.189.0          | 4.0.0.11              |
@@ -18,10 +18,10 @@ Last updated: see page history
 | intel-igb            | 5.3.5.20           | intel-igb-alt **5.4.6**               | 5.3.5.20           |                       |
 | intel-ixgbe          | 5.5.2              | intel-ixgbe-alt **5.9.4**             | 5.5.2              | **5.9.4**             |
 | microsemi-aacraid    | (built-in) 1.2.1[50877]-custom |                           | (built-in) 1.2.1[50877]-custom | **1.2.1.60001** |
-| microsemi-smartpqi   | 1.2.10_025         |                                       | 1.2.10_025         | **2.1.8_040**         |
-| qlogic-fastlinq      | 8.37.30.0          |                                       | 8.37.30.0          | **8.53.0.3**          |
+| microsemi-smartpqi   | 1.2.10_025         |                                       | 1.2.10_025         | **2.1.10_020**        |
+| qlogic-fastlinq      | 8.37.30.0          |                                       | 8.37.30.0          | **8.55.6.0**          |
 | qlogic-netxtreme2    | 7.14.53+patch      | **qlogic-netxtreme2-alt 7.14.76**     | 7.14.53            | 7.14.71.1             |
-| qlogic-qla2xxx       | 10.01.00.54.80.0_k |                                       | 10.01.00.54.80.0_k | **10.01.00.64.80.0_k**|
+| qlogic-qla2xxx       | 10.01.00.54.80.0_k |                                       | 10.01.00.54.80.0_k | **10.02.03.00_k** (Dell) or **10.02.04.00_k** (Other) |
 | (built-in) `r8169.ko`|4.19.19             | r8169-module-alt **4.19.128**         | 4.19.19            |                       |
 
 ### Other kernel modules available in XCP-ng 8.2
