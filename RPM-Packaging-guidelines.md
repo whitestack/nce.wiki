@@ -9,7 +9,7 @@ The `Release` tag versions the packaging itself (whereas the `Version` tag is th
 
 It is usually reset to value 1 when the `Version` is increased, then incremented at each build of the same `Version`. Adding patches to a RPM does not modify the `Version`, only the `Release`.
 
-The `Release is suffixed with `%{?dist}`, which is replaced at build time by `.xcpngX.Y` (for example `.xcpng8.2` for XCP-ng 8.2). There is one, unique, exception: `xcp-ng-release` does not have this suffix, because it is the first RPM built for any release, and is the one that provides each subsequently built RPM with the value with which `%{?dist}` is to be replaced.
+The `Release` is suffixed with `%{?dist}`, which is replaced at build time by `.xcpngX.Y` (for example `.xcpng8.2` for XCP-ng 8.2). There is one, unique, exception: `xcp-ng-release` does not have this suffix, because it is the first RPM built for any release, and is the one that provides each subsequently built RPM with the value with which `%{?dist}` is to be replaced.
 
 The "increment the release when you rebuild" rule has exceptions, detailed below.
 
