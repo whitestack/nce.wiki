@@ -3,26 +3,27 @@ A page about drivers and kernel modules that are not kernel built-ins.
 Last updated: see page history
 
 ## XCP-ng 8.2
-| Package              | XCP-ng 8.2         | XCP-ng 8.2 alternate driver           | XS 8.2             | XS driver disk        |
-| -                    | -                  | -                                     | -                  | -                     |
-| avago-megaraid-sas   | 07.713.01.00+rc1   |                                       | 07.713.01.00+rc1   |                       |
-| avago-mpt3sas        | 33.100.00.00       |                                       | 33.100.00.00       | **38.00.00.00**       |
-| broadcom-bnxt-en     | 1.10.0_216.0.119.1 | broadcom-bnxt-en-alt 1.10.0_216.0.119 | 1.10.0_216.0.119.1 | **1.10.1_216.1.123.0**|
-| chelsio-cxgb4        | 1.0.1              |                                       | 1.0.1              |                       |
-| cisco-enic           | 4.0.0.11           |                                       | 3.2.189.0          | 4.0.0.11              |
-| cisco-fnic           | 2.0.0.59           |                                       | 1.6.0.47           | 2.0.0.59              |
-| emulex-lpfc          | 12.0.0.10          |                                       | 12.0.0.10          |                       |
-| intel-e1000e         | **3.8.4**          | intel-e1000e-alt 3.6.0                | 3.4.2.1            |                       |
-| intel-fm10k          | 0.26.1             |                                       | 0.26.1             |                       |
-| intel-i40e           | 2.9.21             |                                       | 2.9.21             |                       |
-| intel-igb            | 5.3.5.20           | intel-igb-alt **5.4.6**               | 5.3.5.20           |                       |
-| intel-ixgbe          | 5.5.2              | intel-ixgbe-alt **5.9.4**             | 5.5.2              | **5.9.4**             |
-| microsemi-aacraid    | (built-in) 1.2.1[50877]-custom |                           | (built-in) 1.2.1[50877]-custom | **1.2.1.60001** |
-| microsemi-smartpqi   | 1.2.10_025         |                                       | 1.2.10_025         | **2.1.12_055**        |
-| qlogic-fastlinq      | 8.37.30.0          |                                       | 8.37.30.0          | **8.55.13.0**         |
-| qlogic-netxtreme2    | 7.14.53+patch      | **qlogic-netxtreme2-alt 7.14.76**     | 7.14.53            | 7.14.71.1             |
-| qlogic-qla2xxx       | 10.01.00.54.80.0_k |                                       | 10.01.00.54.80.0_k | **10.02.05.01-k** (Dell) or **10.02.06.02-k** (Other) |
-| (built-in) `r8169.ko`|4.19.19             | r8169-module-alt **4.19.128**         | 4.19.19            |                       |
+| Package              | XCP-ng 8.2         | XCP-ng 8.2 alternate driver           | XS 8.2             | XS 8.2 CU1         | XS driver disk        |
+| -                    | -                  | -                                     | -                  | -                  | -                     |
+| avago-megaraid-sas   | 07.713.01.00+rc1   |                                       | 07.713.01.00+rc1   | 07.713.01.00+rc1   |                       |
+| avago-mpt3sas        | 33.100.00.01       |                                       | 33.100.00.00       | 33.100.00.01       | **38.00.00.00**       |
+| broadcom-bnxt-en     | 1.10.0_216.0.119.1 | broadcom-bnxt-en-alt 1.10.0_216.0.119 | 1.10.0_216.0.119.1 | 1.10.0_216.0.119.1 | **1.10.1_216.1.123.0**|
+| chelsio-cxgb4        | 1.0.1              |                                       | 1.0.1              | 1.0.1              |                       |
+| cisco-enic           | 4.0.0.11           |                                       | 3.2.189.0          | 4.0.0.11           | 4.0.0.11              |
+| cisco-fnic           | 2.0.0.59           |                                       | 1.6.0.47           | 2.0.0.59           | 2.0.0.59              |
+| emulex-lpfc          | 12.0.0.10          |                                       | 12.0.0.10          | 12.0.0.10          |                       |
+| intel-e1000e         | **3.8.4**          | intel-e1000e-alt 3.6.0                | 3.4.2.1            | 3.4.2.1            |                       |
+| intel-fm10k          | 0.26.1             |                                       | 0.26.1             | 0.26.1             |                       |
+| intel-i40e           | 2.9.21             |                                       | 2.9.21             | 2.9.21             |                       |
+| intel-ice            | 1.6.4              |                                       |                    | 1.6.4              |                       |
+| intel-igb            | 5.3.5.20           | intel-igb-alt **5.4.6**               | 5.3.5.20           | 5.3.5.20           |                       |
+| intel-ixgbe          | 5.9.4              | intel-ixgbe-alt 5.9.4                 | 5.5.2              | 5.9.4              | 5.9.4                 |
+| microsemi-aacraid    | (built-in) 1.2.1[50877]-custom |                           | (built-in) 1.2.1[50877]-custom | idem   | **1.2.1.60001**       |
+| microsemi-smartpqi   | 1.2.10_025         |                                       | 1.2.10_025         | 1.2.10_025         | **2.1.14-035**        |
+| qlogic-fastlinq      | 8.37.30.0          |                                       | 8.37.30.0          | 8.37.30.0          | **8.55.13.0**         |
+| qlogic-netxtreme2    | 7.14.76+patch      | qlogic-netxtreme2-alt 7.14.76         | 7.14.53            | 7.14.76            | 7.14.71.1             |
+| qlogic-qla2xxx       | 10.01.00.54.80.0_k |                                       | 10.01.00.54.80.0_k | 10.01.00.54.80.0_k | **10.02.05.01-k** (Dell) or **10.02.06.02-k** (Other) |
+| (built-in) `r8169.ko`|4.19.19             | r8169-module-alt **4.19.128**         | 4.19.19            | 4.19.19            |                       |
 
 ### Other kernel modules available in XCP-ng 8.2
 | Package             | Version  |
