@@ -31,6 +31,7 @@ Last updated: see page history
 | aqc111u-module      | 1.3.3.0  |
 | coretemp-module-alt | 1.0      |
 | dell-rbu-module     | 4.19.0+1 |
+| igc-module          | 4.20.17  |
 | r8125-module        | 9.003.05 | 
 
 ## XCP-ng 8.1
