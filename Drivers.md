@@ -22,7 +22,7 @@ Last updated: see page history
 | microsemi-smartpqi   | 1.2.10_025         |                                       | 1.2.10_025         | 1.2.10_025         | **2.1.14-035**        |
 | qlogic-fastlinq      | 8.37.30.0          |                                       | 8.37.30.0          | 8.37.30.0          | **8.55.13.0**         |
 | qlogic-netxtreme2    | 7.14.76+patch      | qlogic-netxtreme2-alt 7.14.76         | 7.14.53            | 7.14.76            | 7.14.71.1             |
-| qlogic-qla2xxx       | 10.01.00.54.80.0_k |                                       | 10.01.00.54.80.0_k | 10.01.00.54.80.0_k | **10.02.05.01-k** (Dell) or **10.02.06.02-k** (Other) |
+| qlogic-qla2xxx       | 10.01.00.54.80.0_k |                                       | 10.01.00.54.80.0_k | 10.01.00.54.80.0_k | **10.02.07.00-k** (Dell) or **10.02.06.02-k** (Other) |
 | (built-in) `r8169.ko`|4.19.19             | r8169-module-alt **4.19.128**         | 4.19.19            | 4.19.19            |                       |
 
 ### Other kernel modules available in XCP-ng 8.2
