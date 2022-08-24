@@ -20,7 +20,7 @@ Last updated: see page history
 | intel-ixgbe          | 5.9.4              | intel-ixgbe-alt 5.9.4                 | 5.5.2              | 5.9.4              | 5.9.4                 |
 | microsemi-aacraid    | (built-in) 1.2.1[50877]-custom |                           | (built-in) 1.2.1[50877]-custom | idem   | **1.2.1.60001**       |
 | microsemi-smartpqi   | 1.2.10_025         |                                       | 1.2.10_025         | 1.2.10_025         | **2.1.18-045**        |
-| qlogic-fastlinq      | 8.37.30.0          |                                       | 8.37.30.0          | 8.37.30.0          | **8.55.13.0**         |
+| qlogic-fastlinq      | 8.37.30.0          |                                       | 8.37.30.0          | 8.37.30.0          | **8.70.10.0**         |
 | qlogic-netxtreme2    | 7.14.76+patch      | qlogic-netxtreme2-alt 7.14.76         | 7.14.53            | 7.14.76            | 7.14.71.1             |
 | qlogic-qla2xxx       | 10.01.00.54.80.0_k |                                       | 10.01.00.54.80.0_k | 10.01.00.54.80.0_k | **10.02.07.00-k** (Dell) or **10.02.06.02-k** (Other) |
 | (built-in) `r8169.ko`|4.19.19             | r8169-module-alt **4.19.128**         | 4.19.19            | 4.19.19            |                       |
