@@ -51,7 +51,7 @@ Last updated: see page history
 | intel-ixgbe         | 5.5.2              | intel-ixgbe-alt **5.9.4**             | 5.5.2              | **5.9.4**             |
 | microsemi-aacraid   | (built-in) 1.2.1[50877]-custom |                           | (built-in) 1.2.1[50877]-custom | **1.2.1.60001** |
 | microsemi-smartpqi  | 1.1.4-130          |                                       | 1.1.4-130          | **2.1.16-030**        |
-| qlogic-fastlinq     | 8.37.30.0          |                                       | 8.37.30.0          | **8.53.0.3**          |
+| qlogic-fastlinq     | 8.37.30.0          |                                       | 8.37.30.0          | **8.70.12.0**          |
 | qlogic-netxtreme2   | 7.14.53+patch      | qlogic-netxtreme2-alt 7.14.69         | 7.14.53            | **7.14.71.1**         |
 | qlogic-qla2xxx      | 10.01.00.54.80.0_k |                                       | 10.01.00.54.80.0_k | **10.01.00.64.80.0_k**|
 
