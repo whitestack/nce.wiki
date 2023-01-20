@@ -17,7 +17,7 @@ Last updated: see page history
 | intel-i40e           | 2.9.21             |                                       | 2.9.21             | 2.9.21             |                       |
 | intel-ice            | 1.6.4              |                                       |                    | 1.6.4              | **1.8.8**                      |
 | intel-igb            | 5.3.5.20           | intel-igb-alt **5.4.6**               | 5.3.5.20           | 5.3.5.20           |                       |
-| intel-ixgbe          | 5.9.4              | intel-ixgbe-alt 5.9.4                 | 5.5.2              | 5.9.4              | **5.18.6**                 |
+| intel-ixgbe          | 5.9.4              | intel-ixgbe-alt **5.18.6**                 | 5.5.2              | 5.9.4              | **5.18.6**                 |
 | microsemi-aacraid    | (built-in) 1.2.1[50877]-custom |                           | (built-in) 1.2.1[50877]-custom | idem   | **1.2.1.60001**       |
 | mellanox-mlnxen | 5.4_1.0.3.0-1 | mellanox-mlnxen-alt-5.4_1.0.3.0-1 || 5.4_1.0.3.0-1 | 5.4_1.0.3.0 |
 | microsemi-smartpqi   | 1.2.10_025         |                                       | 1.2.10_025         | 1.2.10_025         | **2.1.20-035**        |
