@@ -12,7 +12,7 @@ Last updated: see page history
 | cisco-enic           | 4.0.0.11           | 4.2.0.26                              | 3.2.189.0          | 4.0.0.11           | **4.2.0.26**              |
 | cisco-fnic           | 2.0.0.59           | 2.0.0.85                              | 1.6.0.47           | 2.0.0.59           | **2.0.0.85**              |
 | emulex-lpfc          | 12.0.0.10          |                                       | 12.0.0.10          | 12.0.0.10          |                       |
-| intel-e1000e         | **3.8.4**          | intel-e1000e-alt 3.6.0                | 3.4.2.1            | 3.4.2.1            |                       |
+| intel-e1000e         | 3.8.4              | intel-e1000e-alt **3.8.7**            | 3.4.2.1            | 3.4.2.1            |                       |
 | intel-fm10k          | 0.26.1             |                                       | 0.26.1             | 0.26.1             |                       |
 | intel-i40e           | 2.9.21             |                                       | 2.9.21             | 2.9.21             |                       |
 | intel-ice            | 1.6.4              |                                       |                    | 1.6.4              | **1.8.8**                      |
@@ -32,8 +32,8 @@ Last updated: see page history
 | aqc111u-module      | 1.3.3.0  |
 | coretemp-module-alt | 1.0      |
 | dell-rbu-module     | 4.19.0+1 |
-| igc-module          | 4.20.17  |
-| r8125-module        | 9.003.05 | 
+| igc-module          | 5.10.150 |
+| r8125-module        | 9.010.01 | 
 
 ## XCP-ng 8.1
 | Package             | XCP-ng 8.1         | XCP-ng 8.1 alternate driver           | XS 8.1             | XS driver disk        |
