@@ -15,7 +15,7 @@ Last updated: see page history
 | intel-e1000e         | 3.8.4              | intel-e1000e-alt **3.8.7**            | 3.4.2.1            | 3.4.2.1            |                       |
 | intel-fm10k          | 0.26.1             |                                       | 0.26.1             | 0.26.1             |                       |
 | intel-i40e           | 2.9.21             | **2.22.20**                           | 2.9.21             | 2.9.21             | **2.22.20**           |
-| intel-ice            | 1.6.4              |                                       |                    | 1.6.4              | **1.8.8**                      |
+| intel-ice            | 1.6.4              | **1.8.8**                             |                    | 1.6.4              | **1.8.8**                      |
 | intel-igb            | 5.3.5.20           | intel-igb-alt **5.4.6**               | 5.3.5.20           | 5.3.5.20           |                       |
 | intel-ixgbe          | 5.9.4              | intel-ixgbe-alt **5.18.6**            | 5.5.2              | 5.9.4              | **5.18.6**                 |
 | microsemi-aacraid    | (built-in) 1.2.1[50877]-custom |                           | (built-in) 1.2.1[50877]-custom | idem   | **1.2.1.60001**       |
