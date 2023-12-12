@@ -25,6 +25,7 @@ Last updated: see page history
 | qlogic-netxtreme2    | 7.14.76-2.1        | 7.14.76-3                             | 7.14.76-2            |                      | **7.15.10**             |
 | qlogic-qla2xxx       | 10.02.09.00        | 10.02.09.00_k-1                       | 10.02.08.01_k-1      | 10.02.09.00_k-1      | 10.02.09.00_k           |
 | (built-in) `r8169.ko`| 4.19.19            | r8169-module-alt 4.19.128-3           | 4.19.19              | 4.19.19              |                         |
+| (built-in) `tg3.ko`  | 3.137              | tg3-module-alt 3.139j                 | 3.137                | 3.137                |                         |
 
 ### Other kernel modules available in XCP-ng 8.3
 | Package             | Version   |
@@ -58,7 +59,8 @@ Last updated: see page history
 | qlogic-fastlinq      | 8.37.30.0                      | 8.70.12.0                     | 8.37.30.0                      | 8.37.30.0             | 8.70.12.0               |
 | qlogic-netxtreme2    | 7.14.76+patch                  | 7.15.10                       | 7.14.53                        | 7.14.76               | 7.15.10                 |
 | qlogic-qla2xxx       | 10.01.00.54.80.0_k             | 10.02.09.00_k                 | 10.01.00.54.80.0_k             | 10.01.00.54.80.0_k    | 10.02.09.00_k           |
-| (built-in) `r8169.ko`|4.19.19                         | r8169-module-alt **4.19.128** | 4.19.19                        | 4.19.19               |                         |
+| (built-in) `r8169.ko`| 4.19.19                        | r8169-module-alt **4.19.128** | 4.19.19                        | 4.19.19               |                         |
+| (built-in) `tg3.ko`  | 3.137                          | tg3-module-alt **3.139j**     | 3.137                          | 3.137               |                         |
 
 ### Other kernel modules available in XCP-ng 8.2
 | Package             | Version   |
