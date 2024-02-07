@@ -5,11 +5,8 @@
 The Wiki is only here for specific pages or initial drafts. Content can be "promoted" in the official doc if it's enough relevant.
 
 ## Community
-* Communication
-  * Forum: https://xcp-ng.org/forum/
-  * IRC: #xcp-ng and #xcp-ng-dev on irc.freenode.net
-  * Newsletter: subscribe on https://xcp-ng.org
-  * Blog: https://xcp-ng.org/news/
+
+See https://docs.xcp-ng.org/project/about/#-community
 
 ## Support
 * Forum: https://xcp-ng.org/forum/
