@@ -21,7 +21,7 @@ Last updated: see page history
 | microsemi-aacraid           | 1.2.1.60001-1                  |                                   | 1.2.1.60001-1                  |                          | 1.2.1.60001                      |
 | mellanox-mlnxen `mlx5_core` | 5.9_0.5.5.0                    | 5.4_1.0.3.0-1                     | 5.4_1.0.3.0-3                  | 5.9_0.5.5.0              | 5.9_0.5.5.0                      |
 | microsemi-smartpqi          | 2.1.22_040                     | 2.1.22_040-1                      | 2.1.20_035-1                   | 2.1.22_040-1             | **2.1.24**                       |
-| qlogic-fastlinq             | 8.55.13.0-1                    | 8.70.12.0-1                       | 8.55.13.0-1                    |                          | 8.70.12.0                        |
+| qlogic-fastlinq             | 8.55.13.0-1                    | 8.70.12.0-1                       | 8.55.13.0-1                    |                          | 8.74.0.2                         |
 | qlogic-netxtreme2           | 7.14.76-2.1                    | 7.14.76-3                         | 7.14.76-2                      |                          | **7.15.10**                      |
 | qlogic-qla2xxx              | 10.02.09.00                    | 10.02.09.00_k-1                   | 10.02.08.01_k-1                | 10.02.09.00_k-1          | 10.02.09.00_k                    |
 | (built-in) `mlx4_{en,core}` | 4.0 from kernel 4.19.19        |                                   | 4.0 from kernel 4.19.19        | 4.0 from kernel 4.19.19  |                                  |
@@ -56,7 +56,7 @@ Last updated: see page history
 | intel-ixgbe                 | 5.9.4                          | 5.18.6                            | 5.5.2                          | 5.9.4                    | 5.18.6                           |
 | microsemi-aacraid           | (built-in) 1.2.1[50877]-custom |                                   | (built-in) 1.2.1[50877]-custom | idem                     | **1.2.1.60001**                  |
 | microsemi-smartpqi          | 1.2.10_025                     | 2.1.24                            | 1.2.10_025                     | 1.2.10_025               | 2.1.24                           |
-| qlogic-fastlinq             | 8.37.30.0                      | 8.70.12.0                         | 8.37.30.0                      | 8.37.30.0                | 8.70.12.0                        |
+| qlogic-fastlinq             | 8.37.30.0                      | 8.74.0.2                          | 8.37.30.0                      | 8.37.30.0                | 8.74.0.2                         |
 | qlogic-netxtreme2           | 7.14.76+patch                  | 7.15.10                           | 7.14.53                        | 7.14.76                  | 7.15.10                          |
 | qlogic-qla2xxx              | 10.01.00.54.80.0_k             | 10.02.09.00_k                     | 10.01.00.54.80.0_k             | 10.01.00.54.80.0_k       | 10.02.09.00_k                    |
 | (built-in) `mlx4_{en,core}` | 4.0 from kernel 4.19.19        |                                   | 4.0 from kernel 4.19.19        | 4.0 from kernel 4.19.19  |                                  |
