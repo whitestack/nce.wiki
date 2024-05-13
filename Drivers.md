@@ -20,10 +20,10 @@ Last updated: see page history
 | intel-ixgbe                 | 5.18.6-1                       | 5.9.4-2                           | 5.18.6-1                       |                          | 5.18.6                           |
 | microsemi-aacraid           | 1.2.1.60001-1                  |                                   | 1.2.1.60001-1                  |                          | 1.2.1.60001                      |
 | mellanox-mlnxen `mlx5_core` | 5.9_0.5.5.0                    | 5.4_1.0.3.0-1                     | 5.4_1.0.3.0-3                  | 5.9_0.5.5.0              | 5.9_0.5.5.0                      |
-| microsemi-smartpqi          | 2.1.22_040                     | 2.1.22_040-1                      | 2.1.20_035-1                   | 2.1.22_040-1             | **2.1.28_025**                   |
+| microsemi-smartpqi          | 2.1.22_040                     | 2.1.28_025                        | 2.1.20_035-1                   | 2.1.22_040-1             | 2.1.28_025                       |
 | qlogic-fastlinq             | 8.55.13.0-1                    | 8.70.12.0-1                       | 8.55.13.0-1                    |                          | 8.74.0.2                         |
 | qlogic-netxtreme2           | 7.14.76-2.1                    | 7.14.76-3                         | 7.14.76-2                      |                          | **7.15.10**                      |
-| qlogic-qla2xxx              | 10.02.09.00                    | 10.02.09.00_k-1                   | 10.02.08.01_k-1                | 10.02.09.00_k-1          | **10.02.11.00-k**                |
+| qlogic-qla2xxx              | 10.02.09.00                    | 10.02.11.00-k                     | 10.02.08.01_k-1                | 10.02.09.00_k-1          | 10.02.11.00-k                    |
 | (built-in) `mlx4_{en,core}` | 4.0 from kernel 4.19.19        |                                   | 4.0 from kernel 4.19.19        | 4.0 from kernel 4.19.19  |                                  |
 | (built-in) `r8169.ko`       | from kernel 4.19.19            | r8169-module-alt 4.19.128-3       | from kernel 4.19.19            | from kernel 4.19.19      |                                  |
 | (built-in) `tg3.ko`         | 3.137                          | tg3-module-alt 3.139j             | 3.137                          | 3.137                    |                                  |
@@ -51,14 +51,14 @@ Last updated: see page history
 | intel-e1000e                | 3.8.4                          | **3.8.7**                         | 3.4.2.1                        | 3.4.2.1                  |                                  |
 | intel-fm10k                 | 0.26.1                         |                                   | 0.26.1                         | 0.26.1                   |                                  |
 | intel-i40e                  | 2.9.21                         | 2.22.20                           | 2.9.21                         | 2.9.21                   | 2.22.20                          |
-| intel-ice                   | 1.6.4                          | 1.8.8                             |                                | 1.6.4                    | **1.11.17.1**                    |
+| intel-ice                   | 1.6.4                          | 1.11.17.1-4                       |                                | 1.6.4                    | 1.11.17.1                        |
 | intel-igb                   | 5.3.5.20                       | **5.4.6**                         | 5.3.5.20                       | 5.3.5.20                 |                                  |
 | intel-ixgbe                 | 5.9.4                          | 5.18.6                            | 5.5.2                          | 5.9.4                    | 5.18.6                           |
 | microsemi-aacraid           | (built-in) 1.2.1[50877]-custom |                                   | (built-in) 1.2.1[50877]-custom | idem                     | **1.2.1.60001**                  |
-| microsemi-smartpqi          | 1.2.10_025                     | 2.1.24                            | 1.2.10_025                     | 1.2.10_025               | **2.1.28_025**                   |
+| microsemi-smartpqi          | 1.2.10_025                     | 2.1.28_025                        | 1.2.10_025                     | 1.2.10_025               | 2.1.28_025                       |
 | qlogic-fastlinq             | 8.37.30.0                      | 8.74.0.2                          | 8.37.30.0                      | 8.37.30.0                | 8.74.0.2                         |
 | qlogic-netxtreme2           | 7.14.76+patch                  | 7.15.10                           | 7.14.53                        | 7.14.76                  | 7.15.10                          |
-| qlogic-qla2xxx              | 10.01.00.54.80.0_k             | 10.02.09.00_k                     | 10.01.00.54.80.0_k             | 10.01.00.54.80.0_k       | **10.02.11.00-k**                |
+| qlogic-qla2xxx              | 10.01.00.54.80.0_k             | 10.02.11.00-k                     | 10.01.00.54.80.0_k             | 10.01.00.54.80.0_k       | 10.02.11.00-k                    |
 | (built-in) `mlx4_{en,core}` | 4.0 from kernel 4.19.19        |                                   | 4.0 from kernel 4.19.19        | 4.0 from kernel 4.19.19  |                                  |
 | (built-in) `mlx5_core`      | 5.0 from kernel 4.19.19        | mellanox-mlnxen-alt 5.9_0.5.5.0   | 5.0 from kernel 4.19.19        | 5.0 from kernel 4.19.19  |  mellanox-mlnxen 5.9_0.5.5.0     |
 | (built-in) `r8169.ko`       | from kernel 4.19.19            | r8169-module-alt **4.19.128**     | from kernel 4.19.19            | from kernel 4.19.19      |                                  |
