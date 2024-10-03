@@ -34,9 +34,9 @@ Last updated: see page history
 | aqc111u-module      | 1.3.3.0   |
 | coretemp-module-alt | 1.0-4     |
 | dell-rbu-module     | 4.19.0+1  |
-| igc-module          | 5.10.150  |
+| igc-module          | 5.10.200  |
 | mpi3mr-module       | 8.6.1.0.0 |
-| r8125-module        | 9.010.01  |
+| r8125-module        | 9.012.04  |
 
 ## XCP-ng 8.2
 | Package                     | XCP-ng 8.2                     | XCP-ng 8.2 alternate driver       | XS 8.2                         | XS 8.2 CU1               | XS driver disk                   |
