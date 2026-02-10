@@ -2,7 +2,7 @@ A page about drivers and kernel modules that are not kernel built-ins.
 
 Last updated: see page history
 
-## XCP-ng 8.3
+## XCP-ng 8.3 (present by default on all installations)
 | Package                     | XCP-ng 8.3                     | XCP-ng 8.3 alternate driver       | XS 8 base                      | XS 8 earlyaccess         |
 | -                           | -                              | -                                 | -                              | -                        |
 | [avago-megaraid-sas](https://github.com/xcp-ng-rpms/avago-megaraid-sas)          | 07.713.01.00+rc1               |                                   | 07.713.01.00+rc1               | -                        |
@@ -29,7 +29,7 @@ Last updated: see page history
 | (built-in) `r8169.ko`       | from kernel 4.19.19            | r8169-module-alt 4.19.128-3       | from kernel 4.19.19            | from kernel 4.19.19      |
 | (built-in) `tg3.ko`         | 3.137                          | tg3-module-alt 3.139j             | 3.137                          | 3.137                    |
 
-### Other kernel modules available in XCP-ng 8.3
+### Other kernel modules available in XCP-ng 8.3 (not installed by default)
 | Package             | Version   |
 | -                   | -         |
 | [aqc111u-module](https://github.com/xcp-ng-rpms/aqc111u-module)      | 1.3.3.0   |
