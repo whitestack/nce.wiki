@@ -35,7 +35,7 @@ Last updated: see page history
 | [aqc111u-module](https://github.com/xcp-ng-rpms/aqc111u-module)      | 1.3.3.0   |
 | [coretemp-module-alt](https://github.com/xcp-ng-rpms/coretemp-module-alt) | 1.0-4     |
 | [dell-rbu-module](https://github.com/xcp-ng-rpms/dell-rbu-module)     | 4.19.0+1  |
-| [igc-module](https://github.com/xcp-ng-rpms/igc-module)          | 5.10.200  |
+| ~igc-module~ (deprecated in favour of intel-igc)         | 5.10.200  |
 | [mpi3mr-module](https://github.com/xcp-ng-rpms/mpi3mr-module)       | 8.6.1.0.0 |
 | [r8125-module](https://github.com/xcp-ng-rpms/r8125-module)        | 9.012.04  |
 
