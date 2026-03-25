@@ -28,8 +28,7 @@ Last updated: see page history
 | (built-in) `mlx4_{en,core}` | 4.0 from kernel 4.19.19        |                                   | 4.0 from kernel 4.19.19        | 4.0 from kernel 4.19.19  |
 | (built-in) `r8169.ko`       | from kernel 4.19.19            | r8169-module-alt 4.19.128-3       | from kernel 4.19.19            | from kernel 4.19.19      |
 | (built-in) `tg3.ko`         | 3.137                          | tg3-module-alt 3.139j             | 3.137                          | 3.137                    |
-| (built-in) `sfc.ko`         | from kernel 4.19.19            | 5.3.18.1012                       | from kernel 4.19.19            | from kernel 4.19.19            
-|
+| (built-in) `sfc.ko`         | from kernel 4.19.19            | 5.3.18.1012                       | from kernel 4.19.19            | from kernel 4.19.19      |
 
 ### Other kernel modules available in XCP-ng 8.3 (not installed by default)
 | Package             | Version   |
