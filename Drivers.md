@@ -1,6 +1,6 @@
 A page about drivers and kernel modules that are not kernel built-ins.
 
-Last updated: see page history
+See generated list for up to date list: https://github.com/xcp-ng/hypervisor-dev/tree/main/drivers 
 
 ## XCP-ng 8.3 (present by default on all installations)
 | Package                     | XCP-ng 8.3                     | XCP-ng 8.3 alternate driver       | XS 8 base                      | XS 8 earlyaccess         |
