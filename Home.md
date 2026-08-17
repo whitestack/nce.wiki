@@ -1,16 +1,11 @@
-# Welcome to the XCP-ng community wiki!
+# Welcome to the NCE community wiki!
 
-## Looking for the official docs? See https://xcp-ng.org/docs.
+## Looking for the official docs? See https://customers.whitestack.com/view/nephora-compute-engine.
 
 The Wiki is only here for specific pages or initial drafts. Content can be "promoted" in the official doc if it's enough relevant.
 
-## Community
-
-See https://docs.xcp-ng.org/project/about/#-community
-
 ## Support
-* Forum: https://xcp-ng.org/forum/
-* Pro support: https://xcp-ng.com/
+* Pro support: https://whitestack.atlassian.net/servicedesk/customer/portals
 
 ## To be reviewed and moved to new docs if needed
 We are currently in transition between this wiki and the new docs. Here's the list of pages that haven't been moved yet. Their content will either be added to the new docs, or kept on this wiki as community tips and howtos.
