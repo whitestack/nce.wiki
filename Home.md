@@ -10,11 +10,11 @@ The Wiki is only here for specific pages or initial drafts. Content can be "prom
 ## To be reviewed and moved to new docs if needed
 We are currently in transition between this wiki and the new docs. Here's the list of pages that haven't been moved yet. Their content will either be added to the new docs, or kept on this wiki as community tips and howtos.
 
-* [[Docker in XCP-ng]]
+//* [[Docker in XCP-ng]]
 * [[lm_sensors]]
 * [[Client Tools Development]]
-* [[Concept:-Publish-own-XCP-ng-PV-Drivers-to-Window-Update]]
-* [[Serial Console for nested XCP NG]]
+//* [[Concept:-Publish-own-XCP-ng-PV-Drivers-to-Window-Update]]
+//* [[Serial Console for nested XCP NG]]
 * [[lvmetad]]
 * [[Windows guest tools community testing]]
 
