@@ -1,1 +1,1 @@
-XCP-ng's documentation has now moved to<br/>https://xcp-ng.org/docs
+NCE's documentation has now moved to<br/>https://customers.whitestack.com/view/nephora-compute-engine
